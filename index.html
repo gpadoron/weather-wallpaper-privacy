@@ -14,7 +14,7 @@ small{color:#555}
 </head>
 <body>
 <h1>מדיניות פרטיות: טפט מזג אוויר חי</h1>
-<small>עודכן לאחרונה: 27 בנובמבר 2026</small>
+<small>עודכן לאחרונה: 30 בנובמבר 2026</small>
 
 <h2>מי אנחנו</h2>
 <p>"טפט מזג אוויר חי" (Live Weather Wallpaper) היא אפליקציית אנדרואיד שמציגה טפט חי לפי מזג האוויר והשעה. מפתח: דורון מורדוף. יצירת קשר: gpadoron@gmail.com</p>
@@ -26,13 +26,17 @@ small{color:#555}
 <li><b>ערים מועדפות וערים לווידג'טים.</b> רשימת הערים המועדפות שבחרת (עד שלוש) והעיר שהוקצתה לכל ווידג'ט נשמרות רק על המכשיר שלך. שם העיר וקואורדינטות שלה משמשים להבאת מזג האוויר מ-Open-Meteo, כמו בעיר שנבחרה ידנית.</li>
 <li><b>הגדרות ונתוני מזג אוויר שמורים.</b> נשמרים רק על המכשיר שלך.</li>
 <li><b>ניסוח סיכום יומי באמצעות AI (אופציונלי, כבוי כברירת מחדל).</b> אם הפעלת זאת בהגדרות, ובמכשיר שתומך בכך, הסיכום היומי מנוסח מחדש באנגלית על ידי מודל AI של המכשיר (Gemini Nano דרך ML Kit GenAI של Google). הניסוח מתבצע כולו על המכשיר: נתוני מזג האוויר והטקסט אינם נשלחים לשום שרת ולא נשמרים מחוץ למכשיר. בהפעלה הראשונה המודל יורד פעם אחת למכשיר מ-Google. אם המתג כבוי, האפליקציה מציגה סיכום מנוסח מראש ולא משתמשת במודל.</li>
+<li><b>תחנת מזג אוויר אישית (אופציונלי, כבוי כברירת מחדל).</b> אם הזנת בהגדרות את פרטי התחנה האישית שלך ב-Weather Underground או ב-Ecowitt (מזהה תחנה ומפתחות API שקיבלת מהשירות), הם נשמרים רק על המכשיר שלך ונשלחים אך ורק לשירות שבחרת (api.weather.com או api.ecowitt.net) כדי לקרוא את המדידות העדכניות של התחנה שלך. השרת של אותו שירות מקבל גם את כתובת ה-IP שלך. המפתחות אינם נשלחים לשום גורם אחר, ואפשר למחוק אותם בכל עת בהגדרות.</li>
+<li><b>שיתוף תמונת השמיים (ביוזמתך בלבד).</b> כשאתה לוחץ על "שתף את השמיים שלי", התמונה נוצרת על המכשיר ומועברת רק לאפליקציה שבחרת בתפריט השיתוף של אנדרואיד. האפליקציה עצמה אינה מעלה אותה לשום מקום.</li>
+<li><b>דיווח "זה לא מה שאני רואה בחוץ" (ביוזמתך בלבד).</b> הכפתור מכין הודעת דוא"ל עם פרטים טכניים על הנתונים שהוצגו (כמו המקור ותנאי מזג האוויר); ההודעה נשלחת רק אם אתה שולח אותה בעצמך מאפליקציית הדוא"ל שלך.</li>
 <li><b>יומן קריסות.</b> אם האפליקציה קורסת, פרטי התקלה נשמרים על המכשיר בלבד ומוצגים לך, ולא נשלחים לשום מקום.</li>
 </ul>
 
 <h2>עם מי המידע משותף</h2>
 <p>כדי להביא מזג אוויר, האפליקציה שולחת בקשות לשירותים חיצוניים. בקשות אלה כוללות את קווי האורך והרוחב של המיקום (או של העיר שבחרת), וכמו בכל בקשת אינטרנט, כתובת ה-IP של המכשיר נחשפת לשרתים האלה:</p>
 <ul>
-<li><b>Open-Meteo.com</b>: נתוני מזג אוויר, תחזית, איכות אוויר וחיפוש ערים.</li>
+<li><b>Open-Meteo.com</b>: נתוני מזג אוויר, תחזית, איכות אוויר, חיפוש ערים ונתוני אקלים היסטוריים להשוואה של היום לממוצע לתאריך.</li>
+<li><b>Weather Underground (api.weather.com) או Ecowitt (api.ecowitt.net)</b>: רק אם הגדרת תחנה אישית. הבקשה כוללת את מזהה התחנה והמפתחות שלך, וכתובת ה-IP נחשפת לשרת; לא נשלח מידע אישי אחר.</li>
 <li><b>השירות המטאורולוגי הישראלי (ims.gov.il)</b>: נתוני תצפית רשמיים, תחזית ואזהרות בישראל. הבקשות כוללות את מיקום תחנת המדידה הקרובה (תצפית) או קובץ תחזית ציבורי שאינו תלוי במשתמש, ללא פרטים אישיים.</li>
 <li><b>MeteoAlarm (meteoalarm.org, EUMETNET)</b>: אזהרות מזג אוויר רשמיות באירופה, רק אם הופעלו התראות. האפליקציה מורידה קובץ אזהרות ציבורי של המדינה שלך (CC BY 4.0, "Data provided by EUMETNET members") שאינו תלוי בך, וההתאמה לאזור שלך נעשית במכשיר. הקואורדינטות שלך לא נשלחות ל-MeteoAlarm.</li>
 <li><b>National Weather Service (api.weather.gov)</b>: אזהרות מזג אוויר רשמיות ומדידות בפועל מתחנות NWS קרובות, כשאתה נמצא בארצות הברית (האזהרות נשלפות רק אם הופעלו התראות). הבקשה כוללת את הקואורדינטות המשוערות שלך (מעוגלות) כדי שיוחזרו רק התחנה והאזהרות הרלוונטיות למיקומך; לא נשלח מידע אישי אחר. נתוני ה-NWS בנחלת הכלל.</li>
@@ -63,7 +67,7 @@ small{color:#555}
 
 <div class="en">
 <h1>Privacy Policy: Live Weather Wallpaper</h1>
-<small>Last updated: 27 November 2026</small>
+<small>Last updated: 30 November 2026</small>
 
 <h2>Who we are</h2>
 <p>Live Weather Wallpaper is an Android app that shows a live wallpaper based on the weather and time of day. Developer: Doron Mordof. Contact: gpadoron@gmail.com</p>
@@ -75,13 +79,17 @@ small{color:#555}
 <li><b>Favorite cities and per-widget cities.</b> The list of favorite cities you chose (up to three) and the city assigned to each widget are stored only on your device. The city name and its coordinates are used to fetch weather from Open-Meteo, as with a manually chosen city.</li>
 <li><b>Settings and cached weather.</b> Stored only on your device.</li>
 <li><b>AI phrasing of the daily summary (optional, off by default).</b> If you turn this on in the settings, on a device that supports it, the daily summary is rephrased in English by the device's own AI model (Gemini Nano through Google's ML Kit GenAI). The phrasing runs entirely on the device: the weather data and the text are not sent to any server and are not stored outside the device. The first time you turn it on, the model is downloaded once to the device from Google. When the switch is off, the app shows a pre-written summary and does not use the model.</li>
+<li><b>Personal weather station (optional, off by default).</b> If you enter your own Weather Underground or Ecowitt station details in the settings (station ID and the API keys you got from that service), they are stored only on your device and sent only to the service you chose (api.weather.com or api.ecowitt.net) to read your station's current measurements. That service's server also sees your IP address. The keys are not sent to anyone else, and you can delete them at any time in the settings.</li>
+<li><b>Sharing a photo of your sky (only when you choose to).</b> When you tap "Share my sky", the image is created on your device and handed only to the app you pick in Android's share sheet. The app itself does not upload it anywhere.</li>
+<li><b>"This isn't what I see outside" report (only when you choose to).</b> The button prepares an email with technical details about the data shown (such as the source and weather conditions); it is sent only if you send it yourself from your email app.</li>
 <li><b>Crash log.</b> If the app crashes, the details are stored on the device only and shown to you; they are not sent anywhere.</li>
 </ul>
 
 <h2>Who the information is shared with</h2>
 <p>To fetch weather, the app sends requests to external services. These requests include the latitude and longitude of your location (or the city you chose), and, as with any internet request, your device's IP address is visible to these servers:</p>
 <ul>
-<li><b>Open-Meteo.com</b>: weather, forecast, air quality and city search.</li>
+<li><b>Open-Meteo.com</b>: weather, forecast, air quality, city search and historical climate data used to compare today with the average for the date.</li>
+<li><b>Weather Underground (api.weather.com) or Ecowitt (api.ecowitt.net)</b>: only if you set up a personal station. The request contains your station ID and keys, and your IP address is visible to the server; no other personal data is sent.</li>
 <li><b>Israel Meteorological Service (ims.gov.il)</b>: official observation data, forecast and warnings in Israel. Requests identify the nearest measuring station (observations) or download a public forecast file that does not depend on the user, with no personal details.</li>
 <li><b>MeteoAlarm (meteoalarm.org, EUMETNET)</b>: official weather warnings in Europe, only if weather alerts are enabled. The app downloads a public warnings file for your country (CC BY 4.0, "Data provided by EUMETNET members") that does not depend on you; matching to your area is done on the device. Your coordinates are not sent to MeteoAlarm.</li>
 <li><b>National Weather Service (api.weather.gov)</b>: official weather warnings and measured observations from nearby NWS stations when you are located in the United States (warnings are fetched only if weather alerts are enabled). The request includes your approximate coordinates (rounded) so that only the station and warnings relevant to your location are returned; no other personal data is sent. NWS data is in the public domain.</li>
