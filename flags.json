@@ -4,5 +4,6 @@
   "specials": { "enabled": true, "percent": 100 },
   "green": { "enabled": true, "percent": 100 },
   "satclouds": { "enabled": true, "percent": 100 },
-  "nowcast": { "enabled": true, "percent": 100 }
+  "nowcast": { "enabled": true, "percent": 100 },
+  "reports": { "enabled": true, "percent": 100, "url": "https://outside-reports.gpadoron.workers.dev", "key": "k9xMEGASC1sQTt45_KoYGU2hPNr5JcBM" }
 }
