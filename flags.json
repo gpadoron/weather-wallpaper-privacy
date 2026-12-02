@@ -5,6 +5,6 @@
   "green": { "enabled": true, "percent": 100 },
   "satclouds": { "enabled": true, "percent": 100 },
   "nowcast": { "enabled": true, "percent": 100 },
-  "reports": { "enabled": true, "percent": 100, "url": "https://outside-reports.gpadoron.workers.dev", "key": "l9bWnQ8hn7pAhdJ_NyEf4QQBgNR0galjbCvc0mvR" },
+  "reports": { "enabled": true, "percent": 100, "apply": true, "apply_percent": 10, "url": "https://outside-reports.gpadoron.workers.dev", "key": "l9bWnQ8hn7pAhdJ_NyEf4QQBgNR0galjbCvc0mvR" },
   "ims_proxy": { "enabled": true, "percent": 100 }
 }
