@@ -36,6 +36,6 @@
   },
   "zones": {
     "enabled": true,
-    "report": false
+    "report": true
   }
 }
