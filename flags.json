@@ -1,10 +1,41 @@
 {
   "version": 1,
-  "city": { "enabled": true, "percent": 100 },
-  "specials": { "enabled": true, "percent": 100 },
-  "green": { "enabled": true, "percent": 100 },
-  "satclouds": { "enabled": true, "percent": 100 },
-  "nowcast": { "enabled": true, "percent": 100 },
-  "reports": { "enabled": true, "percent": 100, "apply": true, "apply_percent": 100, "photos": true, "videos": true, "url": "https://outside-reports.gpadoron.workers.dev", "key": "l9bWnQ8hn7pAhdJ_NyEf4QQBgNR0galjbCvc0mvR" },
-  "ims_proxy": { "enabled": true, "percent": 100 }
+  "city": {
+    "enabled": true,
+    "percent": 100
+  },
+  "specials": {
+    "enabled": true,
+    "percent": 100
+  },
+  "green": {
+    "enabled": true,
+    "percent": 100
+  },
+  "satclouds": {
+    "enabled": true,
+    "percent": 100
+  },
+  "nowcast": {
+    "enabled": true,
+    "percent": 100
+  },
+  "reports": {
+    "enabled": true,
+    "percent": 100,
+    "apply": true,
+    "apply_percent": 100,
+    "photos": true,
+    "videos": true,
+    "url": "https://outside-reports.gpadoron.workers.dev",
+    "key": "l9bWnQ8hn7pAhdJ_NyEf4QQBgNR0galjbCvc0mvR"
+  },
+  "ims_proxy": {
+    "enabled": true,
+    "percent": 100
+  },
+  "zones": {
+    "enabled": true,
+    "report": false
+  }
 }
