@@ -16,6 +16,8 @@ Kill switch: `flags.json` -> `"zones": {"enabled": false}`. "No zone here" repor
 ## Reading the demand (no user data)
 `GET https://outside-reports.gpadoron.workers.dev/v1/zonereq` with header `x-outside-key: <reports.key from flags.json>`.
 Returns `{cells:[{cell:"lat,lon", city, name, lat, lon, users, hits, first_ts, last_ts}]}`; the public key only returns cells reported by >= 2 different installs.
+
+**Owner view (decided 9 Dec 2026, because the user base is still small):** the scheduled task also sends the owner/tester header (`x-outside-tester`, value as in the project's other scheduled task) and so sees every cell with >= 1 install. This view is never shown to anyone else and the public endpoint keeps its >= 2 threshold. Prefer cells with more users/hits; for a single-install cell say so in the draft message (`users: 1`) and still require the usual two-source landmark verification. Never write the tester value in messages, commits or files.
 No identifiers are returned. Do not publish or log anything beyond cell + city name. Never try to identify a person.
 Process at most 3 new cells per run; skip cells already in `zones_state.json`.
 If the Worker is unreachable or returns no cells: write nothing, end the run quietly.
