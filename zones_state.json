@@ -1,4 +1,12 @@
 {
  "version": 1,
- "handled": {}
+ "handled": {
+  "32.09,34.82": {
+   "city": "bnei-brak",
+   "outcome": "pending",
+   "id": "z-bnb-nimrodi",
+   "reason": "draft awaiting approval",
+   "date": "2026-12-09"
+  }
+ }
 }
