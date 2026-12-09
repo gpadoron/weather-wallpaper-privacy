@@ -3,9 +3,9 @@
  "handled": {
   "32.09,34.82": {
    "city": "bnei-brak",
-   "outcome": "pending",
+   "outcome": "published",
    "id": "z-bnb-nimrodi",
-   "reason": "draft awaiting approval",
+   "reason": "published by owner request (auto-publish)",
    "date": "2026-12-09"
   }
  }
