@@ -30,7 +30,9 @@ If the Worker is unreachable or returns no cells: write nothing, end the run qui
 4. `python3 export_zones.py my_sites.py new.json --preview /abs/tmp/pv`, then `python3 shot.py /abs/tmp/pv.html /abs/tmp/pv.png 1900`, LOOK at the PNG (Read it). Redraw until it is recognizable and proportions match the sources. Never publish a drawing you did not look at.
 5. Copy the PNG to `previews/<id>.png`.
 
-## Approval policy (current: APPROVAL REQUIRED)
+## Approval policy (current: AUTO-PUBLISH, switched by the owner on 9 Dec 2026)
+Auto-publish: after step 5 run `merge_zones.py zones.json new.json known_cities.json`, set the cell to `published`, commit, push, and notify the owner. The older approval-flow text below applies only if the owner switches back.
+
 Put the zone (full zone object under `zone`) into `zones_pending.json` with sources and note, mark the cell `pending` in `zones_state.json`, commit and push,
 and notify the user (PushNotification if available) with city, landmark, and the preview path. Do NOT touch `zones.json`.
 When the user approves (in chat; the main session then runs `merge_zones.py zones.json new.json known_cities.json`, removes the item from pending, sets the cell to `published`, commits and pushes) the zone goes live within ~6 h on every device.
