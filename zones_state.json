@@ -25,6 +25,18 @@
    "outcome": "skipped",
    "reason": "no landmark found (residential/commercial Ramat Gan, no verified two-source landmark)",
    "date": "2026-12-10"
+  },
+  "32.08,34.82": {
+   "city": "rg",
+   "outcome": "skipped",
+   "reason": "no landmark found with two-source verified appearance (BSR Towers nearby: Tower 2 coords 32.096,34.822 is outside the cell; no sources found for facade/shape/footprint)",
+   "date": "2026-12-10"
+  },
+  "32.10,34.84": {
+   "city": "tlv",
+   "outcome": "skipped",
+   "reason": "no landmark found (north Bnei Brak/Petah Tikva edge; no verified two-source landmark)",
+   "date": "2026-12-10"
   }
  }
 }
