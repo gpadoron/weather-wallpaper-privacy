@@ -7,6 +7,24 @@
    "id": "z-bnb-nimrodi",
    "reason": "published by owner request (auto-publish)",
    "date": "2026-12-09"
+  },
+  "32.09,34.83": {
+   "city": "rg",
+   "outcome": "skipped",
+   "reason": "covered by existing zone z-bnb-nimrodi (about 600 m); no landmark found beyond it",
+   "date": "2026-12-10"
+  },
+  "32.08,34.83": {
+   "city": "rg",
+   "outcome": "skipped",
+   "reason": "no landmark found (residential/commercial Ramat Gan, no verified two-source landmark)",
+   "date": "2026-12-10"
+  },
+  "32.07,34.82": {
+   "city": "rg",
+   "outcome": "skipped",
+   "reason": "no landmark found (residential/commercial Ramat Gan, no verified two-source landmark)",
+   "date": "2026-12-10"
   }
  }
 }
