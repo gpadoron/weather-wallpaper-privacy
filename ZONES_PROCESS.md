@@ -23,6 +23,7 @@ Process at most 3 new cells per run; skip cells already in `zones_state.json`.
 If the Worker is unreachable or returns no cells: write nothing, end the run quietly.
 
 ## For each cell
+0. Airports count as landmarks (owner decision, 10 Dec 2026): terminal building, control tower, or other distinctive airport structure, same two-source verification and the same drawing rules.
 1. Find the real notable landmark in that ~1 km cell (city name + coordinates: OpenStreetMap/Wikipedia/Wikidata). If nothing notable (residential area): `skipped` with a reason.
 2. Verify with >= 2 independent sources: name, coordinates, height, width/footprint, number of storeys/spans, colors, materials, roof shape, unusual features. Estimated values must be labeled estimates in `note`.
 3. Draw with `zones-tools/lib.py` (canvas 360 wide, ground y = 440, half-width <= 180, `k` = scale so the structure is ~120-320 px tall). Copy the pattern of `example_wave4.py` (palette constants, `@site(id, parent, he, en, lat, lon, radiusM, k)`).
