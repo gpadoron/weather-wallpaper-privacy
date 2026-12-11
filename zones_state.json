@@ -55,6 +55,24 @@
    "outcome": "skipped",
    "reason": "no landmark found in cell (Boston Avenue Methodist Church is at 36.1439,-95.9844, outside this cell)",
    "date": "2026-12-11"
+  },
+  "36.13,-95.99": {
+   "city": "generic (Tulsa)",
+   "outcome": "skipped",
+   "reason": "no landmark found: Gathering Place is a park; sources give no verifiable iconic structure/proportions to draw",
+   "date": "2026-12-11"
+  },
+  "32.10,34.79": {
+   "city": "tlv",
+   "outcome": "skipped",
+   "reason": "no landmark found: only Tell Qasile excavation mound/museum grounds nearby, no verified drawable structure",
+   "date": "2026-12-11"
+  },
+  "32.07,34.81": {
+   "city": "givatayim",
+   "outcome": "skipped",
+   "reason": "no landmark found beyond existing zone z-givatayim-theater (about 600 m)",
+   "date": "2026-12-11"
   }
  }
 }
