@@ -37,6 +37,24 @@
    "outcome": "skipped",
    "reason": "no landmark found (north Bnei Brak/Petah Tikva edge; no verified two-source landmark)",
    "date": "2026-12-10"
+  },
+  "32.09,34.79": {
+   "city": "tlv",
+   "outcome": "skipped",
+   "reason": "no landmark found (Ramat Aviv residential area; no verified two-source landmark)",
+   "date": "2026-12-11"
+  },
+  "36.19,-95.89": {
+   "city": "generic",
+   "outcome": "skipped",
+   "reason": "no landmark found with verified geometry: Tulsa Intl Airport 1961 terminal has style/materials from 2 sources but no sourced coordinates, footprint or storeys; not drawn to avoid inventing proportions (retry if more sources found)",
+   "date": "2026-12-11"
+  },
+  "36.14,-96.00": {
+   "city": "generic",
+   "outcome": "skipped",
+   "reason": "no landmark found in cell (Boston Avenue Methodist Church is at 36.1439,-95.9844, outside this cell)",
+   "date": "2026-12-11"
   }
  }
 }
