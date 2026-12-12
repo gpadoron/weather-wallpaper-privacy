@@ -73,6 +73,12 @@
    "outcome": "skipped",
    "reason": "no landmark found beyond existing zone z-givatayim-theater (about 600 m)",
    "date": "2026-12-11"
+  },
+  "35.47,-97.52": {
+   "city": "generic",
+   "outcome": "skipped",
+   "reason": "no landmark found with verified geometry: Oklahoma City National Memorial (620 N Harvey Ave) exists (Wikipedia, NPS, memorialmuseum.com) but no source gives gate size, pool length, chair sizes/colors, and the two coordinate sources differ by ~100-150 m; not drawn to avoid inventing proportions (retry if dimensional sources found)",
+   "date": "2026-12-12"
   }
  }
 }
