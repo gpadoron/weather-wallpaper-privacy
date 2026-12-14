@@ -10,7 +10,7 @@ Kill switch: `flags.json` -> `"zones": {"enabled": false}`. "No zone here" repor
 - `zones_pending.json`  drafts waiting for approval: `{"version":1,"pending":[{id, parent, he, en, lat, lon, sources:[...], note, preview:"previews/<id>.png", status:"draft"}]}`
 - `zones_state.json`    `{"handled":{"<cell>":{"city","outcome":"published|skipped|pending","id","reason","date"}}}` so cells are not processed twice
 - `known_cities.json`   ids of the built-in cities (a zone's `parent` must be one of them)
-- `zones-tools/`        `lib.py` (drawing: Cv rect/poly/ell/line/quad/arch/cone/cross, `@site(...)`), `preview.py`, `shot.py`, `export_zones.py`, `merge_zones.py`, `example_wave3.py`, `example_wave4.py` (finished examples: copy their style)
+- `zones-tools/`        `lib.py` (drawing: Cv rect/poly/ell/line/quad/arch/cone/cross, `@site(...)`), `preview.py`, `shot.py`, `export_zones.py`, `merge_zones.py`, `validate.py` (shared zone checks), `example_wave3.py`, `example_wave4.py` (finished examples: copy their style)
 - `previews/`           PNG previews of drafts/published zones
 
 ## Reading the demand (no user data)
@@ -32,12 +32,8 @@ If the Worker is unreachable or returns no cells: write nothing, end the run qui
 5. Copy the PNG to `previews/<id>.png`.
 
 ## Approval policy (current: AUTO-PUBLISH, switched by the owner on 9 Dec 2026)
-Auto-publish: after step 5 run `merge_zones.py zones.json new.json known_cities.json`, set the cell to `published`, commit, push, and notify the owner. The older approval-flow text below applies only if the owner switches back.
+Auto-publish: after step 5 run `merge_zones.py zones.json new.json known_cities.json`, set the cell to `published`, commit, push, and notify the owner. The approval flow under "Legacy" at the end of this file is NOT active; follow it only if the owner explicitly switches back.
 
-Put the zone (full zone object under `zone`) into `zones_pending.json` with sources and note, mark the cell `pending` in `zones_state.json`, commit and push,
-and notify the user (PushNotification if available) with city, landmark, and the preview path. Do NOT touch `zones.json`.
-When the user approves (in chat; the main session then runs `merge_zones.py zones.json new.json known_cities.json`, removes the item from pending, sets the cell to `published`, commits and pushes) the zone goes live within ~6 h on every device.
-Auto-publish (no approval) only if the user explicitly switches this policy; then merge + push directly after step 5 and still notify.
 
 ## Safety rules
 - Only zones in the exact JSON shape of `example_wave4.py` output; `export_zones.py` must print `ok`.
@@ -45,3 +41,9 @@ Auto-publish (no approval) only if the user explicitly switches this policy; the
 - Validate JSON before push (`python3 -c "import json;json.load(open('zones.json'))"`) and keep `zones.json` < 2.5 MB.
 - Commit message style: `zones: add <name> (<city>)`. One commit per run. If push fails: retry once, then stop and report.
 - Visual correctness cannot be tested on a device in the cloud; state that in the notification (drawn from sources, previewed only in a browser render).
+
+## Legacy: approval flow (INACTIVE - do not follow while the policy above is AUTO-PUBLISH)
+Put the zone (full zone object under `zone`) into `zones_pending.json` with sources and note, mark the cell `pending` in `zones_state.json`, commit and push,
+and notify the user (PushNotification if available) with city, landmark, and the preview path. Do NOT touch `zones.json`.
+When the user approves (in chat; the main session then runs `merge_zones.py zones.json new.json known_cities.json`, removes the item from pending, sets the cell to `published`, commits and pushes) the zone goes live within ~6 h on every device.
+Auto-publish (no approval) only if the user explicitly switches this policy; then merge + push directly after step 5 and still notify.
