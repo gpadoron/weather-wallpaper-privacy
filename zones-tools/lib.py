@@ -1,5 +1,5 @@
 import math, json
-PI=3.14159
+PI=math.pi
 class Cv:
     def __init__(s,k,cx=180.0,y0=440.0):
         s.k=k; s.cx=cx; s.y0=y0; s.ops=[]; s.x0=1e9; s.x1=-1e9; s.top=0.0

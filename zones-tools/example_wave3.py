@@ -44,8 +44,6 @@ def clerigos(c):
     c.arch(0,0,4,9,d)
     for x in (-6.5,6.5): c.arch(x,6,2.2,5,d)
     c.rect(-3.8,16,3.8,34,st); c.shade(1.5,16,3.8,34,0.08)
-    for i in range(6):
-        y=18+i*(57.0-18)/6 if False else 0
     c.rect(-3.8,34,3.8,60,st)
     for y in (24,36,46,56): c.rect(-4.3,y,4.3,y+0.8,'#b4ae9f')
     for y in (27,39,49): c.arch(0,y,1.6,5,d)
@@ -93,7 +91,6 @@ def hemis(c):
     c.ell(0,1.2,55,26,w,top=True)
     c.ell(0,1.2,50,19,'#f2f1ec',top=True)
     c.ell(0,1.2,16,16,'#b8c4cc',top=True)
-    c.ell(0,1.2,55,26,'rgba(0,0,0,0.0)',top=True)
 @site('z-mrs-ndg','marseille','נוטר-דאם דה לה גארד','Notre-Dame de la Garde',43.2841,5.3710,350,2.6)
 def ndg(c):
     wh='#e8e2d2'; gr='#7e9484'; rk='#a8a090'

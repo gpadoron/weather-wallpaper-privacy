@@ -1,4 +1,4 @@
-import json,sys,subprocess
+import json
 from lib import *
 def render(sites,out,cols=4):
     data=[]
@@ -19,4 +19,4 @@ else if(c=='fillRect'){g.fillStyle=fs;g.fillRect(a[0],a[1],a[2],a[3])}
 else if(c=='fill'){g.fillStyle=fs;g.fill(p)}else if(c=='stroke'){g.strokeStyle=ss;g.lineWidth=lw;g.stroke(p)}}}
 for(const d of D){const w=document.createElement('div');w.style.cssText='width:360px;margin:4px;color:#fff;font:11px sans-serif';w.innerHTML=d.id;const cv=document.createElement('canvas');cv.width=360;cv.height=480;w.appendChild(cv);document.getElementById('w').appendChild(w);run(cv,d.ops);}
 </script></body></html>'''%json.dumps(data)
-    open(out+'.html','w').write(html)
+    with open(out+".html","w",encoding="utf-8") as f: f.write(html)
