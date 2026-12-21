@@ -14,7 +14,7 @@ small{color:#555}
 </head>
 <body>
 <h1>מדיניות פרטיות: Outside: Live Weather</h1>
-<small>עודכן לאחרונה: 16 בדצמבר 2026</small>
+<small>עודכן לאחרונה: 21 בדצמבר 2026</small>
 <h2>מי אנחנו</h2>
 <p>Outside: Live Weather (במכשיר: "Outside") היא אפליקציית אנדרואיד שמציגה טפט חי, ווידג'טים, תחזית ומכ"ם לפי מזג האוויר והשעה במקום שבו אתה נמצא. מפתח: דורון מורדוף, מפתח עצמאי. יצירת קשר: gpadoron@gmail.com</p>
 <h2>בקצרה</h2>
@@ -39,6 +39,7 @@ small{color:#555}
 <li><strong>תחזית מילולית:</strong> כרטיס התחזית המילולית נכתב על המכשיר במודל Gemini Nano של Google (דרך ML Kit GenAI) ב-15 שפות. בעברית הוא נבנה מתבנית, בלי מודל. המודל יורד פעם אחת מ-Google רק כשאתה לוחץ על הורדה.</li>
 <li><strong>ניסוח הסיכום היומי באנגלית:</strong> אופציונלי וכבוי כברירת מחדל.</li>
 <li>נתוני מזג האוויר והטקסט לא נשלחים מהאפליקציה לשום שרת. Google עשויה לקבל מידע טכני על הורדת המודל ועל השימוש בו, לפי התנאים שלה.</li>
+<li><strong>עוזר המכשיר (אנדרואיד 16 ומעלה):</strong> אם אתה משתמש בעוזר שתומך בפונקציות של אפליקציות אנדרואיד, הוא יכול לבקש מ-Outside את מזג האוויר הנוכחי, את תחזית הגשם לשעה הקרובה ואת הטיפים להיום. התשובה כוללת את שם המקום ואת נתוני מזג האוויר שכבר שמורים במכשיר, בלי קואורדינטות ובלי מזהים. העוזר עשוי לעבד את התשובה לפי התנאים של הספק שלו. העוזר יכול גם להכין דיווח מזג אוויר, אבל שום דבר לא נשלח עד שאתה לוחץ על "דווח" ב-Outside.</li>
 </ul>
 <h2>4. שירותי מזג אוויר ומפות שהאפליקציה פונה אליהם</h2>
 <p>כדי להביא מזג אוויר האפליקציה פונה לשירותים חיצוניים. כמו בכל בקשת אינטרנט, כתובת ה-IP של המכשיר גלויה לשרתים האלה. לא נשלח אליהם מידע אישי מעבר למה שמתואר כאן.</p>
@@ -59,6 +60,7 @@ small{color:#555}
 <li><strong>מדידות בפועל:</strong> שירותים מטאורולוגיים לאומיים באירופה (בין היתר GeoSphere, MeteoSwiss, DWD/Bright Sky, IMGW, SMHI, FMI, KNMI/Buienradar, RMI, LHMT, אסטוניה, DHMZ, ARSO, ČHMÚ, IPMA, HungaroMet, איסלנד, SHMÚ, ANM, LVĢMC, MeteoHub באיטליה ו-MeteoGalicia). רובם מורידים קובץ של כל המדינה או מבקשים לפי מזהה תחנה, בלי מיקום. חלקם מקבלים קואורדינטות מעוגלות או אזור קטן סביבך. בנוסף: NWS ו-Environment Canada, ודיווחי METAR של NOAA (aviationweather.gov) באירופה, בישראל ובצפון אמריקה, לפי אזור קטן סביבך או לפי אזור המפה שבו אתה צופה.</li>
 <li><strong>לוויין:</strong> EUMETSAT (עננות וברקים באירופה, אפריקה והמזרח התיכון, אזור קטן סביבך) ו-GOES דרך Environment Canada GeoMet (צפון אמריקה).</li>
 <li><strong>מפות בלשונית המכ"ם ובווידג'ט:</strong> OpenStreetMap, מפות IMS ומרכז המיפוי לישראל, Environment Canada ו-RainViewer. השרתים מקבלים את אזור המפה המוצג.</li>
+<li><strong>אריחי גובה (AWS Terrain Tiles, באחסון Amazon Web Services):</strong> משמשים להצללת פני השטח במפת המכ"ם וב-Android Auto להצגת הגובה במקום שבו הרכב נמצא. השירות מקבל את מספר אריח המפה של האזור המוצג (ברכב: האזור שבו הרכב נמצא, ברוחב כמה קילומטרים) ואת כתובת ה-IP של המכשיר. לא נשלחים חשבון או מזהה.</li>
 <li><strong>שמות מקומות:</strong> קודם שירות הגיאוקודינג של המכשיר. אם אין תוצאה, OpenStreetMap Nominatim מקבל את הקואורדינטות. במפה, BigDataCloud מקבל את הנקודה שמוצגת כדי להחזיר שם מקום.</li>
 <li><strong>אירועים קיצוניים בעולם</strong> (רק אם פתחת את המסך או הפעלת את ההתראות): פיד רעידות האדמה של USGS ורשימת האירועים של GDACS, שניהם בלי מידע עליך.</li>
 <li><strong>תחנה אישית</strong> (אופציונלי, כבוי כברירת מחדל): אם הזנת מזהה תחנה ומפתחות של Weather Underground או Ecowitt, הם נשמרים במכשיר ונשלחים רק לשירות שבחרת (api.weather.com או api.ecowitt.net). אפשר למחוק אותם בהגדרות.</li>
@@ -183,6 +185,7 @@ small{color:#555}
 <li>הפעלה באתחול המכשיר.</li>
 <li>חיוב דרך Google Play (רק לטיפ).</li>
 <li>מצלמה וגלריה דרך הבוחר של המערכת, רק כשאתה מצרף תמונה או וידאו.</li>
+<li>רטט: רטט קצר ועדין כשדיווח נשלח וכשנפתחת אזהרה, לפי הגדרת רטט המגע של המערכת.</li>
 </ul>
 <h2>12. גיבוי</h2>
 <p>אם גיבוי אוטומטי של אנדרואיד פועל, חלק מהגדרות האפליקציה (למשל ערים לווידג'טים) עשויות להיכלל בגיבוי המוצפן בחשבון Google שלך, שאין לנו גישה אליו. ההגדרות הראשיות, מפתחות התחנה האישית, המזהה האקראי ותמונת הרקע האישית אינם נכללים בגיבוי.</p>
@@ -193,7 +196,7 @@ small{color:#555}
 
 <div class="en" lang="en" dir="ltr">
 <h1>Privacy Policy: Outside: Live Weather</h1>
-<small>Last updated: 16 December 2026</small>
+<small>Last updated: 21 December 2026</small>
 <h2>Who we are</h2>
 <p>Outside: Live Weather ("Outside" on the device) is an Android app that shows a live wallpaper, widgets, a forecast and radar based on the weather and time where you are. Developer: Doron Mordof, an independent developer. Contact: gpadoron@gmail.com</p>
 <h2>In short</h2>
@@ -218,6 +221,7 @@ small{color:#555}
 <li><strong>Forecast text card:</strong> written on the device by Google's Gemini Nano model (through ML Kit GenAI) in 15 languages. Hebrew uses a template and no model. The model is downloaded once from Google, only when you tap Download.</li>
 <li><strong>AI phrasing of the English daily summary:</strong> optional and off by default.</li>
 <li>The app does not send the weather data or the text to any server. Google may receive technical information about the model download and its use, under Google's own terms.</li>
+<li><strong>Device assistant (Android 16 and later):</strong> if you use an assistant that supports Android app functions, it can ask Outside for the current weather, the rain outlook for the next hour and today's tips. The answer includes the place name and the weather data already stored on your device, without coordinates or identifiers. The assistant may process this answer under its own provider's terms. The assistant can also prepare a weather report, but nothing is sent unless you tap Report in Outside.</li>
 </ul>
 <h2>4. Weather and map services the app contacts</h2>
 <p>To fetch weather, the app sends requests to outside services. As with any internet request, your device's IP address is visible to these servers. No other personal data is sent to them beyond what is described here.</p>
@@ -238,6 +242,7 @@ small{color:#555}
 <li><strong>Measured conditions:</strong> national weather services in Europe (including GeoSphere, MeteoSwiss, DWD/Bright Sky, IMGW, SMHI, FMI, KNMI/Buienradar, RMI, LHMT, Estonia, DHMZ, ARSO, CHMI, IPMA, HungaroMet, Iceland, SHMU, ANM, LVGMC, MeteoHub in Italy and MeteoGalicia). Most of these download a whole-country file or ask by station ID, with no location; some receive rounded coordinates or a small area around you. Also the NWS, Environment Canada, and NOAA METAR reports (aviationweather.gov) in Europe, Israel and North America, for a small area around you or for the map area you are viewing.</li>
 <li><strong>Satellite:</strong> EUMETSAT (cloud cover and lightning in Europe, Africa and the Middle East, a small area around you) and GOES via Environment Canada GeoMet (North America).</li>
 <li><strong>Maps in the Radar tab and widget:</strong> OpenStreetMap, IMS and Survey of Israel maps, Environment Canada and RainViewer. These servers receive the map area shown.</li>
+<li><strong>Elevation tiles (AWS Terrain Tiles, hosted by Amazon Web Services):</strong> used for the terrain shading of the radar map and, on Android Auto, to show the elevation where the car is. The service receives the number of the map tile for the area shown (in the car: the area where the car is, a few kilometres across) and your device's IP address. No account or identifier is sent.</li>
 <li><strong>Place names:</strong> the device's geocoder first. If it returns nothing, OpenStreetMap Nominatim receives the coordinates. On the map, BigDataCloud receives the point being shown, to return a place name.</li>
 <li><strong>Extreme events worldwide</strong> (only if you open that screen or turn on its alerts): the USGS earthquake feed and the GDACS event list, neither with any data about you.</li>
 <li><strong>Personal weather station</strong> (optional, off by default): if you enter a Weather Underground or Ecowitt station ID and keys, they are stored on your device and sent only to that service (api.weather.com or api.ecowitt.net). You can delete them in Settings.</li>
@@ -362,6 +367,7 @@ A confirmation is deleted with the report. A like is kept as a hash for up to 30
 <li>Run at boot.</li>
 <li>Google Play billing (only for tips).</li>
 <li>Camera and gallery through the system picker, only when you attach a photo or video.</li>
+<li>Vibration: a short, gentle vibration when a report is sent and when a warning is opened. It follows your system touch-vibration setting.</li>
 </ul>
 <h2>12. Backup</h2>
 <p>If Android's automatic backup is on, some app settings (such as widget cities) may be included in the encrypted backup in your Google account, which we cannot access. The main settings, personal station keys, the random identifier and your personal wallpaper photo are not included.</p>
