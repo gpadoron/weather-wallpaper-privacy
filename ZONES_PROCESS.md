@@ -36,6 +36,9 @@ If the Worker is unreachable or returns no cells: write nothing, end the run qui
 Auto-publish (confirmed again by the owner on 17 Dec 2026): after step 5 run `merge_zones.py zones.json new.json known_cities.json`, mark the cell `published` with `handled.py add`, commit, push, and notify the owner. The approval flow under "Legacy" at the end of this file is NOT active; follow it only if the owner explicitly switches back.
 
 
+## Sources (owner decision, 23 Dec 2026)
+The owner approved blanket use of public web sources (web search, reading public pages such as Wikipedia/OSM/official sites) for landmark verification: do not stop to ask for approval per source. The two-source rule still applies. Note: tool-permission prompts are controlled by the permission settings (e.g. "Automatically approve" on the scheduled task), not by this file.
+
 ## Safety rules
 - Only zones in the exact JSON shape of `example_wave4.py` output; `export_zones.py` must print `ok`.
 - Never edit `flags.json`, never change `reports.url/key`, never add other keys to `zones.json`.
