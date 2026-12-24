@@ -525,6 +525,31 @@
     }
    ],
    "room_after": 0
+  },
+  "rehovot-il": {
+   "rev": 1,
+   "hide": [
+    "Koffler Accelerator",
+    "Koffler accelerator",
+    "מאיץ קופלר",
+    "מאיץ החלקיקים",
+    "מאיץ החלקיקים קופלר",
+    "בית ויצמן",
+    "Weizmann House"
+   ],
+   "layout": [
+    {
+     "model": "weizmann_house",
+     "s": 2.7,
+     "wide": 1.5
+    },
+    {
+     "model": "koffler_accelerator",
+     "s": 1.8,
+     "wide": 1.5
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -663,6 +688,8 @@
   "ashdod_monart": "48f2081215097c29",
   "ashdod_yam_fortress": "0a0aa1955153ffed",
   "kfar_saba_khan": "1cea3a428eb74fe1",
-  "nabi_yamin_sebil": "3eadc0d798aae0ce"
+  "nabi_yamin_sebil": "3eadc0d798aae0ce",
+  "koffler_accelerator": "a9bc316264d1e939",
+  "weizmann_house": "b5cef30008908bae"
  }
 }
