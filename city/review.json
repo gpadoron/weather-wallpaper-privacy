@@ -2,9 +2,9 @@
  "version": 1,
  "places": {
   "tulsa-us": {
-   "src": "ddd7a9a58ee151f2",
+   "src": "2182756975338f20",
    "do": "redo",
-   "why": "rendered with the old kit: bridge over the river"
+   "why": "snow"
   },
   "bnei-brak": {
    "src": "8081c5e4caea9c4d",
@@ -58,6 +58,31 @@
   },
   "chester-us": {
    "src": "acfdc396cbe0c05b",
+   "do": "redo",
+   "why": "snow"
+  },
+  "waregem-be": {
+   "src": "e6421904eb6b4d7b",
+   "do": "redo",
+   "why": "snow"
+  },
+  "broken-arrow-us": {
+   "src": "466feaeb161788bb",
+   "do": "redo",
+   "why": "snow"
+  },
+  "sapulpa-us": {
+   "src": "17f10eab553df1ea",
+   "do": "redo",
+   "why": "snow"
+  },
+  "oklahoma-city-us": {
+   "src": "a20e91cde9be8869",
+   "do": "redo",
+   "why": "snow"
+  },
+  "ashdod": {
+   "src": "dd973d1da23c7490",
    "do": "redo",
    "why": "snow"
   }
