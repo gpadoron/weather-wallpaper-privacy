@@ -137,7 +137,7 @@
    "sources": "Williams Crossing: architecturalrecord.com, sbp.de, worldlandscapearchitect.com (24 December 2026). The towers behind it are the real skyline of downtown (OpenStreetMap), BOK Tower at the left."
   },
   "philly": {
-   "rev": 3,
+   "rev": 4,
    "frame": {
     "lat": 39.9535,
     "lon": -75.17,
@@ -345,7 +345,7 @@
    "room_after": 0
   },
   "jaljulia-il": {
-   "rev": 1,
+   "rev": 2,
    "name": "Jaljulia",
    "at": [
     32.1536,
