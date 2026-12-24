@@ -161,6 +161,7 @@ def publish(slug, repo):
     s = snow("snow", m.get("snow")); sn = {"snow": m["snow"]} if s else {}
     if s: new[at(place, "%s_snow_v%d.webp" % (m["id"], v))] = s
     for sid, x in m["mons"].items():
+        if only_snow and sid not in ix["mons"]: print("left out:", sid, "- new monuments, and this rendering was asked for because of the snow alone. Look at them, and publish them with a redo for another reason"); continue
         o = ix["mons"].get(sid); fits = o and [o["px"], o["w"], o["h"], [i["box"] for i in o["items"]], [i["x0"] for i in o["items"]]] == [x["px"], x["w"], x["h"], [i["box"] for i in x["items"]], [i["x0"] for i in x["items"]]]
         mv, mp, mf, _ = entry(o if fits else None, "m%d_" % x["n"], MON, sid + "_mon_%s_v%d.webp", x["files"], (o or {"v": 0})["v"] + 1)
         b = snow("m%d_snow" % x["n"], x.get("snow")) if s else None         # no snow on monuments that stand in front of a city without it
