@@ -56,6 +56,8 @@ def publish(slug, repo):
     for n, b in new.items(): open(os.path.join(d, n), "wb").write(b)
     t = json.dumps(ix, separators=(",", ":"), ensure_ascii=False); assert len(t) < 1_500_000
     open(ip, "w", encoding="utf-8").write(t)
+    r = load(repo, "review.json", {"version": 1, "places": {}})       # a new picture can come out exactly like the one that was sent back: then the old decision must not send it back again
+    if r["places"].get(slug, {}).get("src") == src(raw): r["places"].pop(slug); json.dump(r, open(os.path.join(d, "review.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("written", len(new), "files,", sum(map(len, new.values())) // 1024, "KB. Next: git add city, commit 'city: add %s', push" % m["name"])
 
 

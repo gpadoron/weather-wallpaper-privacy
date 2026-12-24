@@ -408,6 +408,37 @@
     }
    ],
    "room_after": 0
+  },
+  "pt": {
+   "rev": 1,
+   "hide": [
+    "בית הכנסת הגדול",
+    "בית הכנסת הגדול פתח תקווה",
+    "Great Synagogue",
+    "Q6969558",
+    "שער הברון",
+    "אנדרטת שער הברון",
+    "גשר קלטרווה",
+    "גשר המיתרים"
+   ],
+   "layout": [
+    {
+     "model": "petah_tikva_great_synagogue",
+     "s": 3.1,
+     "wide": 1.7
+    },
+    {
+     "model": "petah_tikva_calatrava_bridge",
+     "s": 1.15,
+     "wide": 1.9
+    },
+    {
+     "model": "petah_tikva_baron_gate",
+     "s": 2.5,
+     "wide": 1.6
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -488,6 +519,15 @@
      "wide": 1.25
     }
    ]
+  },
+  "z-pt-calatrava": {
+   "layout": [
+    {
+     "model": "petah_tikva_calatrava_bridge",
+     "s": 2.3,
+     "wide": 1.4
+    }
+   ]
   }
  },
  "models": {
@@ -526,6 +566,9 @@
   "jaljulia_mosque": "d30d3f33b9b5d1ad",
   "jaljulia_khan": "00ef42a999f5a8e7",
   "kfar_shmaryahu_water_tower": "149640cb198a74f0",
-  "heichal_habanim": "d2674c0d2c88635f"
+  "heichal_habanim": "d2674c0d2c88635f",
+  "petah_tikva_great_synagogue": "02c1a9a2895ff358",
+  "petah_tikva_baron_gate": "0064021f4d8108a4",
+  "petah_tikva_calatrava_bridge": "3ed0ce539e5247ea"
  }
 }

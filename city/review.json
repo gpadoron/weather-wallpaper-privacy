@@ -11,11 +11,6 @@
    "do": "redo",
    "why": "rendered without its landmarks"
   },
-  "rg": {
-   "src": "55f49617da74b685",
-   "do": "redo",
-   "why": "rendered with the old kit"
-  },
   "dc": {
    "src": "947d042d003ab9ac",
    "do": "redo",
