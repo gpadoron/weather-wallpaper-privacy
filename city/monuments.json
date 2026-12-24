@@ -1,0 +1,141 @@
+{
+ "version": 1,
+ "about": "Which monuments each city scene shows. Only real, finished ones, each checked against two sources. A place that is not listed here is not rendered. rev = raise it by one after every change of a place, otherwise the computers do not try again. hide = names or Wikidata ids of buildings that are shown in front, so they are left out of the skyline behind. layout = landmarks modelled in metres (agent/cq_models.py): from left to right, s = units per metre on a phone, wide = enlargement on a wide screen; room_after = after which of them (from 0) a phone keeps a gap for the temperature sign; the places are worked out so that nothing is cut or stands in front of another. zones = landmark zones that make up a town without a built-in scene. frame = a picture frame that was already approved. none = two sources were checked and there is no monument.",
+ "places": {
+  "tlv": {
+   "rev": 2,
+   "frame": {
+    "lat": 32.0725,
+    "lon": 34.7915,
+    "W": 1333.33
+   },
+   "hide": [
+    "Q9163243",
+    "Q9163244",
+    "Q9163248",
+    "Q131338833",
+    "Spiral Tower"
+   ],
+   "left_out": "Spiral Tower: still being built (azrieligroup.com, OpenStreetMap, checked 24 December 2026). Add it when it is finished.",
+   "layout": [
+    {
+     "model": "tlv_city_hall",
+     "s": 0.58,
+     "wide": 1.6
+    },
+    {
+     "model": "azrieli_center",
+     "s": 0.74,
+     "wide": 1.25
+    },
+    {
+     "model": "dizengoff_fountain",
+     "s": 1.8,
+     "wide": 1.6
+    },
+    {
+     "model": "habima_theatre",
+     "s": 0.74,
+     "wide": 1.7
+    },
+    {
+     "model": "shalom_meir_tower",
+     "s": 0.58,
+     "wide": 1.3
+    }
+   ],
+   "room_after": 2
+  },
+  "rg": {
+   "rev": 2,
+   "frame": {
+    "lat": 32.0842,
+    "lon": 34.803,
+    "W": 1333.33
+   },
+   "hide": [
+    "Q1093913",
+    "Q5805111"
+   ],
+   "layout": [
+    {
+     "model": "ramat_gan_stadium",
+     "s": 0.33,
+     "wide": 1.7
+    },
+    {
+     "model": "diamond_tower",
+     "s": 0.72,
+     "wide": 1.1
+    },
+    {
+     "model": "moshe_aviv_tower",
+     "s": 0.72,
+     "wide": 1.1
+    },
+    {
+     "model": "ramat_gan_park",
+     "s": 1.45,
+     "wide": 1.7
+    }
+   ]
+  },
+  "bnei-brak": {
+   "frame": {
+    "lat": 32.089,
+    "lon": 34.831,
+    "W": 1333.33
+   },
+   "none": true
+  },
+  "tulsa-us": {
+   "zones": [
+    "z-tul-williams-crossing",
+    "z-tul-cityplex"
+   ],
+   "hide": []
+  },
+  "philly": {},
+  "dc": {},
+  "palermo": {}
+ },
+ "zones": {
+  "z-rg-stadium": {
+   "layout": [
+    {
+     "model": "ramat_gan_stadium",
+     "s": 0.68,
+     "wide": 1.25
+    }
+   ]
+  },
+  "z-rg-park": {
+   "layout": [
+    {
+     "model": "ramat_gan_park",
+     "s": 3.6,
+     "wide": 1.3
+    }
+   ]
+  },
+  "z-rabin": {
+   "layout": [
+    {
+     "model": "rabin_memorial",
+     "s": 2.5,
+     "wide": 1.3
+    },
+    {
+     "model": "tlv_city_hall",
+     "s": 1.3,
+     "wide": 1.3
+    },
+    {
+     "model": "holocaust_memorial",
+     "s": 2.9,
+     "wide": 1.3
+    }
+   ]
+  }
+ }
+}
