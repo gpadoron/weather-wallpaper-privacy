@@ -439,6 +439,35 @@
     }
    ],
    "room_after": 0
+  },
+  "herzliya": {
+   "rev": 1,
+   "hide": [
+    "מסגד סידנא עלי",
+    "סידנא עלי",
+    "Sidna Ali Mosque",
+    "מגדל המים",
+    "מגדל מים",
+    "Herzliya Light"
+   ],
+   "layout": [
+    {
+     "model": "herzliya_marina",
+     "s": 3.0,
+     "wide": 1.5
+    },
+    {
+     "model": "herzliya_water_tower",
+     "s": 2.6,
+     "wide": 1.4
+    },
+    {
+     "model": "sidna_ali_mosque",
+     "s": 2.0,
+     "wide": 1.5
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -569,6 +598,9 @@
   "heichal_habanim": "d2674c0d2c88635f",
   "petah_tikva_great_synagogue": "02c1a9a2895ff358",
   "petah_tikva_baron_gate": "0064021f4d8108a4",
-  "petah_tikva_calatrava_bridge": "3ed0ce539e5247ea"
+  "petah_tikva_calatrava_bridge": "3ed0ce539e5247ea",
+  "sidna_ali_mosque": "798475f4e9875152",
+  "herzliya_water_tower": "aee6f15feaee410d",
+  "herzliya_marina": "7af0e93e8d90634e"
  }
 }
