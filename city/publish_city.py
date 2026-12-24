@@ -42,7 +42,7 @@ def publish(slug, repo):
     assert ID.match(m["id"]) and all(ID.match(k) for k in m["mons"]) and abs(m["lat"]) <= 85 and abs(m["lon"]) <= 180 and 1 <= m["km"] <= 40
     rule = json.load(open(os.path.join(d, "monuments.json"), encoding="utf-8"))["places"].get(m["id"])
     assert rule is not None, "no monument list"
-    assert m["id"] in m["mons"] or rule.get("none") is True, "the monuments are missing: not published"
+    assert m["id"] in m["mons"], "the monuments are missing: not published"
     old = next((c for c in ix["cities"] if c["id"] == m["id"]), None); v = (old["v"] if old else 1) + 1     # v1 = the first files, without monuments
     new = {}
     for k in KINDS: new["%s_%s_v%d.webp" % (m["id"], k, v)] = webp(fil(slug, k), m["files"][k])

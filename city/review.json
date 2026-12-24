@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "places": {
+  "tulsa-us": {
+   "src": "ddd7a9a58ee151f2",
+   "do": "redo",
+   "why": "rendered with the old kit: bridge over the river"
+  },
+  "bnei-brak": {
+   "src": "8081c5e4caea9c4d",
+   "do": "redo",
+   "why": "rendered without its landmarks"
+  }
+ }
+}
