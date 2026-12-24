@@ -807,6 +807,29 @@
     }
    ],
    "room_after": 0
+  },
+  "mosoaia-ro": {
+   "rev": 1,
+   "name": "Moșoaia",
+   "at": [
+    44.81667,
+    24.76667
+   ],
+   "km": 1.2,
+   "green": 0.6,
+   "hide": [
+    "Biserica Sfântul Nicolae",
+    "Biserica Sf. Nicolae",
+    "Biserica \"Sf. Nicolae\""
+   ],
+   "layout": [
+    {
+     "model": "ciocanai_church",
+     "s": 3.6,
+     "wide": 1.35
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -1002,14 +1025,8 @@
   "szechenyi_chain_bridge": "980fdcf7ccdb0059",
   "matthias_church": "86c1d30a7fb3114f",
   "olyka_castle": "3ea1afc2845ae856",
-  "olyka_collegiate": "8bdbef868243b746"
+  "olyka_collegiate": "8bdbef868243b746",
+  "ciocanai_church": "6dc0ef8624b67226"
  },
- "waiting": {
-  "mosoaia-ro": {
-   "landmarks": [
-    "church of Ciocanai, 1840, in the commune of Mosoaia (sources: tvrinfo.ro, ziarulprofit.ro; no picture of the whole building found yet)"
-   ],
-   "date": "2026-12-24"
-  }
- }
+ "waiting": {}
 }
