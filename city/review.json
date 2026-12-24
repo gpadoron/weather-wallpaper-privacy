@@ -15,6 +15,16 @@
    "src": "55f49617da74b685",
    "do": "redo",
    "why": "rendered with the old kit"
+  },
+  "dc": {
+   "src": "947d042d003ab9ac",
+   "do": "redo",
+   "why": "rendered with the old kit, new landmark models"
+  },
+  "palermo": {
+   "src": "a09c159324d2c073",
+   "do": "redo",
+   "why": "rendered with the old kit, new landmark models"
   }
  }
 }
