@@ -597,6 +597,30 @@
     }
    ],
    "room_after": 0
+  },
+  "aberdeen-gb": {
+   "rev": 1,
+   "hide": [
+    "Marischal College",
+    "Mitchell Tower",
+    "Greyfriars Church",
+    "Greyfriars John Knox Church",
+    "Girdle Ness Lighthouse",
+    "Girdleness Lighthouse"
+   ],
+   "layout": [
+    {
+     "model": "marischal_college",
+     "s": 1.5,
+     "wide": 1.35
+    },
+    {
+     "model": "girdleness_lighthouse",
+     "s": 2.7,
+     "wide": 1.25
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -741,6 +765,8 @@
   "okc_capitol": "a76211dbdea271ca",
   "devon_tower": "bd0dbd3bcf2fbd25",
   "okc_first_national": "163b229a5f83c5f6",
-  "taq_e_bostan": "d10da768358a218e"
+  "taq_e_bostan": "d10da768358a218e",
+  "marischal_college": "120728d22ec2c246",
+  "girdleness_lighthouse": "0bb863e21ffe39c6"
  }
 }
