@@ -441,7 +441,7 @@
    "room_after": 0
   },
   "herzliya": {
-   "rev": 2,
+   "rev": 3,
    "hide": [
     "Herzl",
     "Herzliya Light",
@@ -476,7 +476,7 @@
      "wide": 1.7
     }
    ],
-   "room_after": 0
+   "room_after": 1
   },
   "ashdod": {
    "rev": 1,
