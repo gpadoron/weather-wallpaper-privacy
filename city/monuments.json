@@ -550,6 +550,35 @@
     }
    ],
    "room_after": 0
+  },
+  "oklahoma-city-us": {
+   "rev": 1,
+   "hide": [
+    "Oklahoma State Capitol",
+    "Devon Energy Center",
+    "Devon Tower",
+    "First National Center",
+    "First National Center Building",
+    "The National"
+   ],
+   "layout": [
+    {
+     "model": "okc_capitol",
+     "s": 0.82,
+     "wide": 1.3
+    },
+    {
+     "model": "devon_tower",
+     "s": 0.62,
+     "wide": 1.1
+    },
+    {
+     "model": "okc_first_national",
+     "s": 0.9,
+     "wide": 1.15
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -690,6 +719,9 @@
   "kfar_saba_khan": "1cea3a428eb74fe1",
   "nabi_yamin_sebil": "3eadc0d798aae0ce",
   "koffler_accelerator": "a9bc316264d1e939",
-  "weizmann_house": "b5cef30008908bae"
+  "weizmann_house": "b5cef30008908bae",
+  "okc_capitol": "a76211dbdea271ca",
+  "devon_tower": "bd0dbd3bcf2fbd25",
+  "okc_first_national": "163b229a5f83c5f6"
  }
 }
