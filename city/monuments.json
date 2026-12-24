@@ -291,6 +291,53 @@
     }
    ],
    "room_after": 0
+  },
+  "givatayim": {
+   "rev": 1,
+   "hide": [
+    "מצפה הכוכבים גבעתיים",
+    "מצפה הכוכבים",
+    "Givatayim Observatory",
+    "Q842382",
+    "תיאטרון גבעתיים",
+    "תאטרון גבעתיים",
+    "Givatayim Theatre",
+    "Givatayim Theater",
+    "Q5565590",
+    "מגדל השחר",
+    "HaShahar Tower",
+    "Hashahar Tower",
+    "Q20645725",
+    "Hi Tower",
+    "Hi-Tower",
+    "היי טאואר",
+    "היי טאוור",
+    "מגדל Hi Tower",
+    "Q111337545"
+   ],
+   "layout": [
+    {
+     "model": "givatayim_theatre",
+     "s": 1.75,
+     "wide": 1.4
+    },
+    {
+     "model": "hashahar_tower",
+     "s": 0.56,
+     "wide": 1.15
+    },
+    {
+     "model": "hi_tower",
+     "s": 0.56,
+     "wide": 1.15
+    },
+    {
+     "model": "givatayim_observatory",
+     "s": 2.8,
+     "wide": 1.4
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -362,6 +409,15 @@
   "z-flo-pontevecchio": {
    "layout": [],
    "keep_drawn": true
+  },
+  "z-givatayim-theater": {
+   "layout": [
+    {
+     "model": "givatayim_theatre",
+     "s": 3.0,
+     "wide": 1.25
+    }
+   ]
   }
  },
  "models": {
@@ -392,6 +448,10 @@
   "waregem_casier_park": "a307641d8ff41dba",
   "rishon_synagogue": "51053227519b0f55",
   "rishon_water_tower": "070f1b7193744296",
-  "rishon_winery": "6096ca31c9039e73"
+  "rishon_winery": "6096ca31c9039e73",
+  "givatayim_observatory": "ad439fca4dea3ac0",
+  "givatayim_theatre": "f2339525b3019f66",
+  "hashahar_tower": "597fdd2e5911b09f",
+  "hi_tower": "4c9dfeaa7190ffcf"
  }
 }
