@@ -645,6 +645,28 @@
     }
    ],
    "room_after": 0
+  },
+  "chester-us": {
+   "rev": 1,
+   "hide": [
+    "Commodore Barry Bridge",
+    "1724 Chester Courthouse",
+    "Old Chester Courthouse",
+    "Chester Courthouse"
+   ],
+   "layout": [
+    {
+     "model": "chester_courthouse",
+     "s": 3.7,
+     "wide": 1.35
+    },
+    {
+     "model": "commodore_barry_bridge",
+     "s": 0.232,
+     "wide": 1.5
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -793,6 +815,8 @@
   "marischal_college": "120728d22ec2c246",
   "girdleness_lighthouse": "0bb863e21ffe39c6",
   "gyor_city_hall": "57bd6b4b5905b539",
-  "gyor_cathedral": "ce4e2b2dfa2d4128"
+  "gyor_cathedral": "ce4e2b2dfa2d4128",
+  "chester_courthouse": "a2626712ea32e6a4",
+  "commodore_barry_bridge": "757ee4772397d374"
  }
 }
