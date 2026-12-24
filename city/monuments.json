@@ -441,7 +441,7 @@
    "room_after": 0
   },
   "herzliya": {
-   "rev": 4,
+   "rev": 5,
    "hide": [
     "Herzl",
     "Herzliya Light",
@@ -896,7 +896,7 @@
   "route66_gas_pump": "115225ebee1e7eab",
   "broken_arrow_grain_elevator": "6a9db15f95769435",
   "broken_arrow_school": "0ad12dacec0dd4c7",
-  "herzl_reservoir": "e9ca4c44441138e1",
+  "herzl_reservoir": "2be3d1624fe69f38",
   "klucze_dietl_palace": "ff8a1722c90e8965"
  },
  "waiting": {
