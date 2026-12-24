@@ -134,7 +134,24 @@
      "wide": 1.25
     }
    ],
-   "sources": "Williams Crossing: architecturalrecord.com, sbp.de, worldlandscapearchitect.com (24 December 2026). The towers behind it are the real skyline of downtown (OpenStreetMap), BOK Tower at the left."
+   "sources": "Williams Crossing: architecturalrecord.com, sbp.de, worldlandscapearchitect.com (24 December 2026). The towers behind it are the real skyline of downtown (OpenStreetMap), BOK Tower at the left.",
+   "not": [
+    [
+     36.248,
+     -95.97,
+     1.7
+    ],
+    [
+     36.079,
+     -96.051,
+     2.1
+    ],
+    [
+     36.139,
+     -96.11,
+     3.0
+    ]
+   ]
   },
   "philly": {
    "rev": 5,
@@ -533,7 +550,34 @@
      "wide": 1.4
     }
    ],
-   "room_after": 0
+   "room_after": 0,
+   "not": [
+    [
+     32.168,
+     34.895,
+     0.5
+    ],
+    [
+     32.169,
+     34.888,
+     0.7
+    ],
+    [
+     32.196,
+     34.908,
+     0.6
+    ],
+    [
+     32.171,
+     34.938,
+     0.7
+    ],
+    [
+     32.193,
+     34.921,
+     0.6
+    ]
+   ]
   },
   "rehovot-il": {
    "rev": 1,
@@ -558,7 +602,34 @@
      "wide": 1.5
     }
    ],
-   "room_after": 0
+   "room_after": 0,
+   "not": [
+    [
+     31.871,
+     34.829,
+     0.6
+    ],
+    [
+     31.878,
+     34.799,
+     0.5
+    ],
+    [
+     31.887,
+     34.8,
+     0.4
+    ],
+    [
+     31.888,
+     34.846,
+     0.8
+    ],
+    [
+     31.922,
+     34.822,
+     0.7
+    ]
+   ]
   },
   "oklahoma-city-us": {
    "rev": 1,
@@ -587,7 +658,34 @@
      "wide": 1.15
     }
    ],
-   "room_after": 0
+   "room_after": 0,
+   "not": [
+    [
+     35.507,
+     -97.447,
+     1.2
+    ],
+    [
+     35.533,
+     -97.448,
+     0.5
+    ],
+    [
+     35.403,
+     -97.481,
+     0.5
+    ],
+    [
+     35.51,
+     -97.65,
+     0.4
+    ],
+    [
+     35.451,
+     -97.457,
+     0.2
+    ]
+   ]
   },
   "kermanshah-ir": {
    "rev": 1,
@@ -675,7 +773,14 @@
      "wide": 1.5
     }
    ],
-   "room_after": 0
+   "room_after": 0,
+   "not": [
+    [
+     39.845,
+     -75.394,
+     1.0
+    ]
+   ]
   },
   "sapulpa-us": {
    "rev": 1,
@@ -812,6 +917,11 @@
      50.726,
      25.823,
      0.55
+    ],
+    [
+     50.734,
+     25.816,
+     0.5
     ]
    ]
   },
