@@ -441,30 +441,39 @@
    "room_after": 0
   },
   "herzliya": {
-   "rev": 1,
+   "rev": 2,
    "hide": [
-    "מסגד סידנא עלי",
-    "סידנא עלי",
+    "Herzl",
+    "Herzliya Light",
     "Sidna Ali Mosque",
+    "בנימין זאב הרצל",
+    "הרצל",
     "מגדל המים",
     "מגדל מים",
-    "Herzliya Light"
+    "מסגד סידנא עלי",
+    "סידנא עלי",
+    "פסל הרצל"
    ],
    "layout": [
     {
      "model": "herzliya_marina",
-     "s": 3.0,
-     "wide": 1.5
+     "s": 2.3,
+     "wide": 1.6
+    },
+    {
+     "model": "herzl_reservoir",
+     "s": 5.6,
+     "wide": 1.25
     },
     {
      "model": "herzliya_water_tower",
-     "s": 2.6,
+     "s": 2.3,
      "wide": 1.4
     },
     {
      "model": "sidna_ali_mosque",
-     "s": 2.0,
-     "wide": 1.5
+     "s": 1.45,
+     "wide": 1.7
     }
    ],
    "room_after": 0
@@ -867,7 +876,8 @@
   "rock_creek_bridge": "14ccb805ae5f2932",
   "route66_gas_pump": "115225ebee1e7eab",
   "broken_arrow_grain_elevator": "6a9db15f95769435",
-  "broken_arrow_school": "0ad12dacec0dd4c7"
+  "broken_arrow_school": "0ad12dacec0dd4c7",
+  "herzl_reservoir": "268c4bc42f215fb2"
  },
  "waiting": {
   "mosoaia-ro": {
