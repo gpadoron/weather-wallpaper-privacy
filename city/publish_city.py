@@ -42,6 +42,8 @@ def publish(slug, repo):
     assert ID.match(m["id"]) and all(ID.match(k) for k in m["mons"]) and abs(m["lat"]) <= 85 and abs(m["lon"]) <= 180 and 1 <= m["km"] <= 40
     rule = json.load(open(os.path.join(d, "monuments.json"), encoding="utf-8"))["places"].get(m["id"])
     assert rule is not None, "no monument list"
+    ar = m.get("area"); num = lambda v, lo, hi: isinstance(v, (int, float)) and lo <= v <= hi
+    assert ar is None or (num(ar["km"], .5, 40) and len(ar["not"]) <= 60 and all(len(q) == 3 and num(q[0], -85, 85) and num(q[1], -180, 180) and num(q[2], .1, 40) for q in ar["not"])), "bad area"
     assert m["id"] in m["mons"], "the monuments are missing: not published"
     old = next((c for c in ix["cities"] if c["id"] == m["id"]), None); v = (old["v"] if old else 1) + 1     # v1 = the first files, without monuments
     new = {}
@@ -50,7 +52,7 @@ def publish(slug, repo):
         mv = ix["mons"].get(sid, {"v": 0})["v"] + 1
         for k in MON: new["%s_mon_%s_v%d.webp" % (sid, k, mv)] = webp(fil(slug, "m%d_%s" % (x["n"], k)), x["files"][k])
         ix["mons"][sid] = dict(v=mv, px=x["px"], w=x["w"], h=x["h"], items=x["items"], files=x["files"])
-    ix["cities"] = [c for c in ix["cities"] if c["id"] != m["id"]] + [dict(id=m["id"], v=v, src=src(raw), cfg=m["cfg"], lat=m["lat"], lon=m["lon"], km=m["km"], nomon=bool(m["nomon"]), scene=m["scene"], files=m["files"])]
+    ix["cities"] = [c for c in ix["cities"] if c["id"] != m["id"]] + [dict(id=m["id"], v=v, src=src(raw), cfg=m["cfg"], lat=m["lat"], lon=m["lon"], km=m["km"], **({"area": ar} if ar else {}), **({"low": True} if m.get("low") else {}), nomon=bool(m["nomon"]), scene=m["scene"], files=m["files"])]
     for n, b in new.items(): open(os.path.join(d, n), "wb").write(b)
     t = json.dumps(ix, separators=(",", ":"), ensure_ascii=False); assert len(t) < 1_500_000
     open(ip, "w", encoding="utf-8").write(t)

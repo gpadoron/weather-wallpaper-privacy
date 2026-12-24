@@ -1,6 +1,6 @@
 {
  "version": 1,
- "about": "Which monuments each city scene shows. Only real, finished ones, each checked against two sources. A place that is not listed here is not rendered. rev = raise it by one after every change of a place, otherwise the computers do not try again. hide = names or Wikidata ids of buildings that are shown in front, so they are left out of the skyline behind. layout = landmarks modelled in metres (agent/cq_models.py): from left to right, s = units per metre on a phone, wide = enlargement on a wide screen; room_after = after which of them (from 0) a phone keeps a gap for the temperature sign; the places are worked out so that nothing is cut or stands in front of another. zones = landmark zones that make up a town without a built-in scene. frame = a picture frame that was already approved. none = not used any more: a place without monuments is not published. models = landmarks modelled after the program was installed on the computers: city/models/<name>.json, only shapes and colours, with the check sum of the file. shift = metres by which the skyline picture moves to the left, to bring a known tower into the picture of a phone. In zones: keep_drawn = this zone keeps the picture that the app draws.",
+ "about": "Which monuments each city scene shows. Only real, finished ones, each checked against two sources. A place that is not listed here is not rendered. rev = raise it by one after every change of a place, otherwise the computers do not try again. hide = names or Wikidata ids of buildings that are shown in front, so they are left out of the skyline behind. layout = landmarks modelled in metres (agent/cq_models.py): from left to right, s = units per metre on a phone, wide = enlargement on a wide screen; room_after = after which of them (from 0) a phone keeps a gap for the temperature sign; the places are worked out so that nothing is cut or stands in front of another. zones = landmark zones that make up a town without a built-in scene. frame = a picture frame that was already approved. at, km, name = for a small town: its position, how far it reaches in km, and its name, so that it is recognised in every spelling. green = how many trees stand between the houses of a small town, 0 to 1. none = not used any more: a place without monuments is not published. models = landmarks modelled after the program was installed on the computers: city/models/<name>.json, only shapes and colours, with the check sum of the file. shift = metres by which the skyline picture moves to the left, to bring a known tower into the picture of a phone. In zones: keep_drawn = this zone keeps the picture that the app draws.",
  "places": {
   "tlv": {
    "rev": 3,
@@ -343,6 +343,71 @@
     }
    ],
    "room_after": 0
+  },
+  "jaljulia-il": {
+   "rev": 1,
+   "name": "Jaljulia",
+   "at": [
+    32.1536,
+    34.9517
+   ],
+   "km": 1.0,
+   "green": 0.25,
+   "hide": [
+    "Al-Rawda Mosque",
+    "Al Rawda Mosque",
+    "מסגד אל-רוודה",
+    "מסגד אל רוודה",
+    "مسجد الروضة",
+    "Khan Jaljulia",
+    "Jaljulia Khan",
+    "חאן ג'לג'וליה",
+    "החאן הממלוכי",
+    "خان جلجولية"
+   ],
+   "layout": [
+    {
+     "model": "jaljulia_khan",
+     "s": 2.4,
+     "wide": 1.4
+    },
+    {
+     "model": "jaljulia_mosque",
+     "s": 3.0,
+     "wide": 1.4
+    }
+   ],
+   "room_after": 0
+  },
+  "kfar-shmaryahu-il": {
+   "rev": 1,
+   "name": "Kfar Shmaryahu",
+   "at": [
+    32.1838,
+    34.8197
+   ],
+   "km": 1.1,
+   "green": 0.75,
+   "hide": [
+    "היכל הבנים",
+    "Heichal HaBanim",
+    "Heichal Habanim",
+    "מגדל המים",
+    "מגדל המים כפר שמריהו"
+   ],
+   "layout": [
+    {
+     "model": "heichal_habanim",
+     "s": 3.0,
+     "wide": 1.4
+    },
+    {
+     "model": "kfar_shmaryahu_water_tower",
+     "s": 3.0,
+     "wide": 1.4
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -457,6 +522,10 @@
   "givatayim_observatory": "ad439fca4dea3ac0",
   "givatayim_theatre": "f2339525b3019f66",
   "hashahar_tower": "597fdd2e5911b09f",
-  "hi_tower": "4c9dfeaa7190ffcf"
+  "hi_tower": "4c9dfeaa7190ffcf",
+  "jaljulia_mosque": "d30d3f33b9b5d1ad",
+  "jaljulia_khan": "00ef42a999f5a8e7",
+  "kfar_shmaryahu_water_tower": "149640cb198a74f0",
+  "heichal_habanim": "d2674c0d2c88635f"
  }
 }
