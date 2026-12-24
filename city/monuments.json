@@ -258,6 +258,39 @@
     }
    ],
    "room_after": 0
+  },
+  "rishon": {
+   "rev": 1,
+   "hide": [
+    "בית הכנסת הגדול",
+    "Great Synagogue",
+    "Q6794154",
+    "מגדל המים",
+    "Water Tower",
+    "Q16129916",
+    "יקבי כרמל",
+    "יקב כרמל",
+    "כרמל מזרחי",
+    "Carmel Winery"
+   ],
+   "layout": [
+    {
+     "model": "rishon_winery",
+     "s": 2.15,
+     "wide": 1.3
+    },
+    {
+     "model": "rishon_water_tower",
+     "s": 6.2,
+     "wide": 1.35
+    },
+    {
+     "model": "rishon_synagogue",
+     "s": 3.4,
+     "wide": 1.45
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -356,6 +389,9 @@
   "heichal_rosenthal": "9248772d4e316f36",
   "champion_tower": "e4d870b8671b556c",
   "waregem_church": "4924da79273aabb4",
-  "waregem_casier_park": "a307641d8ff41dba"
+  "waregem_casier_park": "a307641d8ff41dba",
+  "rishon_synagogue": "51053227519b0f55",
+  "rishon_water_tower": "070f1b7193744296",
+  "rishon_winery": "6096ca31c9039e73"
  }
 }
