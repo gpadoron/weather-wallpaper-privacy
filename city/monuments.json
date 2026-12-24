@@ -468,6 +468,38 @@
     }
    ],
    "room_after": 0
+  },
+  "ashdod": {
+   "rev": 1,
+   "hide": [
+    "מגדלור אשדוד",
+    "Ashdod Light",
+    "Q2891909",
+    "מונארט",
+    "מרכז אמנויות מונארט",
+    "מוזיאון אשדוד לאמנות",
+    "מצודת אשדוד ים",
+    "מצודת אשדוד-ים",
+    "Minat al-Qal'a"
+   ],
+   "layout": [
+    {
+     "model": "ashdod_yam_fortress",
+     "s": 1.75,
+     "wide": 1.5
+    },
+    {
+     "model": "ashdod_lighthouse",
+     "s": 1.75,
+     "wide": 1.5
+    },
+    {
+     "model": "ashdod_monart",
+     "s": 1.9,
+     "wide": 1.5
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -601,6 +633,9 @@
   "petah_tikva_calatrava_bridge": "3ed0ce539e5247ea",
   "sidna_ali_mosque": "798475f4e9875152",
   "herzliya_water_tower": "aee6f15feaee410d",
-  "herzliya_marina": "7af0e93e8d90634e"
+  "herzliya_marina": "d5752e37d9eda8ef",
+  "ashdod_lighthouse": "c4d8a8ff9eca7fda",
+  "ashdod_monart": "48f2081215097c29",
+  "ashdod_yam_fortress": "0a0aa1955153ffed"
  }
 }
