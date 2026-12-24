@@ -741,6 +741,72 @@
     }
    ],
    "room_after": 0
+  },
+  "budapest": {
+   "rev": 1,
+   "hide": [
+    "Országház",
+    "Parlament",
+    "Hungarian Parliament Building",
+    "Széchenyi lánchíd",
+    "Lánchíd",
+    "Mátyás-templom",
+    "Budavári Nagyboldogasszony-templom",
+    "Nagyboldogasszony-templom",
+    "Matthias Church"
+   ],
+   "layout": [
+    {
+     "model": "matthias_church",
+     "s": 0.92,
+     "wide": 1.4
+    },
+    {
+     "model": "szechenyi_chain_bridge",
+     "s": 0.33,
+     "wide": 1.55
+    },
+    {
+     "model": "hungarian_parliament",
+     "s": 0.56,
+     "wide": 1.45
+    }
+   ],
+   "room_after": 1
+  },
+  "olyka-ua": {
+   "rev": 1,
+   "name": "Olyka",
+   "at": [
+    50.72272,
+    25.81208
+   ],
+   "km": 1.2,
+   "green": 0.6,
+   "hide": [
+    "Олицький замок",
+    "Замок Радзивіллів",
+    "Olyka Castle",
+    "Колегіальний костел Святої Трійці",
+    "Костел Святої Трійці",
+    "Костел Пресвятої Трійці",
+    "Троїцький костел",
+    "Колегіата Святої Трійці",
+    "Holy Trinity Collegiate Church"
+   ],
+   "layout": [
+    {
+     "model": "olyka_castle",
+     "s": 2.35,
+     "wide": 1.35
+    },
+    {
+     "model": "olyka_collegiate",
+     "s": 2.2,
+     "wide": 1.35
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -830,6 +896,40 @@
      "wide": 1.4
     }
    ]
+  },
+  "z-bud-chain-bridge": {
+   "layout": [
+    {
+     "model": "szechenyi_chain_bridge",
+     "s": 0.95,
+     "wide": 1.3
+    }
+   ]
+  },
+  "z-bud-parliament": {
+   "layout": [
+    {
+     "model": "hungarian_parliament",
+     "s": 1.2,
+     "wide": 1.3
+    }
+   ]
+  },
+  "z-bud-castle": {
+   "layout": [],
+   "keep_drawn": true
+  },
+  "z-bud-bastion": {
+   "layout": [],
+   "keep_drawn": true
+  },
+  "z-bud-heroes": {
+   "layout": [],
+   "keep_drawn": true
+  },
+  "z-bud-szechenyi": {
+   "layout": [],
+   "keep_drawn": true
   }
  },
  "models": {
@@ -897,7 +997,12 @@
   "broken_arrow_grain_elevator": "6a9db15f95769435",
   "broken_arrow_school": "0ad12dacec0dd4c7",
   "herzl_reservoir": "2be3d1624fe69f38",
-  "klucze_dietl_palace": "ff8a1722c90e8965"
+  "klucze_dietl_palace": "ff8a1722c90e8965",
+  "hungarian_parliament": "3094b0bbfe804884",
+  "szechenyi_chain_bridge": "980fdcf7ccdb0059",
+  "matthias_church": "86c1d30a7fb3114f",
+  "olyka_castle": "3ea1afc2845ae856",
+  "olyka_collegiate": "8bdbef868243b746"
  },
  "waiting": {
   "mosoaia-ro": {
