@@ -333,5 +333,14 @@
   "bnei_brak_water_tower": "47fc3639c82983eb",
   "heichal_rosenthal": "9248772d4e316f36",
   "champion_tower": "e4d870b8671b556c"
+ },
+ "waiting": {
+  "waregem-be": {
+   "landmarks": [
+    "Kasteel Casier with its park and pump windmill",
+    "Sint-Amandus- en Blasiuskerk"
+   ],
+   "date": "2026-12-24"
+  }
  }
 }
