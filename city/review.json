@@ -12,9 +12,9 @@
    "why": "rendered without its landmarks"
   },
   "dc": {
-   "src": "947d042d003ab9ac",
+   "src": "6875e581ea36cdfc",
    "do": "redo",
-   "why": "rendered with the old kit, new landmark models"
+   "why": "snow"
   },
   "palermo": {
    "src": "51e11d6f202ad02b",
@@ -32,7 +32,17 @@
    "why": "City Hall, Independence Hall and the bridge rebuilt from photos"
   },
   "gyor-hu": {
-   "src": "ee55d9df15b44108",
+   "src": "7f9526304d68a090",
+   "do": "redo",
+   "why": "snow"
+  },
+  "budapest": {
+   "src": "cbe2f21dc03e4668",
+   "do": "redo",
+   "why": "snow"
+  },
+  "klucze-pl": {
+   "src": "783a567f4e82de93",
    "do": "redo",
    "why": "snow"
   }
