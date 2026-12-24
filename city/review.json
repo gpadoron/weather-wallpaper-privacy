@@ -20,6 +20,11 @@
    "src": "51e11d6f202ad02b",
    "do": "redo",
    "why": "gate and cathedral corrected"
+  },
+  "herzliya": {
+   "src": "112ca2bb17629009",
+   "do": "redo",
+   "why": "Herzl on the reservoir added"
   }
  }
 }
