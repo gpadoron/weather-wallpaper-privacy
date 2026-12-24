@@ -1,9 +1,9 @@
 {
  "version": 1,
- "about": "Which monuments each city scene shows. Only real, finished ones, each checked against two sources. A place that is not listed here is not rendered. rev = raise it by one after every change of a place, otherwise the computers do not try again. hide = names or Wikidata ids of buildings that are shown in front, so they are left out of the skyline behind. layout = landmarks modelled in metres (agent/cq_models.py): from left to right, s = units per metre on a phone, wide = enlargement on a wide screen; room_after = after which of them (from 0) a phone keeps a gap for the temperature sign; the places are worked out so that nothing is cut or stands in front of another. zones = landmark zones that make up a town without a built-in scene. frame = a picture frame that was already approved. none = two sources were checked and there is no monument.",
+ "about": "Which monuments each city scene shows. Only real, finished ones, each checked against two sources. A place that is not listed here is not rendered. rev = raise it by one after every change of a place, otherwise the computers do not try again. hide = names or Wikidata ids of buildings that are shown in front, so they are left out of the skyline behind. layout = landmarks modelled in metres (agent/cq_models.py): from left to right, s = units per metre on a phone, wide = enlargement on a wide screen; room_after = after which of them (from 0) a phone keeps a gap for the temperature sign; the places are worked out so that nothing is cut or stands in front of another. zones = landmark zones that make up a town without a built-in scene. frame = a picture frame that was already approved. none = two sources were checked and there is no monument. models = landmarks modelled after the program was installed on the computers: city/models/<name>.json, only shapes and colours, with the check sum of the file. shift = metres by which the skyline picture moves to the left, to bring a known tower into the picture of a phone. In zones: keep_drawn = this zone keeps the picture that the app draws.",
  "places": {
   "tlv": {
-   "rev": 2,
+   "rev": 3,
    "frame": {
     "lat": 32.0725,
     "lon": 34.7915,
@@ -89,11 +89,16 @@
    "none": true
   },
   "tulsa-us": {
-   "zones": [
-    "z-tul-williams-crossing",
-    "z-tul-cityplex"
+   "rev": 2,
+   "shift": 230,
+   "layout": [
+    {
+     "model": "williams_crossing",
+     "s": 1.55,
+     "wide": 1.25
+    }
    ],
-   "hide": []
+   "sources": "Williams Crossing: architecturalrecord.com, sbp.de, worldlandscapearchitect.com (24 December 2026). The towers behind it are the real skyline of downtown (OpenStreetMap), BOK Tower at the left."
   },
   "philly": {},
   "dc": {},
@@ -136,6 +141,44 @@
      "wide": 1.3
     }
    ]
+  },
+  "z-tul-williams-crossing": {
+   "layout": [
+    {
+     "model": "williams_crossing",
+     "s": 1.55,
+     "wide": 1.25
+    }
+   ]
+  },
+  "z-dizengoff": {
+   "layout": [
+    {
+     "model": "dizengoff_fountain",
+     "s": 6.0,
+     "wide": 1.35
+    },
+    {
+     "model": "dizengoff_tower",
+     "s": 1.3,
+     "wide": 1.35
+    }
+   ],
+   "note": "the fountain as it stands since 2018, without the coloured art (Wikipedia, ynet June 2026)"
+  },
+  "z-prg-charles-bridge": {
+   "layout": [],
+   "keep_drawn": true
+  },
+  "z-flo-pontevecchio": {
+   "layout": [],
+   "keep_drawn": true
   }
+ },
+ "models": {
+  "williams_crossing": "2ae3c01a1baf7d65",
+  "tlv_city_hall": "eacdba659823a382",
+  "dizengoff_fountain": "58c5eb60cf5390b6",
+  "dizengoff_tower": "c845647af38bf3e0"
  }
 }
