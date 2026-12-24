@@ -621,6 +621,30 @@
     }
    ],
    "room_after": 0
+  },
+  "gyor-hu": {
+   "rev": 1,
+   "hide": [
+    "Városháza",
+    "Győri Városháza",
+    "Nagyboldogasszony-székesegyház",
+    "Mennyekbe Fölvett Boldogságos Szűz Mária székesegyház",
+    "Győri bazilika",
+    "Bazilika"
+   ],
+   "layout": [
+    {
+     "model": "gyor_city_hall",
+     "s": 1.85,
+     "wide": 1.25
+    },
+    {
+     "model": "gyor_cathedral",
+     "s": 2.1,
+     "wide": 1.25
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -767,6 +791,8 @@
   "okc_first_national": "163b229a5f83c5f6",
   "taq_e_bostan": "d10da768358a218e",
   "marischal_college": "120728d22ec2c246",
-  "girdleness_lighthouse": "0bb863e21ffe39c6"
+  "girdleness_lighthouse": "0bb863e21ffe39c6",
+  "gyor_city_hall": "57bd6b4b5905b539",
+  "gyor_cathedral": "ce4e2b2dfa2d4128"
  }
 }
