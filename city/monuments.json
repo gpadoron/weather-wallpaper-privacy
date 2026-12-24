@@ -924,29 +924,6 @@
      0.5
     ]
    ]
-  },
-  "mosoaia-ro": {
-   "rev": 1,
-   "name": "Moșoaia",
-   "at": [
-    44.81667,
-    24.76667
-   ],
-   "km": 1.2,
-   "green": 0.6,
-   "hide": [
-    "Biserica Sfântul Nicolae",
-    "Biserica Sf. Nicolae",
-    "Biserica \"Sf. Nicolae\""
-   ],
-   "layout": [
-    {
-     "model": "ciocanai_church",
-     "s": 3.6,
-     "wide": 1.35
-    }
-   ],
-   "room_after": 0
   }
  },
  "zones": {
@@ -1145,5 +1122,13 @@
   "olyka_collegiate": "8bdbef868243b746",
   "ciocanai_church": "6dc0ef8624b67226"
  },
- "waiting": {}
+ "waiting": {
+  "mosoaia-ro": {
+   "landmarks": [
+    "church of Mosoaia, 1885-1889, restored 2018-2020 (arhiepiscopiaargesuluisimuscelului.ro, primariamosoaia.ro): not yet known whether it stands in the village with the houses near 44.8275,24.7990"
+   ],
+   "left_out": "church of Ciocanai (model ciocanai_church): it belongs to the separate village Ciocanai, about 2.5 km from those houses",
+   "date": "2026-12-24"
+  }
+ }
 }
