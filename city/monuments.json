@@ -868,5 +868,13 @@
   "route66_gas_pump": "115225ebee1e7eab",
   "broken_arrow_grain_elevator": "6a9db15f95769435",
   "broken_arrow_school": "0ad12dacec0dd4c7"
+ },
+ "waiting": {
+  "mosoaia-ro": {
+   "landmarks": [
+    "church of Ciocanai, 1840, in the commune of Mosoaia (sources: tvrinfo.ro, ziarulprofit.ro; no picture of the whole building found yet)"
+   ],
+   "date": "2026-12-24"
+  }
  }
 }
