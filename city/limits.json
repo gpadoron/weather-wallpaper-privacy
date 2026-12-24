@@ -1,9 +1,9 @@
 {
  "version": 1,
- "rev": 2,
+ "rev": 3,
  "about": "Which places get their own city picture. min_pop = the smallest number of people; density = people per square km, used to work out how far a town reaches from its centre. small = towns below this number of people are shown with their real low houses; buildings, filled, gap = what such a picture needs at least. rev = raise it by one after every change, otherwise places that were turned away do not come back.",
  "default": {
-  "min_pop": 15000,
+  "min_pop": 1500,
   "density": 3500
  },
  "countries": {
