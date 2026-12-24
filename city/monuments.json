@@ -667,6 +667,52 @@
     }
    ],
    "room_after": 0
+  },
+  "sapulpa-us": {
+   "rev": 1,
+   "hide": [
+    "Rock Creek Bridge",
+    "Bridge No. 18 at Rock Creek",
+    "World's Tallest Gas Pump",
+    "Heart of Route 66 Auto Museum"
+   ],
+   "layout": [
+    {
+     "model": "route66_gas_pump",
+     "s": 7.4,
+     "wide": 1.3
+    },
+    {
+     "model": "rock_creek_bridge",
+     "s": 3.05,
+     "wide": 1.25
+    }
+   ],
+   "room_after": 0
+  },
+  "broken-arrow-us": {
+   "rev": 1,
+   "hide": [
+    "Broken Arrow Grain Elevator",
+    "Grain Elevator",
+    "Farmers Market Pavilion",
+    "Rose District Farmers Market",
+    "Central on Main",
+    "Broken Arrow Elementary-Junior High School"
+   ],
+   "layout": [
+    {
+     "model": "broken_arrow_school",
+     "s": 2.1,
+     "wide": 1.55
+    },
+    {
+     "model": "broken_arrow_grain_elevator",
+     "s": 2.6,
+     "wide": 1.35
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -816,7 +862,11 @@
   "girdleness_lighthouse": "0bb863e21ffe39c6",
   "gyor_city_hall": "57bd6b4b5905b539",
   "gyor_cathedral": "ce4e2b2dfa2d4128",
-  "chester_courthouse": "a2626712ea32e6a4",
-  "commodore_barry_bridge": "757ee4772397d374"
+  "chester_courthouse": "19d6f14b381d485c",
+  "commodore_barry_bridge": "757ee4772397d374",
+  "rock_creek_bridge": "14ccb805ae5f2932",
+  "route66_gas_pump": "115225ebee1e7eab",
+  "broken_arrow_grain_elevator": "6a9db15f95769435",
+  "broken_arrow_school": "0ad12dacec0dd4c7"
  }
 }
