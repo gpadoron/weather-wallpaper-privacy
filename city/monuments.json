@@ -196,7 +196,7 @@
    "room_after": 0
   },
   "palermo": {
-   "rev": 2,
+   "rev": 3,
    "hide": [
     "Cattedrale di Palermo",
     "Cattedrale della Santa Vergine Maria Assunta",
@@ -343,11 +343,11 @@
   "us_capitol": "42054b89a54d0dc5",
   "washington_monument": "b9664150473693c9",
   "lincoln_memorial": "4328d85bd3b68132",
-  "palermo_cathedral": "9014f64361e1e61a",
+  "palermo_cathedral": "1d51fbbb61746b4d",
   "teatro_massimo": "252cd1b020d69edb",
-  "porta_nuova": "91b987037cc386c5",
-  "san_giovanni_eremiti": "fd48f41c80fd05b8",
-  "san_cataldo": "dca08640bcf262ab",
+  "porta_nuova": "a6f34bd99a42e2b8",
+  "san_giovanni_eremiti": "472ccaaaf7384155",
+  "san_cataldo": "8dd94a4136c20c05",
   "jefferson_memorial": "2d981f051e16b14d",
   "national_cathedral": "492f64a52293c660",
   "holocaust_memorial": "fd358892c542c226",
