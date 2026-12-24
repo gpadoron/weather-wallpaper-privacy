@@ -1,6 +1,6 @@
 {
  "version": 1,
- "about": "Which monuments each city scene shows. Only real, finished ones, each checked against two sources. A place that is not listed here is not rendered. rev = raise it by one after every change of a place, otherwise the computers do not try again. hide = names or Wikidata ids of buildings that are shown in front, so they are left out of the skyline behind. layout = landmarks modelled in metres (agent/cq_models.py): from left to right, s = units per metre on a phone, wide = enlargement on a wide screen; room_after = after which of them (from 0) a phone keeps a gap for the temperature sign; the places are worked out so that nothing is cut or stands in front of another. zones = landmark zones that make up a town without a built-in scene. frame = a picture frame that was already approved. at, km, name = for a small town: its position, how far it reaches in km, and its name, so that it is recognised in every spelling. green = how many trees stand between the houses of a small town, 0 to 1. none = not used any more: a place without monuments is not published. models = landmarks modelled after the program was installed on the computers: city/models/<name>.json, only shapes and colours, with the check sum of the file. shift = metres by which the skyline picture moves to the left, to bring a known tower into the picture of a phone. In zones: keep_drawn = this zone keeps the picture that the app draws.",
+ "about": "Which monuments each city scene shows. Only real, finished ones, each checked against two sources. A place that is not listed here is not rendered. rev = raise it by one after every change of a place, otherwise the computers do not try again. hide = names or Wikidata ids of buildings that are shown in front, so they are left out of the skyline behind. layout = landmarks modelled in metres (agent/cq_models.py): from left to right, s = units per metre on a phone, wide = enlargement on a wide screen; room_after = after which of them (from 0) a phone keeps a gap for the temperature sign; the places are worked out so that nothing is cut or stands in front of another. zones = landmark zones that make up a town without a built-in scene. frame = a picture frame that was already approved. at, km, name = for a small town: its position, how far it reaches in km, and its name, so that it is recognised in every spelling. not = [[lat, lon, km]]: separate villages inside that reach, too small for the towns list; the picture is not shown there. green = how many trees stand between the houses of a small town, 0 to 1. none = not used any more: a place without monuments is not published. models = landmarks modelled after the program was installed on the computers: city/models/<name>.json, only shapes and colours, with the check sum of the file. shift = metres by which the skyline picture moves to the left, to bring a known tower into the picture of a phone. In zones: keep_drawn = this zone keeps the picture that the app draws.",
  "places": {
   "tlv": {
    "rev": 3,
@@ -806,7 +806,14 @@
      "wide": 1.35
     }
    ],
-   "room_after": 0
+   "room_after": 0,
+   "not": [
+    [
+     50.726,
+     25.823,
+     0.55
+    ]
+   ]
   },
   "mosoaia-ro": {
    "rev": 1,

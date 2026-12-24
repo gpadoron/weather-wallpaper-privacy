@@ -124,6 +124,9 @@ def publish(slug, repo):
     assert rule is not None, "no monument list"
     ar = m.get("area"); num = lambda v, lo, hi: isinstance(v, (int, float)) and lo <= v <= hi
     assert ar is None or (num(ar["km"], .5, 40) and len(ar["not"]) <= 60 and all(len(q) == 3 and num(q[0], -85, 85) and num(q[1], -180, 180) and num(q[2], .1, 40) for q in ar["not"])), "bad area"
+    if rule.get("not"):     # separate villages inside the reach that are too small for the towns list of the computers
+        assert all(len(q) == 3 and num(q[0], -85, 85) and num(q[1], -180, 180) and num(q[2], .1, 40) for q in rule["not"]), "bad not"
+        ar = {"km": (ar or m)["km"], "not": (ar or {"not": []})["not"] + rule["not"]}
     assert m["id"] in m["mons"], "the monuments are missing: not published"
     old = next((c for c in ix["cities"] if c["id"] == m["id"]), None); v = (old["v"] if old else 1) + 1     # v1 = the first files, without monuments
     new = {}; own = lambda i: {"dir": folder(i)} if DIRS else {}
