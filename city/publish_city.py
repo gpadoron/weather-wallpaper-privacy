@@ -8,6 +8,8 @@ No secret is needed: the server only shows cities that passed all checks, and it
    publish_city.py redo <slug> <repoDir> "<why>"     same file: render again (a ready city, or a published one)
    publish_city.py check <repoDir>                   every picture that index.json names is there and is the right one; how full the folders are
    publish_city.py move <repoDir>                    OFF until DIRS: copies the pictures to folders of their own and writes "dir" in index.json
+   publish_city.py snow <repoDir> [n]                published places without a snow picture, those with snow in the forecast first (city/snow_first.json);
+                                                     with n: asks the computers to render the first n of them again ("redo" in review.json)
    publish_city.py clean <repoDir> [do]              shows the picture versions that nothing names any more; "do" removes them, OFF until CLEAN
 After publish, reject, redo or a change of monuments.json: git add city, commit, push. The server reads it within about 10-20 minutes."""
 import hashlib, io, json, math, os, re, subprocess, sys, time, urllib.request
@@ -61,8 +63,10 @@ def pictures(ix):
     out = {}
     for c in ix.get("cities", []) + ix.get("base", []):
         for k in KINDS: out[at(c, "%s_%s_v%d.webp" % (c["id"], k, c["v"]))] = c["files"][k]
+        if "snow" in c: out[at(c, "%s_snow_v%d.webp" % (c["id"], c["v"]))] = c["snow"]        # beside "files", never inside: the app may go without it
     for i, m in ix.get("mons", {}).items():
         for k in MON: out[at(m, "%s_mon_%s_v%d.webp" % (i, k, m["v"]))] = m["files"][k]
+        if "snow" in m: out[at(m, "%s_mon_snow_v%d.webp" % (i, m["v"]))] = m["snow"]
     return out
 
 
@@ -115,6 +119,18 @@ def clean(repo, do):
     assert not check(repo); print("removed. Next: git add -A city, commit, push")
 
 
+def same(repo, name, new):
+    """Is the new picture the one that is out already? Two renderings of the same models differ by a little noise only."""
+    try: import numpy as np; from PIL import Image
+    except ImportError: return False        # then it counts as a new picture, as before
+    p = os.path.join(repo, "city", name)
+    if not os.path.isfile(p): return False
+    a, b = (np.asarray(Image.open(q).convert("RGBA")).astype(int) for q in (p, io.BytesIO(new)))
+    if a.shape != b.shape: return False
+    a, b = (np.concatenate([q[..., :3] * q[..., 3:] // 255, q[..., 3:]], -1) for q in (a, b)); d = abs(a - b).max(-1); seen = max(1, int((b[..., 3] > 8).sum()))
+    return (d > 40).sum() < .002 * seen and (abs(a - b)[..., 3] > 127).sum() < .0005 * seen
+
+
 def publish(slug, repo):
     raw = fil(slug, "meta"); m = json.loads(raw); d = os.path.join(repo, "city"); ip = os.path.join(d, "index.json")
     ix = load(repo, "index.json", {"version": 1, "cities": [], "mons": {}})
@@ -129,19 +145,35 @@ def publish(slug, repo):
         ar = {"km": (ar or m)["km"], "not": (ar or {"not": []})["not"] + rule["not"]}
     assert m["id"] in m["mons"], "the monuments are missing: not published"
     old = next((c for c in ix["cities"] if c["id"] == m["id"]), None); v = (old["v"] if old else 1) + 1     # v1 = the first files, without monuments
-    new = {}; own = lambda i: {"dir": folder(i)} if DIRS else {}
-    for k in KINDS: new[at(own(m["id"]), "%s_%s_v%d.webp" % (m["id"], k, v))] = webp(fil(slug, k), m["files"][k])
+    new = {}; own = lambda i: {"dir": folder(i)} if DIRS else {}; kept = lambda e: {"dir": e["dir"]} if "dir" in e else {}
+    def snow(kind, want):       # optional: a picture with snow must never stop a city
+        try: return webp(fil(slug, kind), want) if want else None
+        except Exception as e: print("no snow picture:", kind, type(e).__name__, e); return None
+    # Asked for because of the snow alone: the same buildings in the same places are enough, and the night pictures that are out stay (their windows were tuned after the rendering).
+    only_snow = bool(old) and load(repo, "review.json", {"places": {}})["places"].get(slug, {}).get("why") == "snow"
+    # When only the snow is new, the pictures that phones already hold stay as they are (same version), and the snow is added to them.
+    def entry(e, first, kinds, name, files, nv):
+        b = {k: webp(fil(slug, first + k), files[k]) for k in kinds}
+        if e and all(same(repo, at(e, name % (k, e["v"])), b[k]) for k in kinds if not only_snow or k in ("day", "depth")): return e["v"], kept(e), e["files"], True
+        for k in kinds: new[at(own(m["id"] if not first else name.split("_mon_")[0]), name % (k, nv))] = b[k]
+        return nv, own(m["id"] if not first else name.split("_mon_")[0]), files, False
+    v, place, files, stays = entry(old, "", KINDS, m["id"] + "_%s_v%d.webp", m["files"], v)
+    s = snow("snow", m.get("snow")); sn = {"snow": m["snow"]} if s else {}
+    if s: new[at(place, "%s_snow_v%d.webp" % (m["id"], v))] = s
     for sid, x in m["mons"].items():
-        mv = ix["mons"].get(sid, {"v": 0})["v"] + 1
-        for k in MON: new[at(own(sid), "%s_mon_%s_v%d.webp" % (sid, k, mv))] = webp(fil(slug, "m%d_%s" % (x["n"], k)), x["files"][k])
-        ix["mons"][sid] = dict(v=mv, **own(sid), px=x["px"], w=x["w"], h=x["h"], items=x["items"], files=x["files"])
-    ix["cities"] = [c for c in ix["cities"] if c["id"] != m["id"]] + [dict(id=m["id"], v=v, **own(m["id"]), src=src(raw), cfg=m["cfg"], lat=m["lat"], lon=m["lon"], km=m["km"], **({"area": ar} if ar else {}), **({"low": True} if m.get("low") else {}), nomon=bool(m["nomon"]), scene=m["scene"], files=m["files"])]
+        o = ix["mons"].get(sid); fits = o and [o["px"], o["w"], o["h"], [i["box"] for i in o["items"]], [i["x0"] for i in o["items"]]] == [x["px"], x["w"], x["h"], [i["box"] for i in x["items"]], [i["x0"] for i in x["items"]]]
+        mv, mp, mf, _ = entry(o if fits else None, "m%d_" % x["n"], MON, sid + "_mon_%s_v%d.webp", x["files"], (o or {"v": 0})["v"] + 1)
+        b = snow("m%d_snow" % x["n"], x.get("snow")) if s else None         # no snow on monuments that stand in front of a city without it
+        if b: new[at(mp, "%s_mon_snow_v%d.webp" % (sid, mv))] = b
+        ix["mons"][sid] = dict(v=mv, **mp, px=x["px"], w=x["w"], h=x["h"], items=x["items"], files=mf, **({"snow": x["snow"]} if b else {}))
+    ix["cities"] = [c for c in ix["cities"] if c["id"] != m["id"]] + [dict(id=m["id"], v=v, **place, src=src(raw), cfg=m["cfg"], lat=m["lat"], lon=m["lon"], km=m["km"], **({"area": ar} if ar else {}), **({"low": True} if m.get("low") else {}), nomon=bool(m["nomon"]), scene=m["scene"], files=files, **sn)]
     for n, b in new.items(): os.makedirs(os.path.dirname(os.path.join(d, n)), exist_ok=True); open(os.path.join(d, n), "wb").write(b)
     t = json.dumps(ix, separators=(",", ":"), ensure_ascii=False); assert len(t) < 1_500_000
     open(ip, "w", encoding="utf-8").write(t)
     r = load(repo, "review.json", {"version": 1, "places": {}})       # a new picture can come out exactly like the one that was sent back: then the old decision must not send it back again
     if r["places"].get(slug, {}).get("src") == src(raw): r["places"].pop(slug); json.dump(r, open(os.path.join(d, "review.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print("written", len(new), "files,", sum(map(len, new.values())) // 1024, "KB. Next: git add city, commit 'city: add %s', push" % m["name"])
+    assert not [q for q in check(repo) if q.split(" ")[0] in new], "written wrong: do not commit"
+    print("only the snow is new, version %d stays." % v if stays else "version %d." % v, "written", len(new), "files,", sum(map(len, new.values())) // 1024, "KB. Next: git add city, commit 'city: add %s', push" % m["name"])
 
 
 def decide(slug, repo, do, why):
@@ -151,6 +183,19 @@ def decide(slug, repo, do, why):
     assert s, "nothing to decide on"
     r = load(repo, "review.json", {"version": 1, "places": {}}); r["places"][slug] = {"src": s, "do": do, "why": why[:200]}
     json.dump(r, open(os.path.join(repo, "city", "review.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1); print("written, now commit and push")
+
+
+def snow_list(repo, n):
+    """Places without snow. A place goes back to the computers once: when that rendering has no snow either, look why."""
+    ix = load(repo, "index.json", {"cities": []}); r = load(repo, "review.json", {"version": 1, "places": {}}); first = load(repo, "snow_first.json", {"order": []})["order"]
+    left = [c for c in ix["cities"] if "snow" not in c]; pos = {i: k for k, i in enumerate(first)}; left.sort(key=lambda c: (pos.get(c["id"], len(pos)), c["id"]))
+    asked = {c["id"]: r["places"][c["id"]].get("src") == c.get("src") for c in left if r["places"].get(c["id"], {}).get("why") == "snow"}
+    busy = [c["id"] for c in left if c["id"] not in asked and r["places"].get(c["id"], {}).get("src") == c.get("src")]        # waits for something else: do not overwrite
+    todo = [c for c in left if c["id"] not in asked and c["id"] not in busy]
+    print("without snow: %d. asked for: %s. rendered again and still without: %s. in review for another reason: %s" % (len(left), *(", ".join(q) or "-" for q in ([i for i in asked if asked[i]], [i for i in asked if not asked[i]], busy)))); print("next:", ", ".join(c["id"] for c in todo) or "-")
+    if not n: return
+    for c in todo[:n]: r["places"][c["id"]] = {"src": c["src"], "do": "redo", "why": "snow"}
+    json.dump(r, open(os.path.join(repo, "city", "review.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1); print("written for:", ", ".join(c["id"] for c in todo[:n]) + ". Now commit and push")
 
 
 a = sys.argv[1:]
@@ -170,5 +215,6 @@ elif a[0] in ("reject", "redo"): decide(a[1], a[2], a[0], a[3])
 elif a[0] == "check":
     bad = check(a[1]); pics = on_disk(a[1]); top = len(os.listdir(os.path.join(a[1], "city"))); size = sum(os.path.getsize(os.path.join(w, f)) for w, _, fs in os.walk(os.path.join(a[1], "city")) for f in fs)
     print("\n".join(bad) or "all pictures that index.json names are there and right"); print("%d pictures on disk, %d named; %d entries in city/ (GitHub advises at most 3000), %.1f MB in all" % (len(pics), len(pictures(load(a[1], "index.json", {}))), top, size / 1e6)); sys.exit(1 if bad else 0)
+elif a[0] == "snow": snow_list(a[1], int(a[2]) if len(a) > 2 else 0)
 elif a[0] == "move": move(a[1])
 elif a[0] == "clean": clean(a[1], a[2:] == ["do"])

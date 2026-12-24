@@ -1,0 +1,16 @@
+{
+ "checked": "2026-12-24",
+ "note": "Published places in the order in which they get a snow picture. First those with snow in the forecast of Dec 24 (what it says is beside the name), then colder places, then the rest by name. Look at the forecasts again when more than a week has passed.",
+ "why": {
+  "gyor-hu": "Jan 1 to 3, about 5 cm",
+  "budapest": "sleet on Dec 31, same weather system as Gyor",
+  "dc": "Dec 25 before 7 a.m., less than half an inch",
+  "klucze-pl": "Dec 25 and 26, light, forecast of the region",
+  "olyka-ua": "rain and snow showers Jan 5 and 6, forecast of Lutsk",
+  "aberdeen-gb": "wintry showers Jan 1, 30%",
+  "philly": "a few flakes on Dec 25",
+  "chester-us": "as Philadelphia",
+  "waregem-be": "wintry showers possible at the turn of the year"
+ },
+ "order": ["gyor-hu", "budapest", "dc", "klucze-pl", "olyka-ua", "aberdeen-gb", "philly", "chester-us", "waregem-be", "tulsa-us", "broken-arrow-us", "sapulpa-us", "oklahoma-city-us"]
+}
