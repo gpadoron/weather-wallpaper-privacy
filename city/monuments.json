@@ -500,6 +500,31 @@
     }
    ],
    "room_after": 0
+  },
+  "kfar-saba-il": {
+   "rev": 1,
+   "hide": [
+    "החאן",
+    "הח'אן",
+    "עיריית כפר סבא",
+    "נבי ימין",
+    "קבר בנימין",
+    "Nabi Yamin",
+    "Tomb of Benjamin"
+   ],
+   "layout": [
+    {
+     "model": "kfar_saba_khan",
+     "s": 3.6,
+     "wide": 1.5
+    },
+    {
+     "model": "nabi_yamin_sebil",
+     "s": 5.2,
+     "wide": 1.4
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -636,6 +661,8 @@
   "herzliya_marina": "d5752e37d9eda8ef",
   "ashdod_lighthouse": "c4d8a8ff9eca7fda",
   "ashdod_monart": "48f2081215097c29",
-  "ashdod_yam_fortress": "0a0aa1955153ffed"
+  "ashdod_yam_fortress": "0a0aa1955153ffed",
+  "kfar_saba_khan": "1cea3a428eb74fe1",
+  "nabi_yamin_sebil": "3eadc0d798aae0ce"
  }
 }
