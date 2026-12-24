@@ -137,7 +137,7 @@
    "sources": "Williams Crossing: architecturalrecord.com, sbp.de, worldlandscapearchitect.com (24 December 2026). The towers behind it are the real skyline of downtown (OpenStreetMap), BOK Tower at the left."
   },
   "philly": {
-   "rev": 4,
+   "rev": 5,
    "frame": {
     "lat": 39.9535,
     "lon": -75.17,
@@ -153,7 +153,7 @@
     {
      "model": "ben_franklin_bridge",
      "s": 0.25,
-     "wide": 1.4
+     "wide": 1.35
     },
     {
      "model": "independence_hall",
@@ -837,9 +837,9 @@
   "tlv_city_hall": "eacdba659823a382",
   "dizengoff_fountain": "58c5eb60cf5390b6",
   "dizengoff_tower": "c845647af38bf3e0",
-  "philly_city_hall": "f7c232345ab8ec6a",
-  "independence_hall": "6d7aa3666ccfcb0b",
-  "ben_franklin_bridge": "bee639fb3ab58b2c",
+  "philly_city_hall": "7e48bfd62e0d5c54",
+  "independence_hall": "0727f19909d7cdc0",
+  "ben_franklin_bridge": "ad7ede2108bd4973",
   "one_liberty_place": "ec2fa765afd0e071",
   "us_capitol": "42054b89a54d0dc5",
   "washington_monument": "b9664150473693c9",
