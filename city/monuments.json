@@ -722,6 +722,25 @@
     }
    ],
    "room_after": 0
+  },
+  "klucze-pl": {
+   "rev": 1,
+   "green": 0.5,
+   "hide": [
+    "Pałac Dietla",
+    "Pałac Dietlów",
+    "Pałacyk Dietla",
+    "Dworek Dietla",
+    "Centrum Usług Społecznych Gminy Klucze"
+   ],
+   "layout": [
+    {
+     "model": "klucze_dietl_palace",
+     "s": 4.9,
+     "wide": 1.3
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -877,7 +896,8 @@
   "route66_gas_pump": "115225ebee1e7eab",
   "broken_arrow_grain_elevator": "6a9db15f95769435",
   "broken_arrow_school": "0ad12dacec0dd4c7",
-  "herzl_reservoir": "268c4bc42f215fb2"
+  "herzl_reservoir": "268c4bc42f215fb2",
+  "klucze_dietl_palace": "ff8a1722c90e8965"
  },
  "waiting": {
   "mosoaia-ro": {
