@@ -27,9 +27,9 @@
    "why": "Herzl against the open sky on a phone"
   },
   "philly": {
-   "src": "2ad16e41dacdc939",
+   "src": "cff17d436d8079b7",
    "do": "redo",
-   "why": "City Hall, Independence Hall and the bridge rebuilt from photos"
+   "why": "snow"
   },
   "gyor-hu": {
    "src": "7f9526304d68a090",
@@ -43,6 +43,21 @@
   },
   "klucze-pl": {
    "src": "783a567f4e82de93",
+   "do": "redo",
+   "why": "snow"
+  },
+  "olyka-ua": {
+   "src": "540b8e5d5976350b",
+   "do": "redo",
+   "why": "snow"
+  },
+  "aberdeen-gb": {
+   "src": "11c795255c92f7cd",
+   "do": "redo",
+   "why": "snow"
+  },
+  "chester-us": {
+   "src": "acfdc396cbe0c05b",
    "do": "redo",
    "why": "snow"
   }
