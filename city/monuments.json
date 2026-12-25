@@ -1729,6 +1729,47 @@
     }
    ],
    "room_after": 0
+  },
+  "yakutsk-ru": {
+   "rev": 1,
+   "hide": [
+    "Градоякутский Преображенский собор",
+    "Градоякутский Преображенский кафедральный собор",
+    "Преображенский собор",
+    "Спасо-Преображенский собор",
+    "Триумф",
+    "Спортивный комплекс «Триумф»",
+    "Спортивно-зрелищный комплекс «Триумф»",
+    "Центр спортивной подготовки «Триумф»",
+    "Башня Якутского острога",
+    "Башня Ленского острога"
+   ],
+   "layout": [
+    {
+     "model": "yakutsk_cathedral",
+     "s": 2.1,
+     "wide": 1.35,
+     "at": [
+      62.024,
+      129.7364
+     ]
+    },
+    {
+     "model": "yakutsk_ostrog_tower",
+     "s": 3.6,
+     "wide": 1.35
+    },
+    {
+     "model": "yakutsk_triumph",
+     "s": 0.97,
+     "wide": 1.35,
+     "at": [
+      62.0189,
+      129.6985
+     ]
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -1960,7 +2001,10 @@
   "verona_ponte_pietra": "3dc69c0900d0e03d",
   "desenzano_lighthouse": "159ee88898727eb0",
   "desenzano_porto_vecchio": "f0c4cfe3b8458750",
-  "desenzano_castle": "f9a55edf43b35d4d"
+  "desenzano_castle": "f9a55edf43b35d4d",
+  "yakutsk_cathedral": "c9f59c36a65cca6c",
+  "yakutsk_ostrog_tower": "364c1a3387bc632d",
+  "yakutsk_triumph": "7475587f167b7888"
  },
  "waiting": {
   "mosoaia-ro": {
