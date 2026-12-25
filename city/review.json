@@ -160,6 +160,30 @@
   "montreal": {
    "do": "done",
    "at": 1798215108
+  },
+  "mountain-view-us": {
+   "do": "done",
+   "at": 1798218120
+  },
+  "sf": {
+   "do": "done",
+   "at": 1798218120
+  },
+  "sf-downtown": {
+   "do": "done",
+   "at": 1798218120
+  },
+  "sf-north-beach": {
+   "do": "done",
+   "at": 1798218120
+  },
+  "sf-marina": {
+   "do": "done",
+   "at": 1798218121
+  },
+  "sf-civic": {
+   "do": "done",
+   "at": 1798218121
   }
  }
 }

@@ -21,6 +21,7 @@ KINDS = ("day", "dark", "litA", "litB", "depth"); MON = ("day", "dark", "lit"); 
 ID = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
 # Both stay off until app version 755 is out: 752 to 754 do not know "dir", and a phone keeps its copy of index.json for up to 6 hours.
 DIRS = False         # new pictures go to a folder of their own, and their entry in index.json says which ("dir")
+OWN_HILLS = ("haifa", "nazareth", "safed", "genoa", "oslo", "kyiv")     # the app draws the hills of these cities itself and never takes others
 HILLS_ON = False     # pictures with real hills or a lake in front (kit v13): the first ones are looked at by a person. Until this is True they are published only with LOOKED=1 in the environment, and the routine leaves them waiting
 CLEAN = False        # "clean ... do" may remove old picture versions
 SNOWY = ((31.78, 35.20, 9), (32.965, 35.496, 5), (33.24, 35.765, 9))      # Jerusalem, Safed, the northern Golan: latitude, longitude, km
@@ -192,7 +193,7 @@ def publish(slug, repo):
         for k in kinds: new[at(own(m["id"] if not first else name.split("_mon_")[0]), name % (k, nv))] = b[k]
         return nv, own(m["id"] if not first else name.split("_mon_")[0]), files, False
     hl = {}
-    if set(m.get("hills") or {}) == set(HILLS) and not part and not m["cfg"]:      # optional like the snow. Built-in cities draw their own hills
+    if set(m.get("hills") or {}) == set(HILLS) and (part["of"] if part else m["cfg"]) not in OWN_HILLS:      # optional like the snow
         try: hl = {k: hill(fil(slug, "h_" + k), m["hills"][k]) for k in HILLS}
         except Exception as e: print("no hills:", type(e).__name__, e); hl = {}
     def hills_same(e): return set(e.get("hills", {})) == (set(HILLS) if hl else set()) and all(same(repo, at(e, "%s_hills_%s_v%d.webp" % (e["id"], k, e["v"])), hl[k]) for k in ("day", "dark") if hl)
