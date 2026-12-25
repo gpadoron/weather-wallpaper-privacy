@@ -82,10 +82,8 @@
    "why": "snow"
   },
   "ashdod": {
-   "src": "dd973d1da23c7490",
-   "do": "retry",
-   "at": 1798186714,
-   "why": "snow"
+   "do": "done",
+   "at": 1798207046
   },
   "givatayim": {
    "src": "051dae4b892e3ec5",
@@ -108,14 +106,12 @@
    "why": "snow"
   },
   "pt": {
-   "src": "9c93415856c944d3",
-   "do": "redo",
-   "why": "snow"
+   "do": "done",
+   "at": 1798207046
   },
   "rehovot-il": {
-   "src": "d2f0165cee14d8dd",
-   "do": "redo",
-   "why": "snow"
+   "do": "done",
+   "at": 1798207046
   },
   "rg": {
    "src": "06da1b0822c94419",
@@ -133,9 +129,28 @@
    "why": "snow"
   },
   "budapest-buda": {
-   "src": "5be48ffb41998f9d",
-   "do": "redo",
-   "why": "St. Stephen's Basilica stands in the skyline as an office block"
+   "do": "done",
+   "at": 1798207040
+  },
+  "verona": {
+   "do": "done",
+   "at": 1798207039
+  },
+  "verona-center": {
+   "do": "done",
+   "at": 1798207039
+  },
+  "verona-west": {
+   "do": "done",
+   "at": 1798207039
+  },
+  "verona-north": {
+   "do": "done",
+   "at": 1798207039
+  },
+  "budapest-pest": {
+   "do": "done",
+   "at": 1798207039
   }
  }
 }

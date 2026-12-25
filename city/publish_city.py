@@ -23,6 +23,7 @@ ID = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
 DIRS = False         # new pictures go to a folder of their own, and their entry in index.json says which ("dir")
 HILLS_ON = False     # pictures with real hills or a lake in front (kit v13): the first ones are looked at by a person. Until this is True they are published only with LOOKED=1 in the environment, and the routine leaves them waiting
 CLEAN = False        # "clean ... do" may remove old picture versions
+SNOWY = ((31.78, 35.20, 9), (32.965, 35.496, 5), (33.24, 35.765, 9))      # Jerusalem, Safed, the northern Golan: latitude, longitude, km
 KEEP_H = 48          # hours that a picture stays after index.json stopped naming it
 DIR = re.compile(r"^[a-z0-9_-]{1,32}(/[a-z0-9_-]{1,32}){0,2}$")
 PIC = re.compile(r"^[a-z0-9][a-z0-9_-]*_v[0-9]+\.webp$", re.I)
@@ -63,6 +64,12 @@ def hill(b, want):
     webp(b, want); from PIL import Image
     assert Image.open(io.BytesIO(b)).size == (3600, 600), "hills of a wrong size"
     return b
+
+
+def no_snow(la, lo):
+    """Israel and its close surroundings, where snow does not lie: no snow picture is published there (Doron, Dec 25), even when a computer made one. Only the places that really get snow have it."""
+    if any(math.hypot((la - a) * 111, (lo - b) * 94) <= r for a, b, r in SNOWY): return False
+    return 29.4 <= la <= 33.34 and 34.2 <= lo <= (35.9 if la >= 32.7 else 35.57) and not (la > 33.1 and lo < 35.5) and not (la < 31.2 and (lo - 34.2) * 1.95 < 31.33 - la and lo < 34.95)
 
 
 def folder(i):
@@ -194,7 +201,9 @@ def publish(slug, repo):
     else:
         hd = {"hills": {k: m["hills"][k] for k in HILLS}} if hl else {}
         for k, b in hl.items(): new[at(place, "%s_hills_%s_v%d.webp" % (m["id"], k, v))] = b
-    s = snow("snow", m.get("snow")); sn = {"snow": m["snow"]} if s else {}
+    dry = no_snow(*(part["at"] if part else (m["lat"], m["lon"])))
+    if dry and m.get("snow"): print("left out: the snow picture, snow does not lie there")
+    s = None if dry else snow("snow", m.get("snow")); sn = {"snow": m["snow"]} if s else {}
     if s: new[at(place, "%s_snow_v%d.webp" % (m["id"], v))] = s
     for sid, x in m["mons"].items():
         if only_snow and sid not in ix["mons"]: print("left out:", sid, "- new monuments, and this rendering was asked for because of the snow alone. Look at them, and publish them with a redo for another reason"); continue
@@ -237,7 +246,7 @@ def retry(slug, repo, why):
 def snow_list(repo, n):
     """Places without snow. A place goes back to the computers once: when that rendering has no snow either, look why."""
     ix = load(repo, "index.json", {"cities": []}); r = load(repo, "review.json", {"version": 1, "places": {}}); first = load(repo, "snow_first.json", {"order": []})["order"]
-    left = [c for c in ix["cities"] + areas(ix) if "snow" not in c]; pos = {i: k for k, i in enumerate(first)}; left.sort(key=lambda c: (pos.get(c["id"], len(pos)), c["id"]))
+    left = [c for c in ix["cities"] + areas(ix) if "snow" not in c and not no_snow(c["lat"], c["lon"])]; pos = {i: k for k, i in enumerate(first)}; left.sort(key=lambda c: (pos.get(c["id"], len(pos)), c["id"]))
     asked = {c["id"]: r["places"][c["id"]].get("src") == c.get("src") for c in left if r["places"].get(c["id"], {}).get("why") == "snow"}
     busy = [c["id"] for c in left if c["id"] not in asked and r["places"].get(c["id"], {}).get("src") == c.get("src")]        # waits for something else: do not overwrite
     todo = [c for c in left if c["id"] not in asked and c["id"] not in busy]
