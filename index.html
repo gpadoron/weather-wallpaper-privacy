@@ -133,6 +133,8 @@ small{color:#555}
 <p>להכנת התמונה נפתחת בשרת גם רשומת עבודה על היישוב: השם, המרכז, שעת הפתיחה ומספרי הבקשות וההתקנות. רשומה כזו נפתחת גם אחרי בקשה לפי סעיף 5.7. היא לא מקושרת אליך, ויכולה להישמר בלי הגבלת זמן. התמונה המוכנה זמינה לכל המשתמשים.</p>
 <h3>5.8 סטטיסטיקת דיוק התחזית הקצרה</h3>
 <p>כדי לבדוק אם תחזית הגשם הקצרה מדויקת, האפליקציה שולחת מדי פעם (עד פעם ב-6 שעות) מונים מצטברים: יום, מדינה, מקור הנתונים, טווח זמן ותוצאה (פגיעה, החטאה, התראת שווא), יחד עם גרסת האפליקציה ומספר אקראי חדש לכל שליחה. אין בהם מיקום, לא המזהה האקראי ולא כתובת IP. המונים נשמרים עד 365 יום, והמספר האקראי של השליחה עד 14 יום.</p>
+<h3>5.8א ספירת סוג הנוף</h3>
+<p>כדי לדעת כמה מכשירים מציגים כל סוג נוף, כשהטפט החי של Outside פעיל האפליקציה שולחת לשרת שלנו, לכל היותר פעם ביום, מילה אחת עם סוג הנוף (עיר, חוף, ירוק, סוואנה, מדבר, תמונה אישית או ללא), בלי מיקום, בלי מזהה ובלי התמונה עצמה. השרת שומר רק את מספר המכשירים לכל סוג בכל יום, עד 365 יום.</p>
 <h3>5.9 התראות למפתח</h3>
 <p>על דיווח חדש ועל תמונה שממתינה לבדיקה אנחנו מקבלים התראה דרך השירות ntfy.sh. ההתראה כוללת את סוג הדיווח, מיקום מעוגל לכ-1 ק"מ, מספר הדיווח וגרסת האפליקציה, בלי המזהה האקראי.</p>
 <h3>5.10 כתובת IP</h3>
@@ -178,6 +180,7 @@ small{color:#555}
 <li>בקשות ליישובים מועדפים: 90 יום אחרי הבקשה האחרונה, בלי מזהה.</li>
 <li>רשומת עבודה להכנת תמונה של יישוב: בלי הגבלת זמן, בלי מזהה.</li>
 <li>מוני דיוק התחזית: 365 יום.</li>
+<li>ספירת סוג הנוף: 365 יום, בלי מזהה.</li>
 <li>מונים מצטברים לפי משבצות של 5 ק"מ: בלי הגבלת זמן, בלי מזהה.</li>
 <li>גיבוב IP של הממסר: כ-2 דקות.</li>
 </ul>
@@ -321,6 +324,8 @@ A confirmation is deleted with the report. A like is kept as a hash for up to 30
 <p>To prepare the picture, the server also opens a work record for the town: its name, its centre, the time it was opened, and the numbers of requests and installations. Such a record is also opened after a request described in 5.7. It is not linked to you and may be kept without a time limit. The finished picture is available to all users.</p>
 <h3>5.8 Short-range rain forecast accuracy statistics</h3>
 <p>To check whether the short-range rain forecast is accurate, the app sends aggregated counts from time to time (at most every 6 hours): day, country, data source, time range and result (hit, miss, false alarm), together with the app version and a new random number for each upload. They contain no location, not the random identifier and no IP address. The counts are kept for up to 365 days, and the upload number for up to 14 days.</p>
+<h3>5.8a Scenery count</h3>
+<p>To know how many devices show each kind of scenery, while the Outside live wallpaper is active the app sends our server, at most once a day, a single word with the kind of scenery (city, beach, green, savanna, desert, own photo or none), without location, without an identifier and without the photo itself. The server keeps only the number of devices per kind per day, for up to 365 days.</p>
 <h3>5.9 Notifications to the developer</h3>
 <p>For a new report and for a photo waiting for review, we receive a notification through the ntfy.sh service. It contains the report type, a location rounded to about 1 km, the report number and the app version, without the random identifier.</p>
 <h3>5.10 IP address</h3>
@@ -366,6 +371,7 @@ A confirmation is deleted with the report. A like is kept as a hash for up to 30
 <li>Requests for favourite towns: 90 days after the last request, with no identifier.</li>
 <li>Work record for a town picture: no time limit, no identifier.</li>
 <li>Forecast accuracy counts: 365 days.</li>
+<li>Scenery count: 365 days, no identifier.</li>
 <li>Aggregated counts by 5 km cells: no time limit, no identifier.</li>
 <li>IP hash for the IMS relay: about 2 minutes.</li>
 </ul>
