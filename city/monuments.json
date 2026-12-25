@@ -2131,7 +2131,12 @@
      "wide": 1.4
     }
    ],
-   "room_after": 0
+   "room_after": 0,
+   "view": [
+    41.385,
+    2.175,
+    312
+   ]
   }
  },
  "zones": {
@@ -2266,6 +2271,31 @@
    ]
   },
   "z-bud-elisabeth": {
+   "layout": [],
+   "keep_drawn": true
+  },
+  "z-bcn-sagrada": {
+   "layout": [
+    {
+     "model": "bcn_sagrada_familia",
+     "s": 1.0,
+     "wide": 1.25
+    }
+   ]
+  },
+  "z-bcn-batllo": {
+   "layout": [],
+   "keep_drawn": true
+  },
+  "z-bcn-colom": {
+   "layout": [],
+   "keep_drawn": true
+  },
+  "z-bcn-glories": {
+   "layout": [],
+   "keep_drawn": true
+  },
+  "z-barcelona-el-prat-old-tower": {
    "layout": [],
    "keep_drawn": true
   }
