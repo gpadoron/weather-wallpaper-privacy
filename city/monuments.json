@@ -924,6 +924,72 @@
      0.5
     ]
    ]
+  },
+  "montreal": {
+   "rev": 1,
+   "hide": [
+    "1000 de La Gauchetière",
+    "1000 De La Gauchetière",
+    "Le 1000",
+    "Le 1000 De La Gauchetière",
+    "Basilique Notre-Dame",
+    "Basilique Notre-Dame de Montréal",
+    "Notre-Dame Basilica",
+    "Biosphère",
+    "Biosphère de Montréal",
+    "Montreal Biosphere",
+    "Pont Jacques-Cartier",
+    "Jacques Cartier Bridge"
+   ],
+   "left_out": "Olympic Stadium: its roof is being replaced and is not finished (enr.com, 1 December 2026; planned for 2028). Saint Joseph's Oratory: no source on the state of the works on the dome today. Add them when that is clear.",
+   "layout": [
+    {
+     "model": "mtl_notre_dame",
+     "s": 1.08,
+     "wide": 1.35
+    },
+    {
+     "model": "mtl_1000_gauchetiere",
+     "s": 0.56,
+     "wide": 1.1
+    },
+    {
+     "model": "mtl_jacques_cartier_bridge",
+     "s": 0.205,
+     "wide": 1.4
+    },
+    {
+     "model": "mtl_biosphere",
+     "s": 0.62,
+     "wide": 1.4
+    }
+   ],
+   "room_after": 1
+  },
+  "elbasan-al": {
+   "rev": 1,
+   "hide": [
+    "Kulla e Sahatit",
+    "Kulla e Sahatit Elbasan",
+    "Xhamia e Mbretit",
+    "Xhamia Mbret",
+    "Kalaja e Elbasanit",
+    "Elbasan Castle",
+    "King Mosque"
+   ],
+   "layout": [
+    {
+     "model": "elbasan_king_mosque",
+     "s": 3.6,
+     "wide": 1.35
+    },
+    {
+     "model": "elbasan_clock_tower_wall",
+     "s": 3.0,
+     "wide": 1.3
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -1047,6 +1113,15 @@
   "z-bud-szechenyi": {
    "layout": [],
    "keep_drawn": true
+  },
+  "z-mtl-pvm": {
+   "layout": [
+    {
+     "model": "mtl_place_ville_marie",
+     "s": 1.2,
+     "wide": 1.1
+    }
+   ]
   }
  },
  "models": {
@@ -1120,7 +1195,14 @@
   "matthias_church": "86c1d30a7fb3114f",
   "olyka_castle": "3ea1afc2845ae856",
   "olyka_collegiate": "8bdbef868243b746",
-  "ciocanai_church": "6dc0ef8624b67226"
+  "ciocanai_church": "6dc0ef8624b67226",
+  "mtl_1000_gauchetiere": "16dbe9a007bde1bd",
+  "mtl_place_ville_marie": "63c956ef2706df16",
+  "mtl_biosphere": "09713302b072aef9",
+  "mtl_notre_dame": "b153593eb0fa0989",
+  "mtl_jacques_cartier_bridge": "3aea8d29900083aa",
+  "elbasan_clock_tower_wall": "fde7690d359eec01",
+  "elbasan_king_mosque": "c26aea47386d8332"
  },
  "waiting": {
   "mosoaia-ro": {
