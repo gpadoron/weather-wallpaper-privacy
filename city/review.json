@@ -7,9 +7,9 @@
    "why": "snow"
   },
   "bnei-brak": {
-   "src": "8081c5e4caea9c4d",
+   "src": "9b497b1e520ec327",
    "do": "redo",
-   "why": "rendered without its landmarks"
+   "why": "snow"
   },
   "dc": {
    "src": "6875e581ea36cdfc",
@@ -17,14 +17,14 @@
    "why": "snow"
   },
   "palermo": {
-   "src": "51e11d6f202ad02b",
+   "src": "81a3191502892b1b",
    "do": "redo",
-   "why": "gate and cathedral corrected"
+   "why": "snow"
   },
   "herzliya": {
-   "src": "8859df4b6782ba31",
+   "src": "3915f4db0f82d9f3",
    "do": "redo",
-   "why": "Herzl against the open sky on a phone"
+   "why": "snow"
   },
   "philly": {
    "src": "cff17d436d8079b7",
@@ -83,6 +83,51 @@
   },
   "ashdod": {
    "src": "dd973d1da23c7490",
+   "do": "redo",
+   "why": "snow"
+  },
+  "givatayim": {
+   "src": "051dae4b892e3ec5",
+   "do": "redo",
+   "why": "snow"
+  },
+  "jaljulia-il": {
+   "src": "6f947a06f87bb4c0",
+   "do": "redo",
+   "why": "snow"
+  },
+  "kfar-saba-il": {
+   "src": "58cacfd265136cd2",
+   "do": "redo",
+   "why": "snow"
+  },
+  "kfar-shmaryahu-il": {
+   "src": "603d31620df69a12",
+   "do": "redo",
+   "why": "snow"
+  },
+  "pt": {
+   "src": "9c93415856c944d3",
+   "do": "redo",
+   "why": "snow"
+  },
+  "rehovot-il": {
+   "src": "d2f0165cee14d8dd",
+   "do": "redo",
+   "why": "snow"
+  },
+  "rg": {
+   "src": "06da1b0822c94419",
+   "do": "redo",
+   "why": "snow"
+  },
+  "rishon": {
+   "src": "ee81600af23d82fe",
+   "do": "redo",
+   "why": "snow"
+  },
+  "tlv": {
+   "src": "b55bbc9412f68ae7",
    "do": "redo",
    "why": "snow"
   }
