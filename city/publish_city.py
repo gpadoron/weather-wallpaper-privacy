@@ -3,7 +3,7 @@ No secret is needed: the server only shows cities that passed all checks, and it
    publish_city.py list <repoDir>                    ready cities, places that wait for a monument list, alerts
    publish_city.py near <lat> <lon> <km> <repoDir>   landmark zones that are already drawn around a place, for its entry in monuments.json
    publish_city.py sheet <slug> out.jpg              the picture to LOOK at before publishing
-   publish_city.py publish <slug> <repoDir> [dir]    checks every file, writes city/*.webp + city/index.json (dir: a rendering made here with cq_agent.py --local)
+   publish_city.py publish <slug> <repoDir> [dir]    checks every file, writes city/*.webp + city/index.json (dir: a rendering made here with cq_agent.py --local; the place then leaves the queue)
    publish_city.py reject <slug> <repoDir> "<why>"   writes the decision in city/review.json: the place keeps the drawn city
    publish_city.py redo <slug> <repoDir> "<why>"     same file: render again (a ready city, or a published one)
    publish_city.py retry <slug> <repoDir> "<why>"    a place whose rendering failed goes back to the queue at once (the server must know "retry"; after a map server failure it goes back by itself after 12 hours)
@@ -17,10 +17,11 @@ index.json, which app versions without areas never read: they keep the picture o
 After publish, reject, redo or a change of monuments.json: git add city, commit, push. The server reads it within about 10-20 minutes."""
 import hashlib, io, json, math, os, re, subprocess, sys, time, urllib.request
 
-KINDS = ("day", "dark", "litA", "litB", "depth"); MON = ("day", "dark", "lit")
+KINDS = ("day", "dark", "litA", "litB", "depth"); MON = ("day", "dark", "lit"); HILLS = ("day", "dark", "depth", "lit", "snow")
 ID = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
 # Both stay off until app version 755 is out: 752 to 754 do not know "dir", and a phone keeps its copy of index.json for up to 6 hours.
 DIRS = False         # new pictures go to a folder of their own, and their entry in index.json says which ("dir")
+HILLS_ON = False     # pictures with real hills or a lake in front (kit v13): the first ones are looked at by a person. Until this is True they are published only with LOOKED=1 in the environment, and the routine leaves them waiting
 CLEAN = False        # "clean ... do" may remove old picture versions
 KEEP_H = 48          # hours that a picture stays after index.json stopped naming it
 DIR = re.compile(r"^[a-z0-9_-]{1,32}(/[a-z0-9_-]{1,32}){0,2}$")
@@ -57,6 +58,13 @@ def webp(b, want):
     return b
 
 
+def hill(b, want):
+    """A picture of the hills: 3600 x 600, the only size that the app draws."""
+    webp(b, want); from PIL import Image
+    assert Image.open(io.BytesIO(b)).size == (3600, 600), "hills of a wrong size"
+    return b
+
+
 def folder(i):
     """p/<first letter>/<place>: one small folder for a place, all its versions together. Landmark zones (z-...) go by the letter after the z-."""
     return "p/%s/%s" % ((i[2:] if i.startswith("z-") and len(i) > 2 else i)[0], i[:32])
@@ -75,6 +83,7 @@ def pictures(ix):
     for c in ix.get("cities", []) + ix.get("base", []) + areas(ix):
         for k in KINDS: out[at(c, "%s_%s_v%d.webp" % (c["id"], k, c["v"]))] = c["files"][k]
         if "snow" in c: out[at(c, "%s_snow_v%d.webp" % (c["id"], c["v"]))] = c["snow"]        # beside "files", never inside: the app may go without it
+        for k, f in c.get("hills", {}).items(): out[at(c, "%s_hills_%s_v%d.webp" % (c["id"], k, c["v"]))] = f       # real mountains behind the place (app 760 on); all five or none
     for i, m in ix.get("mons", {}).items():
         for k in MON: out[at(m, "%s_mon_%s_v%d.webp" % (i, k, m["v"]))] = m["files"][k]
         if "snow" in m: out[at(m, "%s_mon_snow_v%d.webp" % (i, m["v"]))] = m["snow"]
@@ -161,6 +170,7 @@ def publish(slug, repo):
         assert all(len(q) == 3 and num(q[0], -85, 85) and num(q[1], -180, 180) and num(q[2], .1, 40) for q in rule["not"]), "bad not"
         ar = {"km": (ar or m)["km"], "not": (ar or {"not": []})["not"] + rule["not"]}
     assert m["id"] in m["mons"], "the monuments are missing: not published"
+    assert "view" not in m or HILLS_ON or os.environ.get("LOOKED") == "1", "WAITS: a picture with real hills or a lake, the first ones are looked at by a person. Leave it ready and say so in the report"
     old = next((c for c in (areas(ix) if part else ix["cities"]) if c["id"] == m["id"]), None); v = (old["v"] if old else 0 if part else 1) + 1     # v1 = the first files, without monuments
     new = {}; own = lambda i: {"dir": folder(i)} if DIRS else {}; kept = lambda e: {"dir": e["dir"]} if "dir" in e else {}
     def snow(kind, want):       # optional: a picture with snow must never stop a city
@@ -174,7 +184,16 @@ def publish(slug, repo):
         if e and all(same(repo, at(e, name % (k, e["v"])), b[k]) for k in kinds if not only_snow or k in ("day", "depth")): return e["v"], kept(e), e["files"], True
         for k in kinds: new[at(own(m["id"] if not first else name.split("_mon_")[0]), name % (k, nv))] = b[k]
         return nv, own(m["id"] if not first else name.split("_mon_")[0]), files, False
-    v, place, files, stays = entry(old, "", KINDS, m["id"] + "_%s_v%d.webp", m["files"], v)
+    hl = {}
+    if set(m.get("hills") or {}) == set(HILLS) and not part and not m["cfg"]:      # optional like the snow. Built-in cities draw their own hills
+        try: hl = {k: hill(fil(slug, "h_" + k), m["hills"][k]) for k in HILLS}
+        except Exception as e: print("no hills:", type(e).__name__, e); hl = {}
+    def hills_same(e): return set(e.get("hills", {})) == (set(HILLS) if hl else set()) and all(same(repo, at(e, "%s_hills_%s_v%d.webp" % (e["id"], k, e["v"])), hl[k]) for k in ("day", "dark") if hl)
+    v, place, files, stays = entry(old if old and (hills_same(old) or hl and "hills" not in old) else None, "", KINDS, m["id"] + "_%s_v%d.webp", m["files"], v)
+    if hl and stays and "hills" in old: hd = {"hills": old["hills"]}                 # the same hills are out already
+    else:
+        hd = {"hills": {k: m["hills"][k] for k in HILLS}} if hl else {}
+        for k, b in hl.items(): new[at(place, "%s_hills_%s_v%d.webp" % (m["id"], k, v))] = b
     s = snow("snow", m.get("snow")); sn = {"snow": m["snow"]} if s else {}
     if s: new[at(place, "%s_snow_v%d.webp" % (m["id"], v))] = s
     for sid, x in m["mons"].items():
@@ -187,12 +206,14 @@ def publish(slug, repo):
     if part:
         e = dict(id=m["id"], v=v, **place, src=src(raw), cfg=part["of"], lat=part["at"][0], lon=part["at"][1], r=part["r"], **({"centre": True} if part.get("centre") else {}), nomon=False, scene=m["scene"], files=files, **sn)
         l = ix.setdefault("areas", {}).setdefault(part["of"], []); l[:] = [x for x in l if x["id"] != m["id"]] + [e]; assert sum(bool(x.get("centre")) for x in l) <= 1, "two centres"
-    else: ix["cities"] = [c for c in ix["cities"] if c["id"] != m["id"]] + [dict(id=m["id"], v=v, **place, src=src(raw), cfg=m["cfg"], lat=m["lat"], lon=m["lon"], km=m["km"], **({"area": ar} if ar else {}), **({"low": True} if m.get("low") else {}), nomon=bool(m["nomon"]), scene=m["scene"], files=files, **sn)]
+    else: ix["cities"] = [c for c in ix["cities"] if c["id"] != m["id"]] + [dict(id=m["id"], v=v, **place, src=src(raw), cfg=m["cfg"], lat=m["lat"], lon=m["lon"], km=m["km"], **({"area": ar} if ar else {}), **({"low": True} if m.get("low") else {}), nomon=bool(m["nomon"]), scene=m["scene"], files=files, **sn, **hd)]
     for n, b in new.items(): os.makedirs(os.path.dirname(os.path.join(d, n)), exist_ok=True); open(os.path.join(d, n), "wb").write(b)
     t = json.dumps(ix, separators=(",", ":"), ensure_ascii=False); assert len(t) < 1_500_000
     open(ip, "w", encoding="utf-8").write(t)
     r = load(repo, "review.json", {"version": 1, "places": {}})       # a new picture can come out exactly like the one that was sent back: then the old decision must not send it back again
     if r["places"].get(slug, {}).get("src") == src(raw): r["places"].pop(slug); json.dump(r, open(os.path.join(d, "review.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if LOCAL:       # rendered here and not by the queue: no computer has to draw it a second time (the server must know "done")
+        r["places"][slug] = {"do": "done", "at": int(time.time())}; json.dump(r, open(os.path.join(d, "review.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     assert not [q for q in check(repo) if q.split(" ")[0] in new], "written wrong: do not commit"
     print("only the snow is new, version %d stays." % v if stays else "version %d." % v, "written", len(new), "files,", sum(map(len, new.values())) // 1024, "KB. Next: git add city, commit 'city: add %s', push" % m["name"])
 
