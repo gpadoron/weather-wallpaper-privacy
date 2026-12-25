@@ -1199,6 +1199,47 @@
    ],
    "room_after": 1
   },
+  "montreal": {
+   "rev": 2,
+   "hide": [
+    "1000 de La Gauchetière",
+    "1000 De La Gauchetière",
+    "Le 1000",
+    "Le 1000 De La Gauchetière",
+    "Basilique Notre-Dame",
+    "Basilique Notre-Dame de Montréal",
+    "Notre-Dame Basilica",
+    "Biosphère",
+    "Biosphère de Montréal",
+    "Montreal Biosphere",
+    "Pont Jacques-Cartier",
+    "Jacques Cartier Bridge"
+   ],
+   "left_out": "Olympic Stadium: its roof is being replaced and is not finished (enr.com, 1 December 2026; planned for 2028). Saint Joseph's Oratory: no source on the state of the works on the dome today. Add them when that is clear.",
+   "layout": [
+    {
+     "model": "mtl_notre_dame",
+     "s": 1.08,
+     "wide": 1.35
+    },
+    {
+     "model": "mtl_1000_gauchetiere",
+     "s": 0.56,
+     "wide": 1.1
+    },
+    {
+     "model": "mtl_jacques_cartier_bridge",
+     "s": 0.205,
+     "wide": 1.4
+    },
+    {
+     "model": "mtl_biosphere",
+     "s": 0.62,
+     "wide": 1.4
+    }
+   ],
+   "room_after": 1
+  },
   "montreal-downtown": {
    "rev": 1,
    "part": {
