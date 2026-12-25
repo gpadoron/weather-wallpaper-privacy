@@ -1150,6 +1150,218 @@
     }
    ],
    "room_after": 1
+  },
+  "budapest-pest": {
+   "rev": 1,
+   "part": {
+    "of": "budapest",
+    "r": 1.5,
+    "at": [
+     47.5035,
+     19.048
+    ],
+    "name": "Budapest, Pest by the river",
+    "country": "HU",
+    "centre": true
+   },
+   "hide": [
+    "Országház",
+    "Parlament",
+    "Hungarian Parliament Building",
+    "Széchenyi lánchíd",
+    "Lánchíd",
+    "Mátyás-templom",
+    "Budavári Nagyboldogasszony-templom",
+    "Nagyboldogasszony-templom",
+    "Matthias Church",
+    "Budavári Palota",
+    "Budai vár",
+    "Buda Castle",
+    "Királyi Palota",
+    "Budapesti Történeti Múzeum",
+    "Magyar Nemzeti Galéria",
+    "Országos Széchényi Könyvtár"
+   ],
+   "layout": [
+    {
+     "model": "hungarian_parliament",
+     "s": 0.68,
+     "wide": 1.4
+    },
+    {
+     "model": "szechenyi_chain_bridge",
+     "s": 0.37,
+     "wide": 1.45
+    }
+   ],
+   "room_after": 1
+  },
+  "budapest-buda": {
+   "rev": 1,
+   "part": {
+    "of": "budapest",
+    "r": 1.5,
+    "at": [
+     47.499,
+     19.0365
+    ],
+    "name": "Budapest, Castle Hill",
+    "country": "HU"
+   },
+   "hide": [
+    "Országház",
+    "Parlament",
+    "Hungarian Parliament Building",
+    "Széchenyi lánchíd",
+    "Lánchíd",
+    "Mátyás-templom",
+    "Budavári Nagyboldogasszony-templom",
+    "Nagyboldogasszony-templom",
+    "Matthias Church",
+    "Budavári Palota",
+    "Budai vár",
+    "Buda Castle",
+    "Királyi Palota",
+    "Budapesti Történeti Múzeum",
+    "Magyar Nemzeti Galéria",
+    "Országos Széchényi Könyvtár"
+   ],
+   "layout": [
+    {
+     "model": "matthias_church",
+     "s": 1.15,
+     "wide": 1.4
+    },
+    {
+     "model": "buda_castle",
+     "s": 0.78,
+     "wide": 1.4
+    }
+   ],
+   "room_after": 1
+  },
+  "montreal-downtown": {
+   "rev": 1,
+   "part": {
+    "of": "montreal",
+    "r": 1.2,
+    "at": [
+     45.5,
+     -73.569
+    ],
+    "name": "Montreal, downtown",
+    "country": "CA",
+    "centre": true
+   },
+   "hide": [
+    "1000 de La Gauchetière",
+    "1000 De La Gauchetière",
+    "Le 1000",
+    "Le 1000 De La Gauchetière",
+    "Basilique Notre-Dame",
+    "Basilique Notre-Dame de Montréal",
+    "Notre-Dame Basilica",
+    "Biosphère",
+    "Biosphère de Montréal",
+    "Montreal Biosphere",
+    "Pont Jacques-Cartier",
+    "Jacques Cartier Bridge",
+    "Place Ville Marie",
+    "1 Place Ville Marie"
+   ],
+   "layout": [
+    {
+     "model": "mtl_place_ville_marie",
+     "s": 0.78,
+     "wide": 1.25
+    },
+    {
+     "model": "mtl_1000_gauchetiere",
+     "s": 0.78,
+     "wide": 1.2
+    }
+   ],
+   "room_after": 1
+  },
+  "montreal-old": {
+   "rev": 1,
+   "part": {
+    "of": "montreal",
+    "r": 1.2,
+    "at": [
+     45.508,
+     -73.554
+    ],
+    "name": "Montreal, old town",
+    "country": "CA"
+   },
+   "hide": [
+    "1000 de La Gauchetière",
+    "1000 De La Gauchetière",
+    "Le 1000",
+    "Le 1000 De La Gauchetière",
+    "Basilique Notre-Dame",
+    "Basilique Notre-Dame de Montréal",
+    "Notre-Dame Basilica",
+    "Biosphère",
+    "Biosphère de Montréal",
+    "Montreal Biosphere",
+    "Pont Jacques-Cartier",
+    "Jacques Cartier Bridge"
+   ],
+   "layout": [
+    {
+     "model": "mtl_jacques_cartier_bridge",
+     "s": 0.24,
+     "wide": 1.4
+    },
+    {
+     "model": "mtl_notre_dame",
+     "s": 1.45,
+     "wide": 1.35
+    }
+   ],
+   "room_after": 1
+  },
+  "montreal-island": {
+   "rev": 1,
+   "part": {
+    "of": "montreal",
+    "r": 1.5,
+    "at": [
+     45.512,
+     -73.532
+    ],
+    "name": "Montreal, the islands",
+    "country": "CA"
+   },
+   "hide": [
+    "1000 de La Gauchetière",
+    "1000 De La Gauchetière",
+    "Le 1000",
+    "Le 1000 De La Gauchetière",
+    "Basilique Notre-Dame",
+    "Basilique Notre-Dame de Montréal",
+    "Notre-Dame Basilica",
+    "Biosphère",
+    "Biosphère de Montréal",
+    "Montreal Biosphere",
+    "Pont Jacques-Cartier",
+    "Jacques Cartier Bridge"
+   ],
+   "layout": [
+    {
+     "model": "mtl_jacques_cartier_bridge",
+     "s": 0.24,
+     "wide": 1.4
+    },
+    {
+     "model": "mtl_biosphere",
+     "s": 1.35,
+     "wide": 1.4
+    }
+   ],
+   "room_after": 1
   }
  },
  "zones": {
@@ -1362,7 +1574,9 @@
   "mtl_notre_dame": "b153593eb0fa0989",
   "mtl_jacques_cartier_bridge": "3aea8d29900083aa",
   "elbasan_clock_tower_wall": "fde7690d359eec01",
-  "elbasan_king_mosque": "c26aea47386d8332"
+  "elbasan_king_mosque": "c26aea47386d8332",
+  "buda_castle": "1829fb5e8129487f",
+  "szechenyi_bath": "8abc182bdfd99cce"
  },
  "waiting": {
   "mosoaia-ro": {
