@@ -925,47 +925,6 @@
     ]
    ]
   },
-  "montreal": {
-   "rev": 1,
-   "hide": [
-    "1000 de La Gauchetière",
-    "1000 De La Gauchetière",
-    "Le 1000",
-    "Le 1000 De La Gauchetière",
-    "Basilique Notre-Dame",
-    "Basilique Notre-Dame de Montréal",
-    "Notre-Dame Basilica",
-    "Biosphère",
-    "Biosphère de Montréal",
-    "Montreal Biosphere",
-    "Pont Jacques-Cartier",
-    "Jacques Cartier Bridge"
-   ],
-   "left_out": "Olympic Stadium: its roof is being replaced and is not finished (enr.com, 1 December 2026; planned for 2028). Saint Joseph's Oratory: no source on the state of the works on the dome today. Add them when that is clear.",
-   "layout": [
-    {
-     "model": "mtl_notre_dame",
-     "s": 1.08,
-     "wide": 1.35
-    },
-    {
-     "model": "mtl_1000_gauchetiere",
-     "s": 0.56,
-     "wide": 1.1
-    },
-    {
-     "model": "mtl_jacques_cartier_bridge",
-     "s": 0.205,
-     "wide": 1.4
-    },
-    {
-     "model": "mtl_biosphere",
-     "s": 0.62,
-     "wide": 1.4
-    }
-   ],
-   "room_after": 1
-  },
   "elbasan-al": {
    "rev": 1,
    "hide": [
@@ -1197,7 +1156,7 @@
    "room_after": 1
   },
   "budapest-buda": {
-   "rev": 1,
+   "rev": 2,
    "part": {
     "of": "budapest",
     "r": 1.5,
@@ -1234,7 +1193,7 @@
     },
     {
      "model": "buda_castle",
-     "s": 0.78,
+     "s": 0.72,
      "wide": 1.4
     }
    ],
@@ -1364,7 +1323,7 @@
    "room_after": 1
   },
   "budapest-park": {
-   "rev": 1,
+   "rev": 2,
    "part": {
     "of": "budapest",
     "r": 1.3,
@@ -1628,9 +1587,9 @@
   "mtl_jacques_cartier_bridge": "3aea8d29900083aa",
   "elbasan_clock_tower_wall": "fde7690d359eec01",
   "elbasan_king_mosque": "c26aea47386d8332",
-  "buda_castle": "1829fb5e8129487f",
-  "szechenyi_bath": "8abc182bdfd99cce",
-  "vajdahunyad_castle": "227c67fd6d637fdc"
+  "buda_castle": "ff45791a704822e0",
+  "szechenyi_bath": "0c844edf014940b3",
+  "vajdahunyad_castle": "bf53a234d6773061"
  },
  "waiting": {
   "mosoaia-ro": {
