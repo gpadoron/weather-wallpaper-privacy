@@ -1255,8 +1255,8 @@
     },
     {
      "model": "mtl_jacques_cartier_bridge",
-     "s": 0.205,
-     "wide": 1.4
+     "s": 0.265,
+     "wide": 1.45
     },
     {
      "model": "mtl_biosphere",
@@ -1984,7 +1984,7 @@
   "mtl_place_ville_marie": "63c956ef2706df16",
   "mtl_biosphere": "09713302b072aef9",
   "mtl_notre_dame": "b153593eb0fa0989",
-  "mtl_jacques_cartier_bridge": "3aea8d29900083aa",
+  "mtl_jacques_cartier_bridge": "04b1bbe5cc8a11ae",
   "elbasan_clock_tower_wall": "fde7690d359eec01",
   "elbasan_king_mosque": "c26aea47386d8332",
   "buda_castle": "ff45791a704822e0",
