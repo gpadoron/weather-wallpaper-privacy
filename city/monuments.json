@@ -2041,6 +2041,97 @@
     }
    ],
    "room_after": 1
+  },
+  "tokyo": {
+   "rev": 1,
+   "hide": [
+    "Tokyo Tower",
+    "東京タワー",
+    "Tokyo Skytree",
+    "東京スカイツリー",
+    "東京都庁舎 第一本庁舎",
+    "東京駅丸の内駅舎",
+    "五重塔",
+    "宝蔵門",
+    "レインボーブリッジ",
+    "Rainbow Bridge"
+   ],
+   "left_out": "Tokyo Tower and Tokyo Skytree: their owners register the silhouettes and ask for permission before a use (monolith.law).",
+   "layout": [
+    {
+     "model": "tokyo_sensoji",
+     "s": 1.15,
+     "wide": 1.3
+    },
+    {
+     "model": "tokyo_metropolitan_government",
+     "s": 0.56,
+     "wide": 1.25
+    },
+    {
+     "model": "tokyo_rainbow_bridge",
+     "s": 0.38,
+     "wide": 1.45
+    }
+   ],
+   "room_after": 1
+  },
+  "tokyo-marunouchi": {
+   "rev": 1,
+   "part": {
+    "of": "tokyo",
+    "r": 1.5,
+    "at": [
+     35.6813,
+     139.766
+    ],
+    "name": "Tokyo, Marunouchi",
+    "country": "JP",
+    "fg": "land"
+   },
+   "hide": [
+    "Tokyo Tower",
+    "東京タワー",
+    "Tokyo Skytree",
+    "東京スカイツリー",
+    "東京都庁舎 第一本庁舎",
+    "東京駅丸の内駅舎",
+    "五重塔",
+    "宝蔵門",
+    "レインボーブリッジ",
+    "Rainbow Bridge"
+   ],
+   "layout": [
+    {
+     "model": "tokyo_station",
+     "s": 1.3,
+     "wide": 1.4
+    }
+   ],
+   "room_after": 0
+  },
+  "barcelona": {
+   "rev": 1,
+   "hide": [
+    "Basílica de la Sagrada Família",
+    "Sagrada Família",
+    "Catedral de la Santa Creu i Santa Eulàlia",
+    "Torre Glòries"
+   ],
+   "left_out": "Torre Glories: registered as a mark in two and three dimensions, permission asked for (miradortorreglories.com). Arc de Triomf: nets on it, restoration being prepared (totbarcelona.cat, October 2025). Palau Nacional: no source for its heights. Columbus Monument: a memorial of a person.",
+   "layout": [
+    {
+     "model": "bcn_sagrada_familia",
+     "s": 0.85,
+     "wide": 1.25
+    },
+    {
+     "model": "bcn_cathedral",
+     "s": 1.5,
+     "wide": 1.4
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -2286,7 +2377,13 @@
   "sf_ferry_building": "2f22cd375f48124c",
   "sf_city_hall": "e4de9f7f702ad4c9",
   "sf_palace_fine_arts": "c0a2815cb215228f",
-  "sf_painted_ladies": "c17009deb8074aad"
+  "sf_painted_ladies": "c17009deb8074aad",
+  "tokyo_sensoji": "ffd96b4a4dd4249d",
+  "tokyo_station": "f00007b3be1c85ea",
+  "tokyo_rainbow_bridge": "600c8a7720e64f12",
+  "tokyo_metropolitan_government": "0899e6da1186d823",
+  "bcn_sagrada_familia": "36a2f99d28606fbe",
+  "bcn_cathedral": "4a8aee85115dfd86"
  },
  "waiting": {
   "mosoaia-ro": {
