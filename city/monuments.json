@@ -858,7 +858,14 @@
     "Mátyás-templom",
     "Budavári Nagyboldogasszony-templom",
     "Nagyboldogasszony-templom",
-    "Matthias Church"
+    "Matthias Church",
+    "Szent István-bazilika",
+    "Szent István Bazilika",
+    "Szent István bazilika",
+    "St. Stephen's Basilica",
+    "St Stephen's Basilica",
+    "Saint Stephen's Basilica",
+    "Saint Stephen Basilica"
    ],
    "layout": [
     {
@@ -1110,53 +1117,8 @@
    ],
    "room_after": 1
   },
-  "budapest-pest": {
-   "rev": 1,
-   "part": {
-    "of": "budapest",
-    "r": 1.5,
-    "at": [
-     47.5035,
-     19.048
-    ],
-    "name": "Budapest, Pest by the river",
-    "country": "HU",
-    "centre": true
-   },
-   "hide": [
-    "Országház",
-    "Parlament",
-    "Hungarian Parliament Building",
-    "Széchenyi lánchíd",
-    "Lánchíd",
-    "Mátyás-templom",
-    "Budavári Nagyboldogasszony-templom",
-    "Nagyboldogasszony-templom",
-    "Matthias Church",
-    "Budavári Palota",
-    "Budai vár",
-    "Buda Castle",
-    "Királyi Palota",
-    "Budapesti Történeti Múzeum",
-    "Magyar Nemzeti Galéria",
-    "Országos Széchényi Könyvtár"
-   ],
-   "layout": [
-    {
-     "model": "hungarian_parliament",
-     "s": 0.68,
-     "wide": 1.4
-    },
-    {
-     "model": "szechenyi_chain_bridge",
-     "s": 0.37,
-     "wide": 1.45
-    }
-   ],
-   "room_after": 1
-  },
   "budapest-buda": {
-   "rev": 2,
+   "rev": 3,
    "part": {
     "of": "budapest",
     "r": 1.5,
@@ -1183,7 +1145,14 @@
     "Királyi Palota",
     "Budapesti Történeti Múzeum",
     "Magyar Nemzeti Galéria",
-    "Országos Széchényi Könyvtár"
+    "Országos Széchényi Könyvtár",
+    "Szent István-bazilika",
+    "Szent István Bazilika",
+    "Szent István bazilika",
+    "St. Stephen's Basilica",
+    "St Stephen's Basilica",
+    "Saint Stephen's Basilica",
+    "Saint Stephen Basilica"
    ],
    "layout": [
     {
@@ -1399,7 +1368,14 @@
     "Vajdahunyad vára",
     "Vajdahunyadvár",
     "Vajdahunyad Castle",
-    "Magyar Mezőgazdasági Múzeum"
+    "Magyar Mezőgazdasági Múzeum",
+    "Szent István-bazilika",
+    "Szent István Bazilika",
+    "Szent István bazilika",
+    "St. Stephen's Basilica",
+    "St Stephen's Basilica",
+    "Saint Stephen's Basilica",
+    "Saint Stephen Basilica"
    ],
    "left_out": "Heroes' Square: the archangel on the column was taken down in autumn 2024 and was expected back by the end of 2026 (ligetbudapest.hu, 12 March 2026); no source that it is back.",
    "layout": [
