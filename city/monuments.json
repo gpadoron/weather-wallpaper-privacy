@@ -1450,7 +1450,7 @@
    "room_after": 1
   },
   "lugano-ch": {
-   "rev": 1,
+   "rev": 2,
    "hide": [
     "Cattedrale di San Lorenzo",
     "Cattedrale San Lorenzo",
@@ -1469,17 +1469,17 @@
     {
      "model": "lugano_cathedral",
      "s": 2.45,
-     "wide": 1.3
+     "wide": 1.3, "at": [46.004, 8.9509]
     },
     {
      "model": "lugano_villa_ciani",
      "s": 2.3,
-     "wide": 1.3
+     "wide": 1.3, "at": [46.00465, 8.95654]
     },
     {
      "model": "lugano_lac",
      "s": 1.42,
-     "wide": 1.35
+     "wide": 1.35, "at": [45.9987, 8.949]
     }
    ],
    "room_after": 0

@@ -151,6 +151,11 @@
   "budapest-pest": {
    "do": "done",
    "at": 1798207039
+  },
+  "lugano-ch": {
+   "src": "61f61705a1f90891",
+   "do": "redo",
+   "why": "lake and hills"
   }
  }
 }
