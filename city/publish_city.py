@@ -3,7 +3,7 @@ No secret is needed: the server only shows cities that passed all checks, and it
    publish_city.py list <repoDir>                    ready cities, places that wait for a monument list, alerts
    publish_city.py near <lat> <lon> <km> <repoDir>   landmark zones that are already drawn around a place, for its entry in monuments.json
    publish_city.py sheet <slug> out.jpg              the picture to LOOK at before publishing
-   publish_city.py publish <slug> <repoDir>          checks every file, writes city/*.webp + city/index.json
+   publish_city.py publish <slug> <repoDir> [dir]    checks every file, writes city/*.webp + city/index.json (dir: a rendering made here with cq_agent.py --local)
    publish_city.py reject <slug> <repoDir> "<why>"   writes the decision in city/review.json: the place keeps the drawn city
    publish_city.py redo <slug> <repoDir> "<why>"     same file: render again (a ready city, or a published one)
    publish_city.py check <repoDir>                   every picture that index.json names is there and is the right one; how full the folders are
@@ -11,6 +11,8 @@ No secret is needed: the server only shows cities that passed all checks, and it
    publish_city.py snow <repoDir> [n]                published places without a snow picture, those with snow in the forecast first (city/snow_first.json);
                                                      with n: asks the computers to render the first n of them again ("redo" in review.json)
    publish_city.py clean <repoDir> [do]              shows the picture versions that nothing names any more; "do" removes them, OFF until CLEAN
+An area of a big city is a place in monuments.json with "part": {of, r, at, name, country, centre?, fg?}. It is published like a place, but goes to "areas" in
+index.json, which app versions without areas never read: they keep the picture of the whole city.
 After publish, reject, redo or a change of monuments.json: git add city, commit, push. The server reads it within about 10-20 minutes."""
 import hashlib, io, json, math, os, re, subprocess, sys, time, urllib.request
 
@@ -31,8 +33,16 @@ def api(path):
     return urllib.request.urlopen(urllib.request.Request(base + path, headers={"x-outside-key": key, "User-Agent": "OutsideCityPublish/1.0"}), timeout=90).read()
 
 
-def fil(slug, kind): return api("pub/file?slug=%s&kind=%s" % (slug, kind))
+LOCAL = None
+
+
+def fil(slug, kind):
+    if LOCAL: return open(os.path.join(LOCAL, "meta.json" if kind == "meta" else "sheet.jpg" if kind == "sheet" else kind + ".webp"), "rb").read()
+    return api("pub/file?slug=%s&kind=%s" % (slug, kind))
 def src(meta): return hashlib.sha256(meta).hexdigest()[:16]      # names the exact files; the server computes the same
+
+
+def areas(ix): return [e for l in ix.get("areas", {}).values() for e in l]
 
 
 def load(repo, name, empty):
@@ -61,7 +71,7 @@ def at(e, name):
 def pictures(ix):
     """Every picture that an index names: {path inside city/: its size and fingerprint}"""
     out = {}
-    for c in ix.get("cities", []) + ix.get("base", []):
+    for c in ix.get("cities", []) + ix.get("base", []) + areas(ix):
         for k in KINDS: out[at(c, "%s_%s_v%d.webp" % (c["id"], k, c["v"]))] = c["files"][k]
         if "snow" in c: out[at(c, "%s_snow_v%d.webp" % (c["id"], c["v"]))] = c["snow"]        # beside "files", never inside: the app may go without it
     for i, m in ix.get("mons", {}).items():
@@ -92,7 +102,7 @@ def move(repo):
     assert DIRS, "DIRS is off"
     assert not check(repo), "the pictures are not in order: nothing was moved"
     d = os.path.join(repo, "city"); ix = load(repo, "index.json", {}); n = 0
-    for i, e in [(c["id"], c) for c in ix["cities"] + ix.get("base", [])] + list(ix["mons"].items()):
+    for i, e in [(c["id"], c) for c in ix["cities"] + ix.get("base", []) + areas(ix)] + list(ix["mons"].items()):
         if "dir" in e: continue
         old = pictures(dict(cities=[e]) if "id" in e else dict(mons={i: e})); e["dir"] = folder(i); os.makedirs(os.path.join(d, e["dir"]), exist_ok=True)
         for f in old: b = open(os.path.join(d, f), "rb").read(); open(os.path.join(d, at(e, f)), "wb").write(b); n += 1
@@ -135,16 +145,22 @@ def publish(slug, repo):
     raw = fil(slug, "meta"); m = json.loads(raw); d = os.path.join(repo, "city"); ip = os.path.join(d, "index.json")
     ix = load(repo, "index.json", {"version": 1, "cities": [], "mons": {}})
     assert m["id"] == slug, "another city"
-    assert ID.match(m["id"]) and all(ID.match(k) for k in m["mons"]) and abs(m["lat"]) <= 85 and abs(m["lon"]) <= 180 and 1 <= m["km"] <= 40
+    assert ID.match(m["id"]) and all(ID.match(k) for k in m["mons"]) and abs(m["lat"]) <= 85 and abs(m["lon"]) <= 180
     rule = json.load(open(os.path.join(d, "monuments.json"), encoding="utf-8"))["places"].get(m["id"])
     assert rule is not None, "no monument list"
-    ar = m.get("area"); num = lambda v, lo, hi: isinstance(v, (int, float)) and lo <= v <= hi
+    ar = m.get("area"); num = lambda v, lo, hi: isinstance(v, (int, float)) and lo <= v <= hi; part = rule.get("part")
+    if part:        # an area of a big city: only its own monuments, the landmark zones belong to the city
+        assert any(c["id"] == part["of"] and c["cfg"] == part["of"] for c in ix["cities"]), "the city itself is not published"
+        assert num(part["at"][0], -85, 85) and num(part["at"][1], -180, 180) and num(part["r"], .3, 15) and part.get("fg") in (None, "sea", "land"), "bad area rule"
+        m["mons"] = {k: x for k, x in m["mons"].items() if k == m["id"]}; ar = None; assert m["scene"].get("own"), "an area needs a layout"
+        whole = next(c for c in ix["cities"] if c["id"] == part["of"])["scene"]; m["scene"] = dict(m["scene"], fg=part.get("fg") or whole["fg"], flora=whole["flora"])
+    else: assert 1 <= m["km"] <= 40 and m["id"] not in [e["id"] for e in areas(ix)]
     assert ar is None or (num(ar["km"], .5, 40) and len(ar["not"]) <= 60 and all(len(q) == 3 and num(q[0], -85, 85) and num(q[1], -180, 180) and num(q[2], .1, 40) for q in ar["not"])), "bad area"
     if rule.get("not"):     # separate villages inside the reach that are too small for the towns list of the computers
         assert all(len(q) == 3 and num(q[0], -85, 85) and num(q[1], -180, 180) and num(q[2], .1, 40) for q in rule["not"]), "bad not"
         ar = {"km": (ar or m)["km"], "not": (ar or {"not": []})["not"] + rule["not"]}
     assert m["id"] in m["mons"], "the monuments are missing: not published"
-    old = next((c for c in ix["cities"] if c["id"] == m["id"]), None); v = (old["v"] if old else 1) + 1     # v1 = the first files, without monuments
+    old = next((c for c in (areas(ix) if part else ix["cities"]) if c["id"] == m["id"]), None); v = (old["v"] if old else 0 if part else 1) + 1     # v1 = the first files, without monuments
     new = {}; own = lambda i: {"dir": folder(i)} if DIRS else {}; kept = lambda e: {"dir": e["dir"]} if "dir" in e else {}
     def snow(kind, want):       # optional: a picture with snow must never stop a city
         try: return webp(fil(slug, kind), want) if want else None
@@ -167,7 +183,10 @@ def publish(slug, repo):
         b = snow("m%d_snow" % x["n"], x.get("snow")) if s else None         # no snow on monuments that stand in front of a city without it
         if b: new[at(mp, "%s_mon_snow_v%d.webp" % (sid, mv))] = b
         ix["mons"][sid] = dict(v=mv, **mp, px=x["px"], w=x["w"], h=x["h"], items=x["items"], files=mf, **({"snow": x["snow"]} if b else {}))
-    ix["cities"] = [c for c in ix["cities"] if c["id"] != m["id"]] + [dict(id=m["id"], v=v, **place, src=src(raw), cfg=m["cfg"], lat=m["lat"], lon=m["lon"], km=m["km"], **({"area": ar} if ar else {}), **({"low": True} if m.get("low") else {}), nomon=bool(m["nomon"]), scene=m["scene"], files=files, **sn)]
+    if part:
+        e = dict(id=m["id"], v=v, **place, src=src(raw), cfg=part["of"], lat=part["at"][0], lon=part["at"][1], r=part["r"], **({"centre": True} if part.get("centre") else {}), nomon=False, scene=m["scene"], files=files, **sn)
+        l = ix.setdefault("areas", {}).setdefault(part["of"], []); l[:] = [x for x in l if x["id"] != m["id"]] + [e]; assert sum(bool(x.get("centre")) for x in l) <= 1, "two centres"
+    else: ix["cities"] = [c for c in ix["cities"] if c["id"] != m["id"]] + [dict(id=m["id"], v=v, **place, src=src(raw), cfg=m["cfg"], lat=m["lat"], lon=m["lon"], km=m["km"], **({"area": ar} if ar else {}), **({"low": True} if m.get("low") else {}), nomon=bool(m["nomon"]), scene=m["scene"], files=files, **sn)]
     for n, b in new.items(): os.makedirs(os.path.dirname(os.path.join(d, n)), exist_ok=True); open(os.path.join(d, n), "wb").write(b)
     t = json.dumps(ix, separators=(",", ":"), ensure_ascii=False); assert len(t) < 1_500_000
     open(ip, "w", encoding="utf-8").write(t)
@@ -178,7 +197,7 @@ def publish(slug, repo):
 
 
 def decide(slug, repo, do, why):
-    live = {c["id"]: c.get("src") for c in load(repo, "index.json", {"cities": []})["cities"]}
+    ix = load(repo, "index.json", {"cities": []}); live = {c["id"]: c.get("src") for c in ix["cities"] + areas(ix)}
     ready = [j["slug"] for j in json.loads(api("pub"))["ready"]]
     s = src(fil(slug, "meta")) if slug in ready else live.get(slug) if do == "redo" else None
     assert s, "nothing to decide on"
@@ -189,7 +208,7 @@ def decide(slug, repo, do, why):
 def snow_list(repo, n):
     """Places without snow. A place goes back to the computers once: when that rendering has no snow either, look why."""
     ix = load(repo, "index.json", {"cities": []}); r = load(repo, "review.json", {"version": 1, "places": {}}); first = load(repo, "snow_first.json", {"order": []})["order"]
-    left = [c for c in ix["cities"] if "snow" not in c]; pos = {i: k for k, i in enumerate(first)}; left.sort(key=lambda c: (pos.get(c["id"], len(pos)), c["id"]))
+    left = [c for c in ix["cities"] + areas(ix) if "snow" not in c]; pos = {i: k for k, i in enumerate(first)}; left.sort(key=lambda c: (pos.get(c["id"], len(pos)), c["id"]))
     asked = {c["id"]: r["places"][c["id"]].get("src") == c.get("src") for c in left if r["places"].get(c["id"], {}).get("why") == "snow"}
     busy = [c["id"] for c in left if c["id"] not in asked and r["places"].get(c["id"], {}).get("src") == c.get("src")]        # waits for something else: do not overwrite
     todo = [c for c in left if c["id"] not in asked and c["id"] not in busy]
@@ -201,7 +220,7 @@ def snow_list(repo, n):
 
 a = sys.argv[1:]
 if a[0] == "list":
-    x = json.loads(api("pub")); live = {c["id"]: c.get("src") for c in load(a[1], "index.json", {"cities": []})["cities"]}; rev = load(a[1], "review.json", {"places": {}})["places"]; lists = load(a[1], "monuments.json", {"places": {}})["places"]
+    x = json.loads(api("pub")); ix = load(a[1], "index.json", {"cities": []}); live = {c["id"]: c.get("src") for c in ix["cities"] + areas(ix)}; rev = load(a[1], "review.json", {"places": {}})["places"]; lists = load(a[1], "monuments.json", {"places": {}})["places"]
     done = lambda j: (lambda s: s in (live.get(j["slug"]), rev.get(j["slug"], {}).get("src")))(src(fil(j["slug"], "meta")))
     x["ready"] = [j for j in x["ready"] if not done(j)]; x["needs_list"] = [j for j in x["needs_list"] if j["slug"] not in lists or lists[j["slug"]].get("rev", 1) <= int(re.match(r"r?(\d*)", j["reason"] or "").group(1) or 0)]     # decided already, the server has not read it yet
     print(json.dumps(x, ensure_ascii=False, indent=1))
@@ -211,7 +230,7 @@ elif a[0] == "near":
     for z in sorted(zs, key=d):
         if d(z) <= km: print("%5.1f km  %s  %s" % (d(z), z["id"], z.get("en", "")))
 elif a[0] == "sheet": open(a[2], "wb").write(fil(a[1], "sheet"))
-elif a[0] == "publish": publish(a[1], a[2])
+elif a[0] == "publish": LOCAL = a[3] if len(a) > 3 else None; publish(a[1], a[2])
 elif a[0] in ("reject", "redo"): decide(a[1], a[2], a[0], a[3])
 elif a[0] == "check":
     bad = check(a[1]); pics = on_disk(a[1]); top = len(os.listdir(os.path.join(a[1], "city"))); size = sum(os.path.getsize(os.path.join(w, f)) for w, _, fs in os.walk(os.path.join(a[1], "city")) for f in fs)
