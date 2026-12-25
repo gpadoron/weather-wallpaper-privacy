@@ -1599,6 +1599,16 @@
    "left_out": "church of Ciocanai (model ciocanai_church): it belongs to the separate village Ciocanai, about 2.5 km from those houses",
    "date": "2026-12-24",
    "decided": "no picture of its own (24 December 2026): do not search again and do not report it"
+  },
+  "mashah-ps": {
+   "landmarks": [
+    "old mosque in the centre of the village, nine crossing vaults (shfanews.net/post/255016): one source only, no second one and no description of the outside found"
+   ],
+   "date": "2026-12-25"
+  },
+  "immanuel-ps": {
+   "landmarks": [],
+   "date": "2026-12-25"
   }
  }
 }
