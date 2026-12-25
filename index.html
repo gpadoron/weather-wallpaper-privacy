@@ -29,7 +29,7 @@ small{color:#555}
 <p>כשהאפליקציה פתוחה, בטלפון או ברכב, היא עשויה לבקש גם מיקום עדכני. ב-Android Auto, כל עוד מפת המכ"ם מוצגת, המיקום מתעדכן ברציפות, לכל היותר בערך כל 15 שניות, כדי להזיז את הנקודה שלך על המפה. המיקום הרציף לא נשלח לשרת הדיווחים שלנו.</p>
 <h2>2. מידע שנשמר רק במכשיר</h2>
 <ul>
-<li>הגדרות, נתוני מזג אוויר שמורים, ועד 8 ערים מועדפות וערים לווידג'טים.</li>
+<li>הגדרות, נתוני מזג אוויר שמורים, ערים לווידג'טים, ורשימת הערים המועדפות, עד 8 (בסעיף 5.7א: מה נשלח על יישוב מועדף).</li>
 <li>תמונה אישית שבחרת כרקע לטפט.</li>
 <li>יומן קריסות (מוצג לך, לא נשלח).</li>
 <li>יומן דיוק מקומי של התחזית הקצרה (ראו סעיף 5.8 לגבי מונים מצטברים שנשלחים).</li>
@@ -128,6 +128,9 @@ small{color:#555}
 <li>את הגרסה ואת המזהה האקראי.</li>
 </ul>
 <p>זה קורה לכל היותר פעם בשבוע לכל משבצת ו-3 פעמים ביום. השרת שומר גיבוב של המזהה, ונמחק אחרי 90 יום בלי פעילות. המידע משמש רק כדי לדעת אילו מקומות כדאי להוסיף. סיכום משבצות שדווחו על ידי שתי התקנות לפחות, בלי מזהים, נגיש לאפליקציה.</p>
+<h3>5.7א תמונות ליישובים מועדפים</h3>
+<p>כשיש במועדפים יישוב שעדיין אין לו תמונה, האפליקציה מבקשת מהשרת שלנו להכין אותה. היא שולחת את מרכז היישוב, מעוגל לכ-1 ק"מ, ואת גרסת האפליקציה. היא לא שולחת את המיקום שלך, את המזהה האקראי, את השם שמופיע ברשימה או את רשימת המועדפים. השרת שומר רשומת בקשה אחת ליישוב, עם היום ומספר הבקשות, ומוחק אותה 90 יום אחרי הבקשה האחרונה.</p>
+<p>להכנת התמונה נפתחת בשרת גם רשומת עבודה על היישוב: השם, המרכז, שעת הפתיחה ומספרי הבקשות וההתקנות. רשומה כזו נפתחת גם אחרי בקשה לפי סעיף 5.7. היא לא מקושרת אליך, ויכולה להישמר בלי הגבלת זמן. התמונה המוכנה זמינה לכל המשתמשים.</p>
 <h3>5.8 סטטיסטיקת דיוק התחזית הקצרה</h3>
 <p>כדי לבדוק אם תחזית הגשם הקצרה מדויקת, האפליקציה שולחת מדי פעם (עד פעם ב-6 שעות) מונים מצטברים: יום, מדינה, מקור הנתונים, טווח זמן ותוצאה (פגיעה, החטאה, התראת שווא), יחד עם גרסת האפליקציה ומספר אקראי חדש לכל שליחה. אין בהם מיקום, לא המזהה האקראי ולא כתובת IP. המונים נשמרים עד 365 יום, והמספר האקראי של השליחה עד 14 יום.</p>
 <h3>5.9 התראות למפתח</h3>
@@ -172,6 +175,8 @@ small{color:#555}
 <li>סימוני "לא תקין": עד מחיקת הדיווח.</li>
 <li>תמונות: עם הדיווח. תמונה שלא אושרה: עד 48 שעות.</li>
 <li>"אין כאן אתר": 90 יום בלי פעילות.</li>
+<li>בקשות ליישובים מועדפים: 90 יום אחרי הבקשה האחרונה, בלי מזהה.</li>
+<li>רשומת עבודה להכנת תמונה של יישוב: בלי הגבלת זמן, בלי מזהה.</li>
 <li>מוני דיוק התחזית: 365 יום.</li>
 <li>מונים מצטברים לפי משבצות של 5 ק"מ: בלי הגבלת זמן, בלי מזהה.</li>
 <li>גיבוב IP של הממסר: כ-2 דקות.</li>
@@ -212,7 +217,7 @@ small{color:#555}
 <p>While the app is open, on the phone or in the car, it may also request a fresh location. On Android Auto, while the radar map is shown, the location updates continuously, at most about every 15 seconds, to move your position on the map. This live position is not sent to our reports server.</p>
 <h2>2. Data kept only on your device</h2>
 <ul>
-<li>Settings, cached weather, and up to 8 favourite cities and per-widget cities.</li>
+<li>Settings, cached weather, per-widget cities, and the list of up to 8 favourite cities (see 5.7a for what is sent about a favourite town).</li>
 <li>A personal photo you choose as the wallpaper background.</li>
 <li>The crash log (shown to you, never sent).</li>
 <li>A local accuracy log of the short-range rain forecast (see 5.8 for the aggregated counts that are sent).</li>
@@ -311,6 +316,9 @@ A confirmation is deleted with the report. A like is kept as a hash for up to 30
 <li>The app version and the random identifier.</li>
 </ul>
 <p>This happens at most once a week per cell and 3 times a day. The server keeps a hash of the identifier and deletes the record after 90 days without activity. It is used only to learn which places deserve a scene. A summary of cells reported by at least two installations, with no identifiers, is available to the app.</p>
+<h3>5.7a Pictures for favourite towns</h3>
+<p>When your favourites include a town that has no picture yet, the app asks our server to prepare one. It sends the centre of the town, rounded to about 1 km, and the app version. It does not send your location, the random identifier, the name you see in the list, or your list of favourites. The server keeps one request record for a town, with the day and the number of requests, and deletes it 90 days after the last request.</p>
+<p>To prepare the picture, the server also opens a work record for the town: its name, its centre, the time it was opened, and the numbers of requests and installations. Such a record is also opened after a request described in 5.7. It is not linked to you and may be kept without a time limit. The finished picture is available to all users.</p>
 <h3>5.8 Short-range rain forecast accuracy statistics</h3>
 <p>To check whether the short-range rain forecast is accurate, the app sends aggregated counts from time to time (at most every 6 hours): day, country, data source, time range and result (hit, miss, false alarm), together with the app version and a new random number for each upload. They contain no location, not the random identifier and no IP address. The counts are kept for up to 365 days, and the upload number for up to 14 days.</p>
 <h3>5.9 Notifications to the developer</h3>
@@ -355,6 +363,8 @@ A confirmation is deleted with the report. A like is kept as a hash for up to 30
 <li>Flags: until the report is deleted.</li>
 <li>Photos: with the report. An unapproved photo: up to 48 hours.</li>
 <li>"No landmark here": 90 days without activity.</li>
+<li>Requests for favourite towns: 90 days after the last request, with no identifier.</li>
+<li>Work record for a town picture: no time limit, no identifier.</li>
 <li>Forecast accuracy counts: 365 days.</li>
 <li>Aggregated counts by 5 km cells: no time limit, no identifier.</li>
 <li>IP hash for the IMS relay: about 2 minutes.</li>
