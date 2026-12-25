@@ -6,6 +6,7 @@ No secret is needed: the server only shows cities that passed all checks, and it
    publish_city.py publish <slug> <repoDir> [dir]    checks every file, writes city/*.webp + city/index.json (dir: a rendering made here with cq_agent.py --local)
    publish_city.py reject <slug> <repoDir> "<why>"   writes the decision in city/review.json: the place keeps the drawn city
    publish_city.py redo <slug> <repoDir> "<why>"     same file: render again (a ready city, or a published one)
+   publish_city.py retry <slug> <repoDir> "<why>"    a place whose rendering failed goes back to the queue at once (the server must know "retry"; after a map server failure it goes back by itself after 12 hours)
    publish_city.py check <repoDir>                   every picture that index.json names is there and is the right one; how full the folders are
    publish_city.py move <repoDir>                    OFF until DIRS: copies the pictures to folders of their own and writes "dir" in index.json
    publish_city.py snow <repoDir> [n]                published places without a snow picture, those with snow in the forecast first (city/snow_first.json);
@@ -205,6 +206,13 @@ def decide(slug, repo, do, why):
     json.dump(r, open(os.path.join(repo, "city", "review.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1); print("written, now commit and push")
 
 
+def retry(slug, repo, why):
+    """For a failed rendering. "at" makes it count once: only a failure from before this moment goes back. An older request for the same picture (snow) stays known by its src."""
+    r = load(repo, "review.json", {"version": 1, "places": {}}); o = r["places"].get(slug, {})
+    r["places"][slug] = {**({"src": o["src"]} if o.get("src") else {}), "do": "retry", "at": int(time.time()), "why": why[:200]}
+    json.dump(r, open(os.path.join(repo, "city", "review.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1); print("written, now commit and push")
+
+
 def snow_list(repo, n):
     """Places without snow. A place goes back to the computers once: when that rendering has no snow either, look why."""
     ix = load(repo, "index.json", {"cities": []}); r = load(repo, "review.json", {"version": 1, "places": {}}); first = load(repo, "snow_first.json", {"order": []})["order"]
@@ -223,6 +231,7 @@ if a[0] == "list":
     x = json.loads(api("pub")); ix = load(a[1], "index.json", {"cities": []}); live = {c["id"]: c.get("src") for c in ix["cities"] + areas(ix)}; rev = load(a[1], "review.json", {"places": {}})["places"]; lists = load(a[1], "monuments.json", {"places": {}})["places"]
     done = lambda j: (lambda s: s in (live.get(j["slug"]), rev.get(j["slug"], {}).get("src")))(src(fil(j["slug"], "meta")))
     x["ready"] = [j for j in x["ready"] if not done(j)]; x["needs_list"] = [j for j in x["needs_list"] if j["slug"] not in lists or lists[j["slug"]].get("rev", 1) <= int(re.match(r"r?(\d*)", j["reason"] or "").group(1) or 0)]     # decided already, the server has not read it yet
+    if x.get("failed") and "failed_places" not in x: x["failed_is_one_of"] = sorted(k for k, v in rev.items() if v.get("do") in ("redo", "retry") and v.get("src") and v["src"] == live.get(k))      # an older server gives the number only: published places that were asked for again and did not come back yet
     print(json.dumps(x, ensure_ascii=False, indent=1))
 elif a[0] == "near":
     la, lo, km = map(float, a[1:4]); zs = json.load(open(os.path.join(a[4], "zones.json"), encoding="utf-8"))["zones"]
@@ -232,6 +241,7 @@ elif a[0] == "near":
 elif a[0] == "sheet": open(a[2], "wb").write(fil(a[1], "sheet"))
 elif a[0] == "publish": LOCAL = a[3] if len(a) > 3 else None; publish(a[1], a[2])
 elif a[0] in ("reject", "redo"): decide(a[1], a[2], a[0], a[3])
+elif a[0] == "retry": retry(a[1], a[2], a[3])
 elif a[0] == "check":
     bad = check(a[1]); pics = on_disk(a[1]); top = len(os.listdir(os.path.join(a[1], "city"))); size = sum(os.path.getsize(os.path.join(w, f)) for w, _, fs in os.walk(os.path.join(a[1], "city")) for f in fs)
     print("\n".join(bad) or "all pictures that index.json names are there and right"); print("%d pictures on disk, %d named; %d entries in city/ (GitHub advises at most 3000), %.1f MB in all" % (len(pics), len(pictures(load(a[1], "index.json", {}))), top, size / 1e6)); sys.exit(1 if bad else 0)

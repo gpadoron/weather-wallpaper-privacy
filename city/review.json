@@ -83,7 +83,8 @@
   },
   "ashdod": {
    "src": "dd973d1da23c7490",
-   "do": "redo",
+   "do": "retry",
+   "at": 1798186714,
    "why": "snow"
   },
   "givatayim": {
