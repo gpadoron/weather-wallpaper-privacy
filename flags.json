@@ -38,5 +38,9 @@
     "enabled": true,
     "report": true,
     "favs": true
+  },
+  "scene_count": {
+    "enabled": true,
+    "percent": 100
   }
 }
