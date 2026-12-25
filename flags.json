@@ -36,6 +36,7 @@
   },
   "zones": {
     "enabled": true,
-    "report": true
+    "report": true,
+    "favs": true
   }
 }
