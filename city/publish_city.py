@@ -47,6 +47,7 @@ def src(meta): return hashlib.sha256(meta).hexdigest()[:16]      # names the exa
 
 
 RIVER = {"lon", "chester-us"}       # on a tidal river, which the map counts as sea coast: calm water in front of the street, no sea waves (their areas take it over)
+PLANTS = {"chester-us": "round"}       # the computers go by the latitude alone; no palms grow here
 def areas(ix): return [e for l in ix.get("areas", {}).values() for e in l]
 
 
@@ -168,10 +169,11 @@ def publish(slug, repo):
     rule = json.load(open(os.path.join(d, "monuments.json"), encoding="utf-8"))["places"].get(m["id"])
     assert rule is not None, "no monument list"
     if m["id"] in RIVER: m["scene"] = dict(m["scene"], fg="river")
+    if m["id"] in PLANTS: m["scene"] = dict(m["scene"], flora=PLANTS[m["id"]])
     ar = m.get("area"); num = lambda v, lo, hi: isinstance(v, (int, float)) and lo <= v <= hi; part = rule.get("part")
     if part:        # an area of a big city: only its own monuments, the landmark zones belong to the city
         assert any(c["id"] == part["of"] and c["cfg"] == part["of"] for c in ix["cities"]), "the city itself is not published"
-        assert num(part["at"][0], -85, 85) and num(part["at"][1], -180, 180) and num(part["r"], .3, 15) and part.get("fg") in (None, "sea", "land"), "bad area rule"
+        assert num(part["at"][0], -85, 85) and num(part["at"][1], -180, 180) and num(part["r"], .3, 15) and part.get("fg") in (None, "sea", "land", "river"), "bad area rule"
         m["mons"] = {k: x for k, x in m["mons"].items() if k == m["id"]}; ar = None; assert m["scene"].get("own"), "an area needs a layout"
         whole = next(c for c in ix["cities"] if c["id"] == part["of"])["scene"]; m["scene"] = dict(m["scene"], fg=part.get("fg") or whole["fg"], flora=whole["flora"])
     else: assert 1 <= m["km"] <= 40 and m["id"] not in [e["id"] for e in areas(ix)]

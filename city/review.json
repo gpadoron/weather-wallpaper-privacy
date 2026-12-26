@@ -195,11 +195,11 @@
   },
   "barcelona": {
    "do": "done",
-   "at": 1798229208
+   "at": 1798282540
   },
   "lon": {
    "do": "done",
-   "at": 1798278316
+   "at": 1798282346
   },
   "lon-westminster": {
    "do": "done",
@@ -212,6 +212,22 @@
   "lon-tower": {
    "do": "done",
    "at": 1798278317
+  },
+  "lon-battersea": {
+   "do": "done",
+   "at": 1798282346
+  },
+  "tokyo-asakusa": {
+   "do": "done",
+   "at": 1798282347
+  },
+  "tokyo-shiba": {
+   "do": "done",
+   "at": 1798282679
+  },
+  "tokyo": {
+   "do": "done",
+   "at": 1798282941
   }
  }
 }
