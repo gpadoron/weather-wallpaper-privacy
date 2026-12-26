@@ -46,6 +46,7 @@ def fil(slug, kind):
 def src(meta): return hashlib.sha256(meta).hexdigest()[:16]      # names the exact files; the server computes the same
 
 
+RIVER = {"lon", "chester-us"}       # on a tidal river, which the map counts as sea coast: calm water in front of the street, no sea waves (their areas take it over)
 def areas(ix): return [e for l in ix.get("areas", {}).values() for e in l]
 
 
@@ -166,6 +167,7 @@ def publish(slug, repo):
     assert ID.match(m["id"]) and all(ID.match(k) for k in m["mons"]) and abs(m["lat"]) <= 85 and abs(m["lon"]) <= 180
     rule = json.load(open(os.path.join(d, "monuments.json"), encoding="utf-8"))["places"].get(m["id"])
     assert rule is not None, "no monument list"
+    if m["id"] in RIVER: m["scene"] = dict(m["scene"], fg="river")
     ar = m.get("area"); num = lambda v, lo, hi: isinstance(v, (int, float)) and lo <= v <= hi; part = rule.get("part")
     if part:        # an area of a big city: only its own monuments, the landmark zones belong to the city
         assert any(c["id"] == part["of"] and c["cfg"] == part["of"] for c in ix["cities"]), "the city itself is not published"
