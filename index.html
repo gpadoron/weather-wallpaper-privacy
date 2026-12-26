@@ -34,6 +34,7 @@ small{color:#555}
 <li>יומן קריסות (מוצג לך, לא נשלח).</li>
 <li>יומן דיוק מקומי של התחזית הקצרה (ראו סעיף 5.8 לגבי מונים מצטברים שנשלחים).</li>
 <li>הבחירה "איך אני משתמש ב-Outside" והעדפות התצוגה.</li>
+<li>אתרי הסקי ששמרת, התראות השלג שהגדרת והעדפות הטאב "אתרי סקי". הם עשויים להיכלל בגיבוי של אנדרואיד (סעיף 12).</li>
 </ul>
 <h2>3. בינה מלאכותית על המכשיר</h2>
 <ul>
@@ -43,7 +44,7 @@ small{color:#555}
 <li><strong>עוזר המכשיר (אנדרואיד 16 ומעלה):</strong> אם אתה משתמש בעוזר שתומך בפונקציות של אפליקציות אנדרואיד, הוא יכול לבקש מ-Outside את מזג האוויר הנוכחי, את תחזית הגשם לשעה הקרובה ואת הטיפים להיום. התשובה כוללת את שם המקום ואת נתוני מזג האוויר שכבר שמורים במכשיר, בלי קואורדינטות ובלי מזהים. העוזר עשוי לעבד את התשובה לפי התנאים של הספק שלו. העוזר יכול גם להכין דיווח מזג אוויר, אבל שום דבר לא נשלח עד שאתה לוחץ על "דווח" ב-Outside.</li>
 </ul>
 <h2>4. שירותי מזג אוויר ומפות שהאפליקציה פונה אליהם</h2>
-<p>כדי להביא מזג אוויר האפליקציה פונה לשירותים חיצוניים. כמו בכל בקשת אינטרנט, כתובת ה-IP של המכשיר גלויה לשרתים האלה. לא נשלח אליהם מידע אישי מעבר למה שמתואר כאן.</p>
+<p>כדי להביא מזג אוויר האפליקציה פונה לשירותים חיצוניים. כמו בכל בקשת אינטרנט, כתובת ה-IP של המכשיר גלויה לשרתים האלה. לא נשלח אליהם מידע אישי מעבר למה שמתואר כאן. תמונות ממצלמות ליד אתרי סקי: ראו סעיף 5.8ב.</p>
 <ul>
 <li><strong>Open-Meteo</strong> (תחזית, מודלים מרובים, אקלים והשוואה לשנים קודמות, איכות אוויר, ים וגלים, חיפוש ערים): הקואורדינטות של מיקומך או של הערים שבחרת, וטקסט החיפוש שהקלדת. משמש גם לסרטון ה-Time-lapse, לתחזית המילולית (מיקומך ועוד נקודות קבועות במדינה) ולאירועי חום וקור במקומות שבחרת.</li>
 <li><strong>השירות המטאורולוגי הישראלי (IMS):</strong> תחזיות ואזהרות ציבוריות, תחנות מדידה ומכ"ם משולב. תחנות ומכ"ם עוברים בדרך כלל דרך השרת שלנו (סעיף 5.6). אם הוא לא זמין, האפליקציה פונה ישירות ל-ims.gov.il ול-data.israel-meteo-service.org. לא נשלחים קואורדינטות, אבל מזהה התחנה הקרובה מעיד על האזור.</li>
@@ -62,6 +63,11 @@ small{color:#555}
 <li><strong>לוויין:</strong> EUMETSAT (עננות וברקים באירופה, אפריקה והמזרח התיכון, אזור קטן סביבך) ו-GOES דרך Environment Canada GeoMet (צפון אמריקה).</li>
 <li><strong>מפות בלשונית המכ"ם ובווידג'ט:</strong> OpenStreetMap, מפות IMS ומרכז המיפוי לישראל, Environment Canada ו-RainViewer. השרתים מקבלים את אזור המפה המוצג.</li>
 <li><strong>אריחי גובה (AWS Terrain Tiles, באחסון Amazon Web Services):</strong> משמשים להצללת פני השטח במפת המכ"ם וב-Android Auto להצגת הגובה במקום שבו הרכב נמצא. השירות מקבל את מספר אריח המפה של האזור המוצג (ברכב: האזור שבו הרכב נמצא, ברוחב כמה קילומטרים) ואת כתובת ה-IP של המכשיר. לא נשלחים חשבון או מזהה.</li>
+<li><strong>מטוסים על מפת המכ"ם (adsb.lol):</strong> אופציונלי, כבוי כברירת מחדל. רק כשהפעלת את השכבה ומפת המכ"ם פתוחה, האפליקציה מבקשת את המטוסים שמעל אזור המפה המוצג, בערך כל 15 עד 30 שניות וגם אחרי שהזזת את המפה. adsb.lol מקבל את מרכז האזור, מעוגל לכ-10 ק"מ, את רדיוס האזור, את שם האפליקציה וגרסתה ואת כתובת ה-IP של המכשיר. לא נשלחים המיקום של המכשיר עצמו, חשבון או מזהה, אבל אם המפה מוצגת סביבך, האזור מעיד בערך היכן אתה. לפי הודעתו, adsb.lol שומר יומנים זמניים פחות מ-30 יום. בלחיצה על מטוס נשלחות עוד שתי בקשות:
+<ul>
+<li>ל-NOAA (aviationweather.gov): דיווחי METAR מהאזור שסביב המטוס.</li>
+<li>ל-GitHub, רק במטוס של חברת תעופה מוכרת: קובץ ציבורי של פרויקט Virtual Radar Server עם מסלולי הטיסות של אותה חברה. בחלק מהחברות זה קובץ לפי הספרה הראשונה של מספר הטיסה. הטיסה עצמה מחופשת בקובץ במכשיר. GitHub יכול לראות איזה קובץ התבקש, את שם האפליקציה וגרסתה ואת כתובת ה-IP, אבל לא את מספר הטיסה המלא, את מיקום המטוס או את המיקום שלך. קובץ שירד נשמר במכשיר ולא מתבקש שוב במשך שבוע.</li>
+</ul></li>
 <li><strong>שמות מקומות:</strong> קודם שירות הגיאוקודינג של המכשיר. אם אין תוצאה, OpenStreetMap Nominatim מקבל את הקואורדינטות. במפה, BigDataCloud מקבל את הנקודה שמוצגת כדי להחזיר שם מקום.</li>
 <li><strong>אירועים קיצוניים בעולם</strong> (רק אם פתחת את המסך או הפעלת את ההתראות): פיד רעידות האדמה של USGS ורשימת האירועים של GDACS, שניהם בלי מידע עליך.</li>
 <li><strong>תחנה אישית</strong> (אופציונלי, כבוי כברירת מחדל): אם הזנת מזהה תחנה ומפתחות של Weather Underground או Ecowitt, הם נשמרים במכשיר ונשלחים רק לשירות שבחרת (api.weather.com או api.ecowitt.net). אפשר למחוק אותם בהגדרות.</li>
@@ -135,13 +141,20 @@ small{color:#555}
 <p>כדי לבדוק אם תחזית הגשם הקצרה מדויקת, האפליקציה שולחת מדי פעם (עד פעם ב-6 שעות) מונים מצטברים: יום, מדינה, מקור הנתונים, טווח זמן ותוצאה (פגיעה, החטאה, התראת שווא), יחד עם גרסת האפליקציה ומספר אקראי חדש לכל שליחה. אין בהם מיקום, לא המזהה האקראי ולא כתובת IP. המונים נשמרים עד 365 יום, והמספר האקראי של השליחה עד 14 יום.</p>
 <h3>5.8א ספירת סוג הנוף</h3>
 <p>כדי לדעת כמה מכשירים מציגים כל סוג נוף, כשהטפט החי של Outside פעיל האפליקציה שולחת לשרת שלנו, לכל היותר פעם ביום, מילה אחת עם סוג הנוף (עיר, חוף, ירוק, סוואנה, מדבר, תמונה אישית או ללא), בלי מיקום, בלי מזהה ובלי התמונה עצמה. השרת שומר רק את מספר המכשירים לכל סוג בכל יום, עד 365 יום.</p>
+<h3>5.8ב שלג באתרי סקי</h3>
+<p>הטאב "אתרי סקי" אופציונלי וכבוי כברירת מחדל. כשאתה פותח אותו, או כשהגדרת התראת שלג או ווידג'ט שלג, האפליקציה מורידה מהשרת שלנו קובץ אחד עם התחזית של כל אתרי הסקי, אותו קובץ לכל המשתמשים. בדרך כלל זה קורה לכל היותר פעם ב-3 שעות, ועם התראה או ווידג'ט גם ברקע. הבקשה לא כוללת את המיקום שלך, את האתרים שבחרת או צפית בהם או את המזהה האקראי, והשרת לא שומר מידע עליה. החיפוש, הדירוג וההתראות מחושבים במכשיר. רשימת האתרים ומפות המסלולים נמצאות בתוך האפליקציה.</p>
+<p>קישור לאתר האינטרנט של אתר סקי נפתח בדפדפן שלך רק כשאתה לוחץ עליו, ושם חלה מדיניות הפרטיות של אותו אתר.</p>
+<p>לחיצה על "לפתוח בגוגל מפות" פותחת חיפוש של שם האתר והמדינה שלו באפליקציית Google Maps או בדפדפן. Google מקבלת אז את החיפוש, לפי מדיניות הפרטיות שלה. עד הלחיצה לא נשלח ל-Google Maps דבר.</p>
+<p>לחיצה על שם האתר פותחת את מפת המכ"ם במקום של אתר הסקי. במצב הזה שירותי המכ"ם, המפות והתחנות שבסעיף 4 מקבלים את המקום של אתר הסקי ולא את המיקום שלך.</p>
+<p><strong>מצלמות ליד אתר סקי (Windy.com):</strong> רק כשאתה לוחץ על "להציג מצלמות" בדף של אתר סקי, האפליקציה שולחת לשרת שלנו את מספר האתר ברשימה שלנו. השרת מבקש מ-Windy.com את המצלמות שליד האתר, ולא מעביר אליו שום מידע עליך. התמונות עצמן יורדות לטלפון ישירות מ-Windy.com, ולכן Windy.com רואה את כתובת ה-IP של המכשיר, את שם האפליקציה ואת התמונות שהתבקשו. לא נשלחים המיקום שלך, המזהה האקראי או חשבון, והתמונות לא נשמרות במכשיר.</p>
+<p>השרת שלנו לא שומר את האתר שביקשת. הוא סופר רק כמה בקשות מצלמות היו בסך הכול בדקה וביום, ומחזיק את כתובת ה-IP לזמן קצר בזיכרון הזמני בלבד, כדי להגביל עומס. לחיצה על תמונה פותחת את דף המצלמה ב-Windy.com בדפדפן, ושם חלה מדיניות הפרטיות של Windy.com.</p>
 <h3>5.9 התראות למפתח</h3>
 <p>על דיווח חדש ועל תמונה שממתינה לבדיקה אנחנו מקבלים התראה דרך השירות ntfy.sh. ההתראה כוללת את סוג הדיווח, מיקום מעוגל לכ-1 ק"מ, מספר הדיווח וגרסת האפליקציה, בלי המזהה האקראי.</p>
 <h3>5.10 כתובת IP</h3>
 <p>שרת הדיווחים לא שומר כתובות IP, מלבד הגיבוב לכ-2 דקות שמתואר בסעיף 5.6.</p>
 <p>המידע בשרת לא נמכר ולא משותף עם גורמים אחרים, מלבד Cloudflare כספק אירוח והצגת הדיווחים במפה הקהילתית.</p>
 <h2>6. פעילות ברקע והתראות</h2>
-<p>האפליקציה מרעננת מזג אוויר ברקע עבור הטפט, הווידג'טים, שומר המסך וההתראות, בערך פעם בחצי שעה. ווידג'ט המכ"ם מתעדכן בערך כל 10 דקות. ברענונים האלה מתבצעות הבקשות שמתוארות בסעיפים 4 ו-5.</p>
+<p>האפליקציה מרעננת מזג אוויר ברקע עבור הטפט, הווידג'טים, שומר המסך וההתראות, בערך פעם בחצי שעה. ווידג'ט המכ"ם מתעדכן בערך כל 10 דקות. קובץ השלג של אתרי הסקי (סעיף 5.8ב) מתבקש ברקע רק אם הגדרת התראת שלג או ווידג'ט שלג. ברענונים האלה מתבצעות הבקשות שמתוארות בסעיפים 4 ו-5.</p>
 <p><strong>דלוקות כברירת מחדל:</strong></p>
 <ul>
 <li>שינוי טמפרטורה.</li>
@@ -156,6 +169,7 @@ small{color:#555}
 <li>רגעים נדירים בשמיים ושקיעה.</li>
 <li>אירועים קיצוניים בעולם.</li>
 <li>כללי התראה אישיים (גלים, רוח, ברקים, טמפרטורה).</li>
+<li>התראות שלג לאתרי סקי שבחרת.</li>
 </ul>
 <p>כל אחת מהן ניתנת לכיבוי בהגדרות. ההתראות לידיעה בלבד ואינן תחליף להתראות ולהנחיות הרשמיות.</p>
 <h2>7. טיפ ודירוג</h2>
@@ -197,7 +211,7 @@ small{color:#555}
 <li>רטט: רטט קצר ועדין כשדיווח נשלח וכשנפתחת אזהרה, לפי הגדרת רטט המגע של המערכת.</li>
 </ul>
 <h2>12. גיבוי</h2>
-<p>אם גיבוי אוטומטי של אנדרואיד פועל, חלק מהגדרות האפליקציה (למשל ערים לווידג'טים) עשויות להיכלל בגיבוי המוצפן בחשבון Google שלך, שאין לנו גישה אליו. ההגדרות הראשיות, מפתחות התחנה האישית, המזהה האקראי ותמונת הרקע האישית אינם נכללים בגיבוי.</p>
+<p>אם גיבוי אוטומטי של אנדרואיד פועל, חלק מהגדרות האפליקציה (למשל ערים לווידג'טים, אתרי הסקי ששמרת והתראות השלג) עשויות להיכלל בגיבוי המוצפן בחשבון Google שלך, שאין לנו גישה אליו. ההגדרות הראשיות, מפתחות התחנה האישית, המזהה האקראי ותמונת הרקע האישית אינם נכללים בגיבוי.</p>
 <h2>13. ילדים</h2>
 <p>האפליקציה אינה מיועדת לילדים ואינה מבקשת מידע אישי מזהה.</p>
 <h2>14. שינויים</h2>
@@ -225,6 +239,7 @@ small{color:#555}
 <li>The crash log (shown to you, never sent).</li>
 <li>A local accuracy log of the short-range rain forecast (see 5.8 for the aggregated counts that are sent).</li>
 <li>Your "How I use Outside" choice and display preferences.</li>
+<li>The ski resorts you saved, the snow alerts you set and the preferences of the Ski resorts tab. They may be included in Android's backup (section 12).</li>
 </ul>
 <h2>3. On-device AI</h2>
 <ul>
@@ -234,7 +249,7 @@ small{color:#555}
 <li><strong>Device assistant (Android 16 and later):</strong> if you use an assistant that supports Android app functions, it can ask Outside for the current weather, the rain outlook for the next hour and today's tips. The answer includes the place name and the weather data already stored on your device, without coordinates or identifiers. The assistant may process this answer under its own provider's terms. The assistant can also prepare a weather report, but nothing is sent unless you tap Report in Outside.</li>
 </ul>
 <h2>4. Weather and map services the app contacts</h2>
-<p>To fetch weather, the app sends requests to outside services. As with any internet request, your device's IP address is visible to these servers. No other personal data is sent to them beyond what is described here.</p>
+<p>To fetch weather, the app sends requests to outside services. As with any internet request, your device's IP address is visible to these servers. No other personal data is sent to them beyond what is described here. For pictures from cameras near ski resorts, see section 5.8b.</p>
 <ul>
 <li><strong>Open-Meteo</strong> (forecast, multi-model and ensemble data, climate and past years, air quality, marine and waves, city search): the coordinates of your location or of the cities you chose, and the text you type in city search. Also used for the Time-lapse video, the forecast text card (your location plus fixed points in your country) and heat or cold alerts for places you chose.</li>
 <li><strong>Israel Meteorological Service (IMS):</strong> public forecasts and warnings, measuring stations and the composite radar. Stations and radar usually go through our server (5.6); if it is unavailable, the app contacts ims.gov.il and data.israel-meteo-service.org directly. No coordinates are sent, though the ID of the nearest station indicates the area.</li>
@@ -253,6 +268,11 @@ small{color:#555}
 <li><strong>Satellite:</strong> EUMETSAT (cloud cover and lightning in Europe, Africa and the Middle East, a small area around you) and GOES via Environment Canada GeoMet (North America).</li>
 <li><strong>Maps in the Radar tab and widget:</strong> OpenStreetMap, IMS and Survey of Israel maps, Environment Canada and RainViewer. These servers receive the map area shown.</li>
 <li><strong>Elevation tiles (AWS Terrain Tiles, hosted by Amazon Web Services):</strong> used for the terrain shading of the radar map and, on Android Auto, to show the elevation where the car is. The service receives the number of the map tile for the area shown (in the car: the area where the car is, a few kilometres across) and your device's IP address. No account or identifier is sent.</li>
+<li><strong>Aircraft on the radar map (adsb.lol):</strong> optional, off by default. Only when you have turned the layer on and the radar map is open, the app asks for the aircraft above the map area shown, about every 15 to 30 seconds and also after you move the map. adsb.lol receives the centre of that area, rounded to about 10 km, the radius of the area, the app name and version, and your device's IP address. The location of the device itself, an account or an identifier is not sent, but if the map is shown around you, the area indicates roughly where you are. adsb.lol states that it keeps temporary logs for less than 30 days. When you tap an aircraft, two more requests are sent:
+<ul>
+<li>To NOAA (aviationweather.gov): METAR reports from the area around the aircraft.</li>
+<li>To GitHub, only for an aircraft of a known airline: a public file of the Virtual Radar Server project with the flight routes of that airline. For some airlines it is a file for the first digit of the flight number. The flight itself is looked up in the file on your device. GitHub can see which file was requested, the app name and version and the IP address, but not the full flight number, the position of the aircraft or your location. A downloaded file is kept on the device and is not requested again for a week.</li>
+</ul></li>
 <li><strong>Place names:</strong> the device's geocoder first. If it returns nothing, OpenStreetMap Nominatim receives the coordinates. On the map, BigDataCloud receives the point being shown, to return a place name.</li>
 <li><strong>Extreme events worldwide</strong> (only if you open that screen or turn on its alerts): the USGS earthquake feed and the GDACS event list, neither with any data about you.</li>
 <li><strong>Personal weather station</strong> (optional, off by default): if you enter a Weather Underground or Ecowitt station ID and keys, they are stored on your device and sent only to that service (api.weather.com or api.ecowitt.net). You can delete them in Settings.</li>
@@ -326,13 +346,20 @@ A confirmation is deleted with the report. A like is kept as a hash for up to 30
 <p>To check whether the short-range rain forecast is accurate, the app sends aggregated counts from time to time (at most every 6 hours): day, country, data source, time range and result (hit, miss, false alarm), together with the app version and a new random number for each upload. They contain no location, not the random identifier and no IP address. The counts are kept for up to 365 days, and the upload number for up to 14 days.</p>
 <h3>5.8a Scenery count</h3>
 <p>To know how many devices show each kind of scenery, while the Outside live wallpaper is active the app sends our server, at most once a day, a single word with the kind of scenery (city, beach, green, savanna, desert, own photo or none), without location, without an identifier and without the photo itself. The server keeps only the number of devices per kind per day, for up to 365 days.</p>
+<h3>5.8b Ski resort snow</h3>
+<p>The Ski resorts tab is optional and off by default. When you open it, or when you have set a snow alert or a snow widget, the app downloads one file from our server with the forecast for all ski resorts, the same file for every user. This usually happens at most once every 3 hours, and with an alert or a widget also in the background. The request does not contain your location, the resorts you chose or looked at, or the random identifier, and the server stores nothing about it. Search, ranking and alerts are worked out on your device. The list of resorts and the trail maps are inside the app.</p>
+<p>A link to a resort's own website opens in your browser only when you tap it, and that site's own privacy policy applies there.</p>
+<p>Pressing "Open in Google Maps" opens a search for the name of the resort and its country in the Google Maps app or in your browser. Google then receives that search, under its own privacy policy. Nothing is sent to Google Maps before you press.</p>
+<p>Pressing the name of a resort opens the radar map at the place of the resort. The radar, map and station services in section 4 then receive the place of the resort, not your location.</p>
+<p><strong>Cameras near a ski resort (Windy.com):</strong> only when you press "Show cameras" on the page of a ski resort, the app sends our server the number of that resort in our list. The server asks Windy.com for the cameras near the resort and passes on nothing about you. The pictures themselves are downloaded to your phone directly from Windy.com, so Windy.com sees your device's IP address, the name of the app and the pictures that were requested. Your location, the random identifier or an account are not sent, and the pictures are not stored on your device.</p>
+<p>Our server does not store which resort you asked for. It only counts how many camera requests there were in total in a minute and in a day, and keeps the IP address for a short time in temporary memory only, to limit the load. Tapping a picture opens the camera's page at Windy.com in your browser, where the privacy policy of Windy.com applies.</p>
 <h3>5.9 Notifications to the developer</h3>
 <p>For a new report and for a photo waiting for review, we receive a notification through the ntfy.sh service. It contains the report type, a location rounded to about 1 km, the report number and the app version, without the random identifier.</p>
 <h3>5.10 IP address</h3>
 <p>The reports server does not store IP addresses, apart from the 2-minute hash described in 5.6.</p>
 <p>Server data is not sold or shared with anyone else, apart from Cloudflare as the hosting provider and the display of reports on the community map.</p>
 <h2>6. Background activity and notifications</h2>
-<p>The app refreshes the weather in the background for the wallpaper, widgets, the screen saver and notifications, roughly every half hour. The radar widget updates about every 10 minutes. The requests in sections 4 and 5 happen during these refreshes.</p>
+<p>The app refreshes the weather in the background for the wallpaper, widgets, the screen saver and notifications, roughly every half hour. The radar widget updates about every 10 minutes. The ski resort snow file (section 5.8b) is requested in the background only if you have set a snow alert or a snow widget. The requests in sections 4 and 5 happen during these refreshes.</p>
 <p><strong>On by default:</strong></p>
 <ul>
 <li>Temperature change.</li>
@@ -347,6 +374,7 @@ A confirmation is deleted with the report. A like is kept as a hash for up to 30
 <li>Rare sky moments and sunset.</li>
 <li>Worldwide extreme events.</li>
 <li>Personal alert rules (waves, wind, lightning, temperature).</li>
+<li>Snow alerts for ski resorts you chose.</li>
 </ul>
 <p>Each can be turned off in Settings. Notifications are for information only and are no substitute for official warnings and guidance.</p>
 <h2>7. Tips and rating</h2>
@@ -388,7 +416,7 @@ A confirmation is deleted with the report. A like is kept as a hash for up to 30
 <li>Vibration: a short, gentle vibration when a report is sent and when a warning is opened. It follows your system touch-vibration setting.</li>
 </ul>
 <h2>12. Backup</h2>
-<p>If Android's automatic backup is on, some app settings (such as widget cities) may be included in the encrypted backup in your Google account, which we cannot access. The main settings, personal station keys, the random identifier and your personal wallpaper photo are not included.</p>
+<p>If Android's automatic backup is on, some app settings (such as widget cities, the ski resorts you saved and your snow alerts) may be included in the encrypted backup in your Google account, which we cannot access. The main settings, personal station keys, the random identifier and your personal wallpaper photo are not included.</p>
 <h2>13. Children</h2>
 <p>The app is not directed to children and does not ask for identifying personal information.</p>
 <h2>14. Changes</h2>
