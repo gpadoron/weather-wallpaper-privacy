@@ -2149,24 +2149,26 @@
     "Tower Bridge",
     "Tower Bridge North Tower",
     "Tower Bridge South Tower",
-    "Battersea Power Station"
+    "Battersea Power Station",
+    "The Shard",
+    "London Eye"
    ],
-   "left_out": "Victoria Tower: being repaired from 2025 to about 2031 (constructionenquirer.com). Battersea Power Station: its owner asks for permission before commercial use of pictures (batterseapowerstation.co.uk, guidelines 2026).",
+   "left_out": "Victoria Tower: being repaired from 2025 to about 2031 (constructionenquirer.com). Battersea Power Station: its owner asks for permission before commercial use of pictures (batterseapowerstation.co.uk, guidelines 2026). The Shard and London Eye: the map's parts give a wrong shape in the skyline, so they are left out there.",
    "layout": [
     {
      "model": "lon_tower_bridge",
-     "s": 0.62,
-     "wide": 1.4
+     "s": 1.2,
+     "wide": 1.2
     },
     {
      "model": "lon_elizabeth_tower",
-     "s": 1.0,
-     "wide": 1.25
+     "s": 0.95,
+     "wide": 1.2
     },
     {
      "model": "lon_st_pauls",
-     "s": 0.9,
-     "wide": 1.25
+     "s": 0.85,
+     "wide": 1.2
     }
    ],
    "room_after": 1
@@ -2382,8 +2384,8 @@
    "layout": [
     {
      "model": "lon_tower_bridge",
-     "s": 1.0,
-     "wide": 1.4
+     "s": 1.4,
+     "wide": 1.3
     }
    ]
   },
@@ -2530,7 +2532,7 @@
   "walsall_council_house": "88540d0d9390fd50",
   "walsall_st_matthew": "a44887b889d8d286",
   "lon_st_pauls": "c27ce665020ed59a",
-  "lon_tower_bridge": "621d25fbc3e58248",
+  "lon_tower_bridge": "1f5cd8abf96375f0",
   "walsall_arboretum_lodge": "dff8217ba7fed8c5"
  },
  "waiting": {
