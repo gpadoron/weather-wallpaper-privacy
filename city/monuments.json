@@ -2137,6 +2137,67 @@
     2.175,
     312
    ]
+  },
+  "lon": {
+   "rev": 1,
+   "hide": [
+    "Elizabeth Tower",
+    "Big Ben",
+    "Palace of Westminster",
+    "Victoria Tower",
+    "St Paul's Cathedral",
+    "Tower Bridge",
+    "Tower Bridge North Tower",
+    "Tower Bridge South Tower",
+    "Battersea Power Station"
+   ],
+   "left_out": "Victoria Tower: being repaired from 2025 to about 2031 (constructionenquirer.com). Battersea Power Station: its owner asks for permission before commercial use of pictures (batterseapowerstation.co.uk, guidelines 2026).",
+   "layout": [
+    {
+     "model": "lon_tower_bridge",
+     "s": 0.62,
+     "wide": 1.4
+    },
+    {
+     "model": "lon_elizabeth_tower",
+     "s": 1.0,
+     "wide": 1.25
+    },
+    {
+     "model": "lon_st_pauls",
+     "s": 0.9,
+     "wide": 1.25
+    }
+   ],
+   "room_after": 1
+  },
+  "walsall-gb": {
+   "rev": 1,
+   "hide": [
+    "Church of Saint Matthew",
+    "St Matthew's Church",
+    "Council House",
+    "Walsall Council House"
+   ],
+   "left_out": "New Art Gallery: no source for its height, and not confirmed that it is open.",
+   "layout": [
+    {
+     "model": "walsall_st_matthew",
+     "s": 1.5,
+     "wide": 1.3
+    },
+    {
+     "model": "walsall_council_house",
+     "s": 1.3,
+     "wide": 1.3
+    },
+    {
+     "model": "walsall_arboretum_lodge",
+     "s": 1.9,
+     "wide": 1.3
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -2298,6 +2359,57 @@
   "z-barcelona-el-prat-old-tower": {
    "layout": [],
    "keep_drawn": true
+  },
+  "z-lon-big-ben": {
+   "layout": [
+    {
+     "model": "lon_elizabeth_tower",
+     "s": 1.15,
+     "wide": 1.25
+    }
+   ]
+  },
+  "z-lon-st-pauls": {
+   "layout": [
+    {
+     "model": "lon_st_pauls",
+     "s": 1.0,
+     "wide": 1.25
+    }
+   ]
+  },
+  "z-lon-tower-bridge": {
+   "layout": [
+    {
+     "model": "lon_tower_bridge",
+     "s": 1.0,
+     "wide": 1.4
+    }
+   ]
+  },
+  "z-lon-eye": {
+   "layout": [],
+   "keep_drawn": true
+  },
+  "z-lon-shard": {
+   "layout": [],
+   "keep_drawn": true
+  },
+  "z-lon-battersea": {
+   "layout": [],
+   "keep_drawn": true
+  },
+  "z-lon-canary": {
+   "layout": [],
+   "keep_drawn": true
+  },
+  "z-lon-heathrow-tower": {
+   "layout": [],
+   "keep_drawn": true
+  },
+  "z-lon-heathrow-t5": {
+   "layout": [],
+   "keep_drawn": true
   }
  },
  "models": {
@@ -2413,7 +2525,13 @@
   "tokyo_rainbow_bridge": "600c8a7720e64f12",
   "tokyo_metropolitan_government": "0899e6da1186d823",
   "bcn_sagrada_familia": "36a2f99d28606fbe",
-  "bcn_cathedral": "4a8aee85115dfd86"
+  "bcn_cathedral": "4a8aee85115dfd86",
+  "lon_elizabeth_tower": "3a5347d9dc53e541",
+  "walsall_council_house": "88540d0d9390fd50",
+  "walsall_st_matthew": "a44887b889d8d286",
+  "lon_st_pauls": "c27ce665020ed59a",
+  "lon_tower_bridge": "621d25fbc3e58248",
+  "walsall_arboretum_lodge": "dff8217ba7fed8c5"
  },
  "waiting": {
   "mosoaia-ro": {
