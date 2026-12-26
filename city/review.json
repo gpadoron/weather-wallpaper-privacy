@@ -228,6 +228,30 @@
   "tokyo": {
    "do": "done",
    "at": 1798283896
+  },
+  "bangkok": {
+   "do": "done",
+   "at": 1798298010
+  },
+  "bangkok-old": {
+   "do": "done",
+   "at": 1798298010
+  },
+  "rome": {
+   "do": "done",
+   "at": 1798298010
+  },
+  "rome-centre": {
+   "do": "done",
+   "at": 1798298010
+  },
+  "rome-vatican": {
+   "do": "done",
+   "at": 1798298010
+  },
+  "oslo": {
+   "do": "done",
+   "at": 1798298010
   }
  }
 }

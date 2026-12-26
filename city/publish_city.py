@@ -46,8 +46,8 @@ def fil(slug, kind):
 def src(meta): return hashlib.sha256(meta).hexdigest()[:16]      # names the exact files; the server computes the same
 
 
-RIVER = {"lon", "chester-us"}       # on a tidal river, which the map counts as sea coast: calm water in front of the street, no sea waves (their areas take it over)
-PLANTS = {"chester-us": "round", "tokyo": "cherry"}       # the computers go by the latitude alone: no palms on the Delaware, and cherry trees stand in Tokyo (areas take it over)
+RIVER = {"lon", "chester-us", "bangkok", "rome"}       # on a (tidal) river, which the map counts as sea coast or not at all: calm water in front of the street, no sea waves (their areas take it over)
+PLANTS = {"chester-us": "round", "tokyo": "cherry", "bangkok": "palm", "rome": "upine"}       # the computers go by the latitude alone: no palms on the Delaware, and cherry trees stand in Tokyo (areas take it over)
 def areas(ix): return [e for l in ix.get("areas", {}).values() for e in l]
 
 
@@ -69,9 +69,13 @@ def hill(b, want):
     return b
 
 
+NEVER = ((13.75, 100.5, 60),)      # Bangkok: it never snows there
+
+
 def no_snow(la, lo):
     """Israel and its close surroundings, where snow does not lie: no snow picture is published there (Doron, Dec 25), even when a computer made one. Only the places that really get snow have it."""
     if any(math.hypot((la - a) * 111, (lo - b) * 94) <= r for a, b, r in SNOWY): return False
+    if any(math.hypot((la - a) * 111, (lo - b) * 111) <= r for a, b, r in NEVER): return True
     return 29.4 <= la <= 33.34 and 34.2 <= lo <= (35.9 if la >= 32.7 else 35.57) and not (la > 33.1 and lo < 35.5) and not (la < 31.2 and (lo - 34.2) * 1.95 < 31.33 - la and lo < 34.95)
 
 

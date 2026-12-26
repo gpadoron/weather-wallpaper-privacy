@@ -2491,6 +2491,231 @@
     }
    ],
    "room_after": 0
+  },
+  "bangkok": {
+   "rev": 1,
+   "hide": [
+    "พระปรางค์วัดอรุณ",
+    "บรมบรรพต",
+    "วัดสระเกศราชวรมหาวิหาร",
+    "มหานคร",
+    "คิง เพาเวอร์ มหานคร",
+    "King Power Mahanakhon",
+    "MahaNakhon",
+    "Wat Arun",
+    "Golden Mount"
+   ],
+   "left_out": "Golden Mount: stands in the picture of the old town. Grand Palace: no source with the sizes of its towers. Giant Swing: 21 m, too small beside the others.",
+   "layout": [
+    {
+     "model": "bkk_wat_arun",
+     "s": 1.35,
+     "wide": 1.25
+    },
+    {
+     "model": "bkk_mahanakhon",
+     "s": 0.54,
+     "wide": 1.15
+    },
+    {
+     "model": "bkk_rama8_bridge",
+     "s": 0.44,
+     "wide": 1.35
+    }
+   ],
+   "room_after": 1,
+   "frame": {
+    "lat": 13.728359,
+    "lon": 100.509865,
+    "W": 1750
+   }
+  },
+  "bangkok-old": {
+   "rev": 1,
+   "part": {
+    "of": "bangkok",
+    "r": 2.6,
+    "at": [
+     13.755,
+     100.4985
+    ],
+    "name": "Bangkok, the old town",
+    "country": "TH",
+    "fg": "river"
+   },
+   "hide": [
+    "พระปรางค์วัดอรุณ",
+    "บรมบรรพต",
+    "วัดสระเกศราชวรมหาวิหาร",
+    "มหานคร",
+    "คิง เพาเวอร์ มหานคร",
+    "King Power Mahanakhon",
+    "MahaNakhon",
+    "Wat Arun",
+    "Golden Mount"
+   ],
+   "layout": [
+    {
+     "model": "bkk_wat_arun",
+     "s": 1.25,
+     "wide": 1.25
+    },
+    {
+     "model": "bkk_golden_mount",
+     "s": 1.1,
+     "wide": 1.25
+    },
+    {
+     "model": "bkk_rama8_bridge",
+     "s": 0.42,
+     "wide": 1.35
+    }
+   ],
+   "room_after": 1
+  },
+  "rome": {
+   "rev": 1,
+   "hide": [
+    "Colosseo",
+    "Colosseum",
+    "Basilica di San Pietro",
+    "Cupola di San Pietro",
+    "Castel Sant'Angelo",
+    "Castel Sant’Angelo",
+    "Mausoleo di Adriano",
+    "Pantheon",
+    "Pronao"
+   ],
+   "left_out": "Pantheon: stands in the picture of the old centre. Altar of the Fatherland and Trevi Fountain: own zones that the app draws.",
+   "layout": [
+    {
+     "model": "rom_colosseum",
+     "s": 0.78,
+     "wide": 1.35
+    },
+    {
+     "model": "rom_st_peters",
+     "s": 0.95,
+     "wide": 1.2
+    },
+    {
+     "model": "rom_castel_sant_angelo",
+     "s": 0.9,
+     "wide": 1.3
+    }
+   ],
+   "room_after": 1
+  },
+  "rome-centre": {
+   "rev": 1,
+   "part": {
+    "of": "rome",
+    "r": 1.7,
+    "at": [
+     41.8945,
+     12.4845
+    ],
+    "name": "Rome, the old centre",
+    "country": "IT",
+    "fg": "land"
+   },
+   "hide": [
+    "Colosseo",
+    "Colosseum",
+    "Basilica di San Pietro",
+    "Cupola di San Pietro",
+    "Castel Sant'Angelo",
+    "Castel Sant’Angelo",
+    "Mausoleo di Adriano",
+    "Pantheon",
+    "Pronao"
+   ],
+   "layout": [
+    {
+     "model": "rom_colosseum",
+     "s": 1.12,
+     "wide": 1.3
+    },
+    {
+     "model": "rom_pantheon",
+     "s": 1.2,
+     "wide": 1.3
+    }
+   ],
+   "room_after": 0
+  },
+  "rome-vatican": {
+   "rev": 1,
+   "part": {
+    "of": "rome",
+    "r": 1.3,
+    "at": [
+     41.9026,
+     12.4595
+    ],
+    "name": "Rome, Vatican and Prati",
+    "country": "IT",
+    "fg": "river"
+   },
+   "hide": [
+    "Colosseo",
+    "Colosseum",
+    "Basilica di San Pietro",
+    "Cupola di San Pietro",
+    "Castel Sant'Angelo",
+    "Castel Sant’Angelo",
+    "Mausoleo di Adriano",
+    "Pantheon",
+    "Pronao"
+   ],
+   "layout": [
+    {
+     "model": "rom_st_peters",
+     "s": 1.05,
+     "wide": 1.25
+    },
+    {
+     "model": "rom_castel_sant_angelo",
+     "s": 1.05,
+     "wide": 1.35
+    }
+   ],
+   "room_after": 0
+  },
+  "oslo": {
+   "rev": 1,
+   "hide": [
+    "Oslo rådhus",
+    "Operahuset i Oslo",
+    "Akershus slott",
+    "Nordfløyen",
+    "Romeriksfløyen",
+    "Romeriketårnet",
+    "Skriverstuefløyen",
+    "Fadebursfløyen",
+    "Vågehalstårnet",
+    "Fruerstuefløyen",
+    "Kanniktårnet eller Knutstårnet"
+   ],
+   "left_out": "Holmenkollen ski jump: stands on a hill 8 km from the centre. Vigeland park: sculptures under copyright.",
+   "layout": [
+    {
+     "model": "osl_city_hall",
+     "s": 1.08,
+     "wide": 1.25
+    },
+    {
+     "model": "osl_opera",
+     "s": 0.62,
+     "wide": 1.35
+    },
+    {
+     "model": "osl_akershus",
+     "s": 0.92,
+     "wide": 1.3
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -2723,6 +2948,42 @@
   "z-lon-heathrow-t5": {
    "layout": [],
    "keep_drawn": true
+  },
+  "z-rome-colosseum": {
+   "layout": [
+    {
+     "model": "rom_colosseum",
+     "s": 1.15,
+     "wide": 1.4
+    }
+   ]
+  },
+  "z-rome-st-peters": {
+   "layout": [
+    {
+     "model": "rom_st_peters",
+     "s": 1.2,
+     "wide": 1.3
+    }
+   ]
+  },
+  "z-rome-pantheon": {
+   "layout": [
+    {
+     "model": "rom_pantheon",
+     "s": 2.2,
+     "wide": 1.4
+    }
+   ]
+  },
+  "z-osl-radhus": {
+   "layout": [
+    {
+     "model": "osl_city_hall",
+     "s": 1.7,
+     "wide": 1.3
+    }
+   ]
   }
  },
  "models": {
@@ -2847,7 +3108,18 @@
   "walsall_arboretum_lodge": "dff8217ba7fed8c5",
   "lon_shard": "8025cb4b2a34231d",
   "lon_white_tower": "0165cabdd585bfea",
-  "lon_westminster_abbey": "f1198c2ef061cfa7"
+  "lon_westminster_abbey": "f1198c2ef061cfa7",
+  "bkk_wat_arun": "138b0673a0ae8001",
+  "bkk_golden_mount": "b76ad2878bc5a309",
+  "bkk_mahanakhon": "9aea681e48ab3d14",
+  "bkk_rama8_bridge": "6044c0cf40fac762",
+  "rom_colosseum": "21c76c3218177e46",
+  "rom_st_peters": "8ff7331d2ec49a56",
+  "rom_castel_sant_angelo": "1da4605987a8107a",
+  "rom_pantheon": "1b651fcdf8b9f9b6",
+  "osl_city_hall": "f2cebbaf48b28f53",
+  "osl_opera": "23c4e808f01a1eb7",
+  "osl_akershus": "d0d43f9e578bafaf"
  },
  "waiting": {
   "mosoaia-ro": {
