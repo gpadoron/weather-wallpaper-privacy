@@ -2716,6 +2716,136 @@
     }
    ],
    "room_after": 0
+  },
+  "nairobi": {
+   "rev": 1,
+   "hide": [
+    "Kenyatta International Convention Centre",
+    "Kenyatta International Convention Center",
+    "KICC Amphitheater",
+    "KICC",
+    "Britam Tower",
+    "Times Tower"
+   ],
+   "left_out": "Nairobi National Park, mosque and cathedral: smaller than the houses around them on a phone.",
+   "layout": [
+    {
+     "model": "nbo_britam",
+     "s": 0.62,
+     "wide": 1.2
+    },
+    {
+     "model": "nbo_kicc",
+     "s": 0.95,
+     "wide": 1.35
+    },
+    {
+     "model": "nbo_times",
+     "s": 0.75,
+     "wide": 1.2
+    }
+   ],
+   "room_after": 1
+  },
+  "miami": {
+   "rev": 1,
+   "hide": [
+    "Freedom Tower at Miami Dade College",
+    "Freedom Tower",
+    "Miami Tower",
+    "One Thousand Museum"
+   ],
+   "left_out": "Vizcaya and Miami Beach: far from the towers of the centre.",
+   "layout": [
+    {
+     "model": "mia_freedom",
+     "s": 1.1,
+     "wide": 1.3
+    },
+    {
+     "model": "mia_one_thousand",
+     "s": 0.6,
+     "wide": 1.2
+    },
+    {
+     "model": "mia_miami_tower",
+     "s": 0.62,
+     "wide": 1.25
+    }
+   ],
+   "room_after": 1,
+   "frame": {
+    "lat": 25.7705,
+    "lon": -80.1925,
+    "W": 2100
+   }
+  },
+  "denver": {
+   "rev": 1,
+   "hide": [
+    "State Capitol Building",
+    "Colorado State Capitol",
+    "Wells Fargo Center",
+    "D&F Tower",
+    "Daniels & Fisher Tower",
+    "Daniels and Fisher Tower",
+    "Daniels & Fisher Tower Condos"
+   ],
+   "left_out": "Union Station: shows the sign of a company. Airport terminal: 29 km away, the app draws it as a zone of its own.",
+   "layout": [
+    {
+     "model": "den_1700_lincoln",
+     "s": 0.62,
+     "wide": 1.25
+    },
+    {
+     "model": "den_capitol",
+     "s": 1.0,
+     "wide": 1.3
+    },
+    {
+     "model": "den_df_tower",
+     "s": 1.05,
+     "wide": 1.2
+    }
+   ],
+   "room_after": 1
+  },
+  "zurich": {
+   "rev": 1,
+   "hide": [
+    "Grossmünster",
+    "Schiff Grossmünster",
+    "Fraumünster",
+    "Fraumünster Kreuzgang",
+    "St. Peter",
+    "Kirche St. Peter",
+    "Prime Tower"
+   ],
+   "left_out": "Main station and opera house: too low beside the towers. Scaffolding of the Grossmuenster (restoration 2021 to 2031) is not drawn.",
+   "layout": [
+    {
+     "model": "zrh_grossmunster",
+     "s": 1.2,
+     "wide": 1.3
+    },
+    {
+     "model": "zrh_fraumunster",
+     "s": 1.05,
+     "wide": 1.3
+    },
+    {
+     "model": "zrh_st_peter",
+     "s": 1.15,
+     "wide": 1.3
+    },
+    {
+     "model": "zrh_prime",
+     "s": 0.95,
+     "wide": 1.2
+    }
+   ],
+   "room_after": 1
   }
  },
  "zones": {
@@ -3119,7 +3249,20 @@
   "rom_pantheon": "1b651fcdf8b9f9b6",
   "osl_city_hall": "f2cebbaf48b28f53",
   "osl_opera": "23c4e808f01a1eb7",
-  "osl_akershus": "d0d43f9e578bafaf"
+  "osl_akershus": "d0d43f9e578bafaf",
+  "nbo_kicc": "208c8271c91be2c5",
+  "nbo_britam": "1dbe6abbdad0ede3",
+  "nbo_times": "f181456ae9b1d10a",
+  "mia_freedom": "d8db51a9079384fb",
+  "mia_miami_tower": "845881b1f2f6887d",
+  "mia_one_thousand": "f3c0ada410cae660",
+  "den_capitol": "73f5729b596c18d2",
+  "den_df_tower": "373a58c202128977",
+  "den_1700_lincoln": "1bbd4d51856e830b",
+  "zrh_grossmunster": "71cabf88900bfbd1",
+  "zrh_fraumunster": "2f4446e3f5012369",
+  "zrh_st_peter": "8f13d832b81e1529",
+  "zrh_prime": "ef1ce90ede8ca66b"
  },
  "waiting": {
   "mosoaia-ro": {

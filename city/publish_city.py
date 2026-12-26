@@ -46,7 +46,7 @@ def fil(slug, kind):
 def src(meta): return hashlib.sha256(meta).hexdigest()[:16]      # names the exact files; the server computes the same
 
 
-RIVER = {"lon", "chester-us", "bangkok", "rome"}       # on a (tidal) river, which the map counts as sea coast or not at all: calm water in front of the street, no sea waves (their areas take it over)
+RIVER = {"lon", "chester-us", "bangkok", "rome", "zurich"}       # on a (tidal) river or a lake, which the map counts as sea coast or not at all: calm water in front of the street, no sea waves (their areas take it over)
 PLANTS = {"chester-us": "round", "tokyo": "cherry", "bangkok": "palm", "rome": "upine"}       # the computers go by the latitude alone: no palms on the Delaware, and cherry trees stand in Tokyo (areas take it over)
 def areas(ix): return [e for l in ix.get("areas", {}).values() for e in l]
 
@@ -69,7 +69,7 @@ def hill(b, want):
     return b
 
 
-NEVER = ((13.75, 100.5, 60),)      # Bangkok: it never snows there
+NEVER = ((13.75, 100.5, 60), (-1.29, 36.82, 40), (25.76, -80.19, 60))      # Bangkok, Nairobi, Miami: no snow there
 
 
 def no_snow(la, lo):
