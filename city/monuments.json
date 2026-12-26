@@ -2155,7 +2155,7 @@
     "Westminster Abbey",
     "White Tower"
    ],
-   "left_out": "Victoria Tower: being repaired from 2025 to about 2031 (constructionenquirer.com). Battersea Power Station: its owner asks for permission before commercial use of pictures (batterseapowerstation.co.uk, guidelines 2026). London Eye: pictures with it as the main subject are not for commercial use (wiki.gettyimages.com), and the map's parts give a wrong shape in the skyline.",
+   "left_out": "Victoria Tower: being repaired from 2025 to about 2031 (constructionenquirer.com). Battersea Power Station: its owner asks for permission before commercial use of pictures (batterseapowerstation.co.uk, guidelines 2026). The observation wheel stands in the picture of Westminster; here, beside four landmarks, it would be smaller than St Paul's and make all of them smaller.",
    "layout": [
     {
      "model": "lon_tower_bridge",
@@ -2181,7 +2181,7 @@
    "room_after": 1
   },
   "lon-westminster": {
-   "rev": 1,
+   "rev": 2,
    "part": {
     "of": "lon",
     "r": 1.6,
@@ -2211,13 +2211,18 @@
    "layout": [
     {
      "model": "lon_westminster_abbey",
-     "s": 1.25,
+     "s": 0.9,
      "wide": 1.2
     },
     {
      "model": "lon_elizabeth_tower",
-     "s": 1.2,
-     "wide": 1.2
+     "s": 1.0,
+     "wide": 1.15
+    },
+    {
+     "model": "lon_eye",
+     "s": 1.0,
+     "wide": 1.1
     }
    ],
    "room_after": 1
