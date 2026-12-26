@@ -47,7 +47,7 @@ def src(meta): return hashlib.sha256(meta).hexdigest()[:16]      # names the exa
 
 
 RIVER = {"lon", "chester-us"}       # on a tidal river, which the map counts as sea coast: calm water in front of the street, no sea waves (their areas take it over)
-PLANTS = {"chester-us": "round"}       # the computers go by the latitude alone; no palms grow here
+PLANTS = {"chester-us": "round", "tokyo": "cherry"}       # the computers go by the latitude alone: no palms on the Delaware, and cherry trees stand in Tokyo (areas take it over)
 def areas(ix): return [e for l in ix.get("areas", {}).values() for e in l]
 
 

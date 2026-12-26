@@ -1228,7 +1228,7 @@
    "room_after": 1
   },
   "montreal": {
-   "rev": 2,
+   "rev": 3,
    "hide": [
     "1000 de La Gauchetière",
     "1000 De La Gauchetière",
@@ -1266,7 +1266,12 @@
      "wide": 1.4
     }
    ],
-   "room_after": 1
+   "room_after": 1,
+   "frame": {
+    "lat": 45.5,
+    "lon": -73.57,
+    "W": 1650
+   }
   },
   "montreal-downtown": {
    "rev": 1,
@@ -1875,7 +1880,7 @@
    }
   },
   "sf-downtown": {
-   "rev": 1,
+   "rev": 2,
    "part": {
     "of": "sf",
     "r": 1.2,
@@ -1916,7 +1921,12 @@
      "wide": 1.2
     }
    ],
-   "room_after": 1
+   "room_after": 1,
+   "frame": {
+    "lat": 37.794405,
+    "lon": -122.402031,
+    "W": 1700
+   }
   },
   "sf-north-beach": {
    "rev": 1,
@@ -2049,7 +2059,7 @@
    "room_after": 1
   },
   "tokyo": {
-   "rev": 2,
+   "rev": 3,
    "hide": [
     "Tokyo Tower",
     "東京タワー",
@@ -2066,30 +2076,30 @@
    "layout": [
     {
      "model": "tokyo_skytree",
-     "s": 0.24,
-     "wide": 1.2
+     "s": 0.28,
+     "wide": 1.12
     },
     {
      "model": "tokyo_metropolitan_government",
-     "s": 0.5,
+     "s": 0.38,
      "wide": 1.15
     },
     {
      "model": "tokyo_tower",
-     "s": 0.4,
-     "wide": 1.15
+     "s": 0.42,
+     "wide": 1.12
     },
     {
      "model": "tokyo_rainbow_bridge",
-     "s": 0.36,
-     "wide": 1.25
+     "s": 0.33,
+     "wide": 1.3
     }
    ],
    "room_after": 1,
    "frame": {
     "lat": 35.663168,
     "lon": 139.7511528,
-    "W": 1333.33
+    "W": 2600
    }
   },
   "tokyo-marunouchi": {
@@ -2166,7 +2176,7 @@
    "room_after": 1
   },
   "tokyo-shiba": {
-   "rev": 1,
+   "rev": 2,
    "part": {
     "of": "tokyo",
     "r": 2.0,
@@ -2206,7 +2216,7 @@
    "frame": {
     "lat": 35.65921,
     "lon": 139.7559,
-    "W": 1490
+    "W": 2100
    }
   },
   "barcelona": {
@@ -2243,7 +2253,7 @@
    ]
   },
   "lon": {
-   "rev": 3,
+   "rev": 4,
    "hide": [
     "Elizabeth Tower",
     "Big Ben",
@@ -2282,7 +2292,12 @@
      "wide": 1.15
     }
    ],
-   "room_after": 1
+   "room_after": 1,
+   "frame": {
+    "lat": 51.517214,
+    "lon": -0.0992085,
+    "W": 1800
+   }
   },
   "lon-westminster": {
    "rev": 2,
