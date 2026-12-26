@@ -199,7 +199,19 @@
   },
   "lon": {
    "do": "done",
-   "at": 1798276088
+   "at": 1798278316
+  },
+  "lon-westminster": {
+   "do": "done",
+   "at": 1798278317
+  },
+  "lon-city": {
+   "do": "done",
+   "at": 1798278317
+  },
+  "lon-tower": {
+   "do": "done",
+   "at": 1798278317
   }
  }
 }

@@ -2139,7 +2139,7 @@
    ]
   },
   "lon": {
-   "rev": 1,
+   "rev": 2,
    "hide": [
     "Elizabeth Tower",
     "Big Ben",
@@ -2151,24 +2151,155 @@
     "Tower Bridge South Tower",
     "Battersea Power Station",
     "The Shard",
-    "London Eye"
+    "London Eye",
+    "Westminster Abbey",
+    "White Tower"
    ],
-   "left_out": "Victoria Tower: being repaired from 2025 to about 2031 (constructionenquirer.com). Battersea Power Station: its owner asks for permission before commercial use of pictures (batterseapowerstation.co.uk, guidelines 2026). The Shard and London Eye: the map's parts give a wrong shape in the skyline, so they are left out there.",
+   "left_out": "Victoria Tower: being repaired from 2025 to about 2031 (constructionenquirer.com). Battersea Power Station: its owner asks for permission before commercial use of pictures (batterseapowerstation.co.uk, guidelines 2026). London Eye: pictures with it as the main subject are not for commercial use (wiki.gettyimages.com), and the map's parts give a wrong shape in the skyline.",
    "layout": [
     {
      "model": "lon_tower_bridge",
-     "s": 1.2,
+     "s": 1.15,
      "wide": 1.2
     },
     {
-     "model": "lon_elizabeth_tower",
-     "s": 0.95,
-     "wide": 1.2
+     "model": "lon_shard",
+     "s": 0.42,
+     "wide": 1.1
     },
     {
      "model": "lon_st_pauls",
      "s": 0.85,
+     "wide": 1.15
+    },
+    {
+     "model": "lon_elizabeth_tower",
+     "s": 0.95,
+     "wide": 1.15
+    }
+   ],
+   "room_after": 1
+  },
+  "lon-westminster": {
+   "rev": 1,
+   "part": {
+    "of": "lon",
+    "r": 1.6,
+    "at": [
+     51.5003,
+     -0.1262
+    ],
+    "name": "London, Westminster",
+    "country": "GB",
+    "centre": true
+   },
+   "hide": [
+    "Elizabeth Tower",
+    "Big Ben",
+    "Palace of Westminster",
+    "Victoria Tower",
+    "St Paul's Cathedral",
+    "Tower Bridge",
+    "Tower Bridge North Tower",
+    "Tower Bridge South Tower",
+    "Battersea Power Station",
+    "The Shard",
+    "London Eye",
+    "Westminster Abbey",
+    "White Tower"
+   ],
+   "layout": [
+    {
+     "model": "lon_westminster_abbey",
+     "s": 1.25,
      "wide": 1.2
+    },
+    {
+     "model": "lon_elizabeth_tower",
+     "s": 1.2,
+     "wide": 1.2
+    }
+   ],
+   "room_after": 1
+  },
+  "lon-city": {
+   "rev": 1,
+   "part": {
+    "of": "lon",
+    "r": 1.0,
+    "at": [
+     51.5105,
+     -0.0945
+    ],
+    "name": "London, the City",
+    "country": "GB"
+   },
+   "hide": [
+    "Elizabeth Tower",
+    "Big Ben",
+    "Palace of Westminster",
+    "Victoria Tower",
+    "St Paul's Cathedral",
+    "Tower Bridge",
+    "Tower Bridge North Tower",
+    "Tower Bridge South Tower",
+    "Battersea Power Station",
+    "The Shard",
+    "London Eye",
+    "Westminster Abbey",
+    "White Tower"
+   ],
+   "layout": [
+    {
+     "model": "lon_shard",
+     "s": 0.52,
+     "wide": 1.2
+    },
+    {
+     "model": "lon_st_pauls",
+     "s": 1.05,
+     "wide": 1.25
+    }
+   ],
+   "room_after": 1
+  },
+  "lon-tower": {
+   "rev": 1,
+   "part": {
+    "of": "lon",
+    "r": 1.0,
+    "at": [
+     51.5068,
+     -0.0745
+    ],
+    "name": "London, Tower Bridge",
+    "country": "GB"
+   },
+   "hide": [
+    "Elizabeth Tower",
+    "Big Ben",
+    "Palace of Westminster",
+    "Victoria Tower",
+    "St Paul's Cathedral",
+    "Tower Bridge",
+    "Tower Bridge North Tower",
+    "Tower Bridge South Tower",
+    "Battersea Power Station",
+    "The Shard",
+    "London Eye",
+    "Westminster Abbey",
+    "White Tower"
+   ],
+   "layout": [
+    {
+     "model": "lon_tower_bridge",
+     "s": 2.0,
+     "wide": 1.15
+    },
+    {
+     "model": "lon_white_tower",
+     "s": 1.25,
+     "wide": 1.15
     }
    ],
    "room_after": 1
@@ -2394,8 +2525,13 @@
    "keep_drawn": true
   },
   "z-lon-shard": {
-   "layout": [],
-   "keep_drawn": true
+   "layout": [
+    {
+     "model": "lon_shard",
+     "s": 0.5,
+     "wide": 1.25
+    }
+   ]
   },
   "z-lon-battersea": {
    "layout": [],
@@ -2533,7 +2669,10 @@
   "walsall_st_matthew": "a44887b889d8d286",
   "lon_st_pauls": "c27ce665020ed59a",
   "lon_tower_bridge": "1f5cd8abf96375f0",
-  "walsall_arboretum_lodge": "dff8217ba7fed8c5"
+  "walsall_arboretum_lodge": "dff8217ba7fed8c5",
+  "lon_shard": "8025cb4b2a34231d",
+  "lon_white_tower": "0165cabdd585bfea",
+  "lon_westminster_abbey": "f1198c2ef061cfa7"
  },
  "waiting": {
   "mosoaia-ro": {
