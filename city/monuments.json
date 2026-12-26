@@ -2846,6 +2846,34 @@
     }
    ],
    "room_after": 1
+  },
+  "chico-us": {
+   "rev": 1,
+   "hide": [
+    "Trinity Hall",
+    "Kendall Hall",
+    "Senator Theater",
+    "Senator Theatre"
+   ],
+   "left_out": "Bidwell Mansion: burned in December 2024, not rebuilt yet. Brewery: a company.",
+   "layout": [
+    {
+     "model": "chi_trinity",
+     "s": 2.3,
+     "wide": 1.35
+    },
+    {
+     "model": "chi_kendall",
+     "s": 1.22,
+     "wide": 1.3
+    },
+    {
+     "model": "chi_senator",
+     "s": 2.3,
+     "wide": 1.35
+    }
+   ],
+   "room_after": 1
   }
  },
  "zones": {
@@ -3262,7 +3290,10 @@
   "zrh_grossmunster": "71cabf88900bfbd1",
   "zrh_fraumunster": "2f4446e3f5012369",
   "zrh_st_peter": "8f13d832b81e1529",
-  "zrh_prime": "ef1ce90ede8ca66b"
+  "zrh_prime": "ef1ce90ede8ca66b",
+  "chi_trinity": "f77c8bbe5f9678d4",
+  "chi_kendall": "519cab7e443df0d7",
+  "chi_senator": "65276e42b309e0c8"
  },
  "waiting": {
   "mosoaia-ro": {
