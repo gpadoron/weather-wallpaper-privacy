@@ -46,6 +46,7 @@
   "ski": {
     "enabled": true,
     "percent": 100,
+    "day": "https://outside-reports.gpadoron.workers.dev/v1/ski/day.bin",
     "url": "https://outside-reports.gpadoron.workers.dev/v1/ski/snow.bin"
   },
   "ski_cams": {
