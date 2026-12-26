@@ -1,0 +1,6 @@
+numpy==2.5.3
+pandas==3.0.5
+s3fs==2026.9.0
+fsspec==2026.9.0
+aiobotocore==3.10.0
+omfiles==1.2.0

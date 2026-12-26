@@ -1,0 +1,57 @@
+# The snow file of the ski resorts for the Outside app, four times a day. No key and no secret: GitHub signs who is asking (id-token), our server checks it.
+name: ski snow file
+on:
+  schedule:                              # UTC. The forecasts of 00, 06, 12 and 18 UTC are there 6 to 7 hours later
+    - cron: '23 1,7,13,19 * * *'
+    - cron: '7 2,8,14,20 * * *'          # second chance: ends after a few seconds when the first one went well
+  workflow_dispatch:                     # by hand
+  push:                                  # after a change of these files: a trial that makes the file and sends nothing
+    branches: [main]
+    paths: ['ski/**', '.github/workflows/ski.yml']
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: ski
+jobs:
+  ski:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      SKI_WAIT: '60'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: ski
+      - name: Is there a newer forecast?
+        id: look
+        if: github.event_name != 'push'
+        run: python3 ski/ski_run.py --cloud --check
+      - name: Past snow of the season
+        id: past
+        if: github.event_name == 'push' || steps.look.outputs.work == 'yes'
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ski/cache
+          key: ski-${{ hashFiles('ski/list.json', 'ski/cells.npz') }}-none
+          restore-keys: ski-${{ hashFiles('ski/list.json', 'ski/cells.npz') }}-
+      - name: Tools
+        if: github.event_name == 'push' || steps.look.outputs.work == 'yes'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/v"
+          "$RUNNER_TEMP/v/bin/python" -m pip install -q --disable-pip-version-check --require-hashes --only-binary :all: -r ski/requirements.lock.txt
+      - name: Make the file and send it
+        id: run
+        if: github.event_name == 'push' || steps.look.outputs.work == 'yes'
+        env:
+          MODE: ${{ github.event_name == 'push' && '--make' || '' }}
+        run: |
+          "$RUNNER_TEMP/v/bin/python" ski/ski_run.py --cloud $MODE
+          echo "last=$(ls ski/cache | sort -V | tail -1)" >> "$GITHUB_OUTPUT"
+      - name: Keep the past snow
+        if: steps.run.outputs.last != '' && !endsWith(steps.past.outputs.cache-matched-key, steps.run.outputs.last)
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ski/cache
+          key: ski-${{ hashFiles('ski/list.json', 'ski/cells.npz') }}-${{ steps.run.outputs.last }}
