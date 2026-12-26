@@ -42,5 +42,10 @@
   "scene_count": {
     "enabled": true,
     "percent": 100
+  },
+  "ski": {
+    "enabled": true,
+    "percent": 100,
+    "url": "https://outside-reports.gpadoron.workers.dev/v1/ski/snow.bin"
   }
 }
