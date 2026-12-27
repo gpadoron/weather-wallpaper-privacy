@@ -2874,6 +2874,74 @@
     }
    ],
    "room_after": 1
+  },
+  "quebec": {
+   "rev": 1,
+   "hide": [
+    "Fairmont Le Château Frontenac",
+    "Château Frontenac",
+    "Édifice Price",
+    "Hôtel du Parlement",
+    "Parliament Building",
+    "Hôtel Le Concorde Québec"
+   ],
+   "layout": [
+    {
+     "model": "que_frontenac",
+     "s": 0.95,
+     "wide": 1.3
+    },
+    {
+     "model": "que_parlement",
+     "s": 1.05,
+     "wide": 1.3
+    },
+    {
+     "model": "que_price",
+     "s": 0.9,
+     "wide": 1.25
+    }
+   ],
+   "room_after": 1
+  },
+  "san-rafael-us": {
+   "rev": 1,
+   "hide": [
+    "Marin County Civic Center",
+    "Saint Raphael Church",
+    "Mission San Rafael Arcángel",
+    "Mission San Rafael Arcangel"
+   ],
+   "layout": [
+    {
+     "model": "srf_civic",
+     "s": 1.05,
+     "wide": 1.3
+    },
+    {
+     "model": "srf_raphael",
+     "s": 1.65,
+     "wide": 1.3
+    }
+   ],
+   "room_after": 0
+  },
+  "arroyo-seco-ar": {
+   "rev": 1,
+   "hide": [
+    "Parroquia La Asunción",
+    "Iglesia La Asunción",
+    "Parroquia Asunción de la Santísima Virgen",
+    "Iglesia Santa María de la Asunción"
+   ],
+   "layout": [
+    {
+     "model": "arr_asuncion",
+     "s": 2.3,
+     "wide": 1.35
+    }
+   ],
+   "room_after": 1
   }
  },
  "zones": {
@@ -3293,7 +3361,13 @@
   "zrh_prime": "ef1ce90ede8ca66b",
   "chi_trinity": "f77c8bbe5f9678d4",
   "chi_kendall": "519cab7e443df0d7",
-  "chi_senator": "65276e42b309e0c8"
+  "chi_senator": "65276e42b309e0c8",
+  "que_frontenac": "37ee41b0350c7982",
+  "que_price": "31175d9cedaedd05",
+  "que_parlement": "4797dc72cfb3c63b",
+  "srf_civic": "dc6dd90218661f05",
+  "srf_raphael": "d7ed9f837371c84f",
+  "arr_asuncion": "52b3f5ddc3641edd"
  },
  "waiting": {
   "mosoaia-ro": {
