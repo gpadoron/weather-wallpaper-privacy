@@ -56,5 +56,9 @@
   "radar": {
     "planes": true,
     "planes_percent": 100
+  },
+  "tv": {
+    "enabled": true,
+    "percent": 100
   }
 }
