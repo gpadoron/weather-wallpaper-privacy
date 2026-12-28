@@ -2963,6 +2963,56 @@
     }
    ],
    "room_after": 0
+  },
+  "mysliborz-pl": {
+   "rev": 1,
+   "green": 0.5,
+   "hide": [
+    "Brama Nowogródzka",
+    "Baszta Prochowa",
+    "Kościół pw. Świętego Jana Chrzciciela w Myśliborzu",
+    "Kolegiata św. Jana Chrzciciela"
+   ],
+   "layout": [
+    {
+     "model": "mys_gate",
+     "s": 3.2,
+     "wide": 1.3,
+     "at": [
+      52.92487,
+      14.87165
+     ]
+    },
+    {
+     "model": "mys_church",
+     "s": 1.9,
+     "wide": 1.3,
+     "at": [
+      52.92515,
+      14.8676
+     ]
+    },
+    {
+     "model": "mys_powder",
+     "s": 3.2,
+     "wide": 1.3,
+     "at": [
+      52.92567,
+      14.87099
+     ]
+    }
+   ],
+   "room_after": 0,
+   "frame": {
+    "lat": 52.9252,
+    "lon": 14.8688,
+    "W": 330
+   },
+   "view": [
+    52.94403,
+    14.84903,
+    152
+   ]
   }
  },
  "zones": {
@@ -3389,7 +3439,10 @@
   "srf_civic": "dc6dd90218661f05",
   "srf_raphael": "d7ed9f837371c84f",
   "arr_asuncion": "52b3f5ddc3641edd",
-  "mac_bridge": "3689c834a23ba2b1"
+  "mac_bridge": "3689c834a23ba2b1",
+  "mys_gate": "6435628ba132aaf0",
+  "mys_church": "7a68c67026b80ec4",
+  "mys_powder": "7654393f44272ba4"
  },
  "waiting": {
   "mosoaia-ro": {
