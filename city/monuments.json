@@ -688,7 +688,7 @@
    ]
   },
   "kermanshah-ir": {
-   "rev": 1,
+   "rev": 2,
    "hide": [
     "Taq-e Bostan",
     "Taq Bostan",
@@ -698,12 +698,23 @@
    ],
    "layout": [
     {
-     "model": "taq_e_bostan",
-     "s": 4.0,
+     "model": "taq_bostan",
+     "s": 2.9,
      "wide": 1.25
     }
    ],
-   "room_after": 0
+   "room_after": 0,
+   "green": 0.12,
+   "view": [
+    34.34254,
+    47.086,
+    52
+   ],
+   "frame": {
+    "lat": 34.34027,
+    "lon": 47.0891,
+    "W": 600
+   }
   },
   "aberdeen-gb": {
    "rev": 1,
@@ -3442,7 +3453,8 @@
   "mac_bridge": "3689c834a23ba2b1",
   "mys_gate": "6435628ba132aaf0",
   "mys_church": "7a68c67026b80ec4",
-  "mys_powder": "7654393f44272ba4"
+  "mys_powder": "7654393f44272ba4",
+  "taq_bostan": "a19676ac7d07b2c9"
  },
  "waiting": {
   "mosoaia-ro": {
