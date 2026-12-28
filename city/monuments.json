@@ -2942,6 +2942,27 @@
     }
    ],
    "room_after": 1
+  },
+  "macka-tr": {
+   "rev": 1,
+   "green": 0.6,
+   "hide": [
+    "Maçka Köprüsü",
+    "Tarihi Maçka Köprüsü"
+   ],
+   "left_out": "Sumela and Vazelon monasteries: 17 and 8 km from the town. Mosques of the town: no source for their look.",
+   "layout": [
+    {
+     "model": "mac_bridge",
+     "s": 4.2,
+     "wide": 1.35,
+     "at": [
+      40.811261,
+      39.612628
+     ]
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -3367,7 +3388,8 @@
   "que_parlement": "4797dc72cfb3c63b",
   "srf_civic": "dc6dd90218661f05",
   "srf_raphael": "d7ed9f837371c84f",
-  "arr_asuncion": "52b3f5ddc3641edd"
+  "arr_asuncion": "52b3f5ddc3641edd",
+  "mac_bridge": "3689c834a23ba2b1"
  },
  "waiting": {
   "mosoaia-ro": {
