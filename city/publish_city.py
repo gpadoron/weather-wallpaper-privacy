@@ -204,6 +204,9 @@ def publish(slug, repo):
     if set(m.get("hills") or {}) == set(HILLS) and (part["of"] if part else m["cfg"]) not in OWN_HILLS:      # optional like the snow
         try: hl = {k: hill(fil(slug, "h_" + k), m["hills"][k]) for k in HILLS}
         except Exception as e: print("no hills:", type(e).__name__, e); hl = {}
+    if hl and no_snow(*(part["at"] if part else (m["lat"], m["lon"]))):       # where snow does not lie there is none on the hills either: an empty layer of the same size
+        from PIL import Image
+        q = io.BytesIO(); Image.new("RGBA", (3600, 600), (0, 0, 0, 0)).save(q, "WEBP", lossless=True); hl["snow"] = q.getvalue(); m["hills"] = dict(m["hills"], snow={"sha256": hashlib.sha256(hl["snow"]).hexdigest(), "bytes": len(hl["snow"])})
     def hills_same(e): return set(e.get("hills", {})) == (set(HILLS) if hl else set()) and all(same(repo, at(e, "%s_hills_%s_v%d.webp" % (e["id"], k, e["v"])), hl[k]) for k in ("day", "dark") if hl)
     v, place, files, stays = entry(old if old and (hills_same(old) or hl and "hills" not in old) else None, "", KINDS, m["id"] + "_%s_v%d.webp", m["files"], v)
     if hl and stays and "hills" in old: hd = {"hills": old["hills"]}                 # the same hills are out already
