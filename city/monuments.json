@@ -3024,6 +3024,66 @@
     14.84903,
     152
    ]
+  },
+  "siler-city-us": {
+   "rev": 1,
+   "name": "Siler City",
+   "hide": [
+    "Siler City Town Hall",
+    "Siler City City Hall",
+    "City Hall",
+    "Hotel Hadley"
+   ],
+   "layout": [
+    {
+     "model": "sil_hall",
+     "s": 3.5,
+     "wide": 1.25,
+     "at": [
+      35.7255,
+      -79.4641
+     ]
+    },
+    {
+     "model": "sil_hotel",
+     "s": 4.3,
+     "wide": 1.3,
+     "at": [
+      35.7235,
+      -79.46355
+     ]
+    }
+   ],
+   "room_after": 1
+  },
+  "warsaw": {
+   "rev": 1,
+   "hide": [
+    "Pałac Kultury i Nauki",
+    "Varso Tower",
+    "Zamek Królewski",
+    "Wieża Zegarowa",
+    "Warsaw Spire"
+   ],
+   "left_out": "Sigismund's Column: a memorial of a person.",
+   "layout": [
+    {
+     "model": "waw_castle",
+     "s": 1.15,
+     "wide": 1.25
+    },
+    {
+     "model": "waw_pkin",
+     "s": 0.58,
+     "wide": 1.15
+    },
+    {
+     "model": "waw_varso",
+     "s": 0.56,
+     "wide": 1.3
+    }
+   ],
+   "room_after": 1
   }
  },
  "zones": {
@@ -3454,7 +3514,12 @@
   "mys_gate": "6435628ba132aaf0",
   "mys_church": "7a68c67026b80ec4",
   "mys_powder": "7654393f44272ba4",
-  "taq_bostan": "a19676ac7d07b2c9"
+  "taq_bostan": "a19676ac7d07b2c9",
+  "sil_hall": "114bd25a795ea8bf",
+  "sil_hotel": "ee1f432efd7a48ef",
+  "waw_castle": "6b3fb00b6b82f1c9",
+  "waw_pkin": "4df2b995f8aaa7b3",
+  "waw_varso": "eaea7013778455c4"
  },
  "waiting": {
   "mosoaia-ro": {
