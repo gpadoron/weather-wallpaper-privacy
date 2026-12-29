@@ -3333,6 +3333,73 @@
     "lon": 10.9735,
     "W": 330
    }
+  },
+  "immanuel-ps": {
+   "rev": 1,
+   "green": 0.5,
+   "hide": [
+    "בניין המועצה",
+    "בית כנסת סלונים"
+   ],
+   "layout": [
+    {
+     "model": "im_slonim",
+     "s": 2.7,
+     "wide": 1.2,
+     "at": [
+      32.16137,
+      35.13537
+     ]
+    },
+    {
+     "model": "im_council",
+     "s": 2.7,
+     "wide": 1.15,
+     "at": [
+      32.16072,
+      35.13602
+     ]
+    },
+    {
+     "model": "im_promenade",
+     "s": 3.3,
+     "wide": 1.15,
+     "at": [
+      32.15956,
+      35.13685
+     ]
+    }
+   ],
+   "room_after": 0,
+   "view": [
+    32.161,
+    35.1345,
+    90
+   ]
+  },
+  "mashah-ps": {
+   "rev": 1,
+   "green": 0.35,
+   "hide": [
+    "مسجد مسحة القديم"
+   ],
+   "layout": [
+    {
+     "model": "masha_old_mosque",
+     "s": 3.2,
+     "wide": 1.4,
+     "at": [
+      32.1075,
+      35.055
+     ]
+    }
+   ],
+   "room_after": 0,
+   "view": [
+    32.109,
+    35.054,
+    140
+   ]
   }
  },
  "zones": {
@@ -3792,7 +3859,11 @@
   "kety_reformaci": "9af2cb7fa21d4a91",
   "hh_kirche": "47becd5ac5ffb509",
   "hh_rathaus": "b5476799e2b1fd4b",
-  "hh_museum": "89ecc89f2b807685"
+  "hh_museum": "89ecc89f2b807685",
+  "im_slonim": "21049adb886bea55",
+  "im_council": "c264edae0465370e",
+  "im_promenade": "5d0c90548b959dda",
+  "masha_old_mosque": "b2cb516169f41313"
  },
  "waiting": {
   "mosoaia-ro": {
@@ -3802,16 +3873,6 @@
    "left_out": "church of Ciocanai (model ciocanai_church): it belongs to the separate village Ciocanai, about 2.5 km from those houses",
    "date": "2026-12-24",
    "decided": "no picture of its own (24 December 2026): do not search again and do not report it"
-  },
-  "mashah-ps": {
-   "landmarks": [
-    "old mosque in the centre of the village, nine crossing vaults (shfanews.net/post/255016): one source only, no second one and no description of the outside found"
-   ],
-   "date": "2026-12-25"
-  },
-  "immanuel-ps": {
-   "landmarks": [],
-   "date": "2026-12-25"
   }
  }
 }
