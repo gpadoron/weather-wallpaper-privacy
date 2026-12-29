@@ -8,7 +8,7 @@ No secret is needed: the server only shows cities that passed all checks, and it
    publish_city.py redo <slug> <repoDir> "<why>"     same file: render again (a ready city, or a published one)
    publish_city.py retry <slug> <repoDir> "<why>"    a place whose rendering failed goes back to the queue at once (the server must know "retry"; after a map server failure it goes back by itself after 12 hours)
    publish_city.py check <repoDir>                   every picture that index.json names is there and is the right one; how full the folders are
-   publish_city.py move <repoDir>                    OFF until DIRS: copies the pictures to folders of their own and writes "dir" in index.json
+   publish_city.py move <repoDir>                    needs DIRS: copies the pictures to folders of their own and writes "dir" in index.json
    publish_city.py snow <repoDir> [n]                published places without a snow picture, those with snow in the forecast first (city/snow_first.json);
                                                      with n: asks the computers to render the first n of them again ("redo" in review.json)
    publish_city.py clean <repoDir> [do]              shows the picture versions that nothing names any more; "do" removes them, OFF until CLEAN
@@ -19,8 +19,8 @@ import hashlib, io, json, math, os, re, subprocess, sys, time, urllib.request
 
 KINDS = ("day", "dark", "litA", "litB", "depth"); MON = ("day", "dark", "lit"); HILLS = ("day", "dark", "depth", "lit", "snow")
 ID = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
-# Both stay off until app version 755 is out: 752 to 754 do not know "dir", and a phone keeps its copy of index.json for up to 6 hours.
-DIRS = False         # new pictures go to a folder of their own, and their entry in index.json says which ("dir")
+# DIRS is on since app version 765 is in the store (29 December 2026): versions before 755 do not know "dir", and none of them with a city layer was ever in the store. CLEAN stays off.
+DIRS = True         # new pictures go to a folder of their own, and their entry in index.json says which ("dir")
 OWN_HILLS = ("haifa", "nazareth", "safed", "genoa", "oslo", "kyiv")     # the app draws the hills of these cities itself and never takes others
 HILLS_ON = False     # pictures with real hills or a lake in front (kit v13): the first ones are looked at by a person. Until this is True they are published only with LOOKED=1 in the environment, and the routine leaves them waiting
 CLEAN = False        # "clean ... do" may remove old picture versions
