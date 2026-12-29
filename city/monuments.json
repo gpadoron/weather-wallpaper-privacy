@@ -3084,6 +3084,33 @@
     }
    ],
    "room_after": 1
+  },
+  "york-gb": {
+   "rev": 1,
+   "hide": [
+    "York Minster",
+    "Clifford's Tower",
+    "Clifford’s Tower",
+    "Micklegate Bar"
+   ],
+   "layout": [
+    {
+     "model": "yrk_minster",
+     "s": 1.25,
+     "wide": 1.2
+    },
+    {
+     "model": "yrk_clifford",
+     "s": 1.55,
+     "wide": 1.25
+    },
+    {
+     "model": "yrk_mickle",
+     "s": 2.3,
+     "wide": 1.3
+    }
+   ],
+   "room_after": 1
   }
  },
  "zones": {
@@ -3519,7 +3546,10 @@
   "sil_hotel": "ee1f432efd7a48ef",
   "waw_castle": "6b3fb00b6b82f1c9",
   "waw_pkin": "4df2b995f8aaa7b3",
-  "waw_varso": "eaea7013778455c4"
+  "waw_varso": "eaea7013778455c4",
+  "yrk_minster": "13b6243c5c7a3d4b",
+  "yrk_clifford": "6672f3052e163aed",
+  "yrk_mickle": "830d4bf41a4dd4f4"
  },
  "waiting": {
   "mosoaia-ro": {
