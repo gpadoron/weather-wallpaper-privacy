@@ -10,6 +10,11 @@
    "sha256": "80bf99de5bf074ed604f3e58205b7f300818ecd0cea4b2ddea6e15945c1297fc",
    "v": 1
   },
+  "beach/castellammare_sun": {
+   "bytes": 1872100,
+   "sha256": "ebbde53646524f3e8125c9a66494f5457746af5a4f95d7c95cf0efd5b0b72cca",
+   "v": 2
+  },
   "beach/tlv": {
    "bytes": 983528,
    "sha256": "ceecc594e17bce4c3331647056954d45fe288f860eb1668eb2a4f1882a79aada",
