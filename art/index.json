@@ -5,6 +5,11 @@
    "sha256": "1945725ec8fe138591bb1e5f4be6cadb0471b848811b6bf832d5cfbc520a6e32",
    "v": 1
   },
+  "beach/castellammare_palms": {
+   "bytes": 864870,
+   "sha256": "80bf99de5bf074ed604f3e58205b7f300818ecd0cea4b2ddea6e15945c1297fc",
+   "v": 1
+  },
   "beach/tlv": {
    "bytes": 983528,
    "sha256": "ceecc594e17bce4c3331647056954d45fe288f860eb1668eb2a4f1882a79aada",
