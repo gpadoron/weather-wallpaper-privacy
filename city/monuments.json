@@ -3150,6 +3150,91 @@
     "lon": -73.979,
     "W": 2400
    }
+  },
+  "hamburg": {
+   "rev": 1,
+   "hide": [
+    "Hauptkirche St. Michaelis",
+    "St. Michaelis",
+    "Sankt Michaelis",
+    "Michel",
+    "Hamburger Rathaus",
+    "Rathaus",
+    "Rathaus Hamburg",
+    "Elbphilharmonie",
+    "Elbphilharmonie Hamburg",
+    "Heinrich-Hertz-Turm",
+    "Heinrich-Hertz Turm",
+    "Fernsehturm",
+    "Elbtower",
+    "Hauptkirche St. Petri",
+    "Evangelisch-lutherische Hauptkirche St. Jacobi",
+    "Hauptkirche St. Katharinen",
+    "Mahnmal St. Nikolai"
+   ],
+   "left_out": "St. Nikolai: the ruin is a memorial. Elbtower: not finished. The spires of St. Petri, St. Jacobi and St. Katharinen would be drawn as office towers, so the background goes without them.",
+   "layout": [
+    {
+     "model": "ham_rathaus",
+     "s": 0.8,
+     "wide": 1.2
+    },
+    {
+     "model": "ham_michel",
+     "s": 0.95,
+     "wide": 1.2
+    },
+    {
+     "model": "ham_tv",
+     "s": 0.56,
+     "wide": 1.15
+    },
+    {
+     "model": "ham_elphi",
+     "s": 0.8,
+     "wide": 1.25
+    }
+   ],
+   "room_after": 1,
+   "frame": {
+    "lat": 53.5505,
+    "lon": 9.9925,
+    "W": 1900
+   }
+  },
+  "kiel-de": {
+   "rev": 1,
+   "hide": [
+    "Rathaus",
+    "Kieler Rathaus",
+    "Rathaus Kiel",
+    "Rathausturm",
+    "Fernmeldeturm Kiel",
+    "Opernhaus",
+    "Opernhaus Kiel",
+    "Oper Kiel",
+    "Sankt Nikolai zu Kiel",
+    "St. Nikolai"
+   ],
+   "left_out": "Sculptures of the 20th century. The telecommunications tower would be drawn as an office tower.",
+   "layout": [
+    {
+     "model": "kiel_nikolai",
+     "s": 1.6,
+     "wide": 1.25
+    },
+    {
+     "model": "kiel_rathaus",
+     "s": 1.3,
+     "wide": 1.2
+    },
+    {
+     "model": "kiel_opera",
+     "s": 1.2,
+     "wide": 1.3
+    }
+   ],
+   "room_after": 1
   }
  },
  "zones": {
@@ -3418,6 +3503,10 @@
      "wide": 1.3
     }
    ]
+  },
+  "z-hamburg-airport-terminal2": {
+   "layout": [],
+   "keep_drawn": true
   }
  },
  "models": {
@@ -3592,7 +3681,14 @@
   "nyc_empire_state": "f742499234f6cff7",
   "nyc_chrysler": "0695d9ead46d80b5",
   "nyc_one_wtc": "5c719548f21f29a9",
-  "nyc_brooklyn_bridge": "0cf94cd9b1468f68"
+  "nyc_brooklyn_bridge": "0cf94cd9b1468f68",
+  "ham_michel": "8471af343222f8a6",
+  "ham_rathaus": "36261bc3c616b038",
+  "ham_elphi": "1cfb76eda888b33b",
+  "kiel_rathaus": "540323a9d46558a7",
+  "kiel_opera": "338a47ea01719e59",
+  "kiel_nikolai": "9484cca0372e0b7b",
+  "ham_tv": "d34d928995ba4a6b"
  },
  "waiting": {
   "mosoaia-ro": {
@@ -3612,6 +3708,14 @@
   "immanuel-ps": {
    "landmarks": [],
    "date": "2026-12-25"
+  },
+  "kety-pl": {
+   "landmarks": [
+    "Church of Saints Margaret and Catherine",
+    "Church of St. John Cantius",
+    "Franciscan church of the Holy Trinity"
+   ],
+   "date": "2026-12-29"
   }
  }
 }
