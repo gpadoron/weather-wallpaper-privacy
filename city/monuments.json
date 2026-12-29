@@ -3287,6 +3287,52 @@
     19.2215,
     190
    ]
+  },
+  "heiligenhafen-de": {
+   "rev": 1,
+   "green": 0.7,
+   "hide": [
+    "Stadtkirche Heiligenhafen",
+    "Rathaus Heiligenhafen",
+    "Heimatmuseum",
+    "Sankt Ansgar",
+    "Neuapostolische Kirche Heiligenhafen"
+   ],
+   "layout": [
+    {
+     "model": "hh_rathaus",
+     "s": 2.4,
+     "wide": 1.25,
+     "at": [
+      54.37254,
+      10.97749
+     ]
+    },
+    {
+     "model": "hh_kirche",
+     "s": 2.1,
+     "wide": 1.2,
+     "at": [
+      54.37279,
+      10.98048
+     ]
+    },
+    {
+     "model": "hh_museum",
+     "s": 2.7,
+     "wide": 1.25,
+     "at": [
+      54.37252,
+      10.98097
+     ]
+    }
+   ],
+   "room_after": 1,
+   "frame": {
+    "lat": 54.37285,
+    "lon": 10.9735,
+    "W": 330
+   }
   }
  },
  "zones": {
@@ -3743,7 +3789,10 @@
   "ham_tv": "d34d928995ba4a6b",
   "kety_parish": "6b01d792852d84b2",
   "kety_kantego": "780af431e7ff4b4e",
-  "kety_reformaci": "9af2cb7fa21d4a91"
+  "kety_reformaci": "9af2cb7fa21d4a91",
+  "hh_kirche": "47becd5ac5ffb509",
+  "hh_rathaus": "b5476799e2b1fd4b",
+  "hh_museum": "89ecc89f2b807685"
  },
  "waiting": {
   "mosoaia-ro": {
