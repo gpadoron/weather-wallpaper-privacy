@@ -1,0 +1,100 @@
+{
+ "packs": {
+  "beach/castellammare": {
+   "bytes": 2609832,
+   "sha256": "1945725ec8fe138591bb1e5f4be6cadb0471b848811b6bf832d5cfbc520a6e32",
+   "v": 1
+  },
+  "beach/tlv": {
+   "bytes": 983528,
+   "sha256": "ceecc594e17bce4c3331647056954d45fe288f860eb1668eb2a4f1882a79aada",
+   "v": 1
+  },
+  "beach/world": {
+   "bytes": 19764294,
+   "sha256": "4e6729308506cbf6a18b3c8281a6811075e7f7fd6f40a8c0a3174fa648f8bb86",
+   "v": 1
+  },
+  "land/alps": {
+   "bytes": 21103418,
+   "sha256": "f772ab4804598d6c5b7eebbe553b48a2793fc68644abdefadd39954b16c8dcbc",
+   "v": 1
+  },
+  "land/atlantic": {
+   "bytes": 31957422,
+   "sha256": "a18a93b57e9286acb4e4ce23093bb021766a20e06050737861c4b62b5f5188a0",
+   "v": 1
+  },
+  "land/canada": {
+   "bytes": 18445930,
+   "sha256": "05cd4a3868f9edd1925438e3148e12817020a12f1d47af78fbc0030d5083251c",
+   "v": 1
+  },
+  "land/europe": {
+   "bytes": 30319616,
+   "sha256": "48c2a083fbf93dc99881b1cdea7fba30a6ef25eedfd5aaecbe11b1edae498379",
+   "v": 1
+  },
+  "land/galilee": {
+   "bytes": 24479414,
+   "sha256": "8c3d523a58d32650a2a0f4e1191cc577145e2cf7c2531604a8337ba3b6dda322",
+   "v": 1
+  },
+  "land/lowland": {
+   "bytes": 23905202,
+   "sha256": "64d7e00a1db0458b26cb736e57a723de69dc2a00d515b68783595d4554ae1071",
+   "v": 1
+  },
+  "land/mediterranean": {
+   "bytes": 10178390,
+   "sha256": "e752b2b8e088175124057bb5f1443226fc434b3fcf9e74cdbf468e11951feb3b",
+   "v": 1
+  },
+  "land/north": {
+   "bytes": 19673628,
+   "sha256": "45435c0172d1cf15ebfdafd239c4ec220a395fb977145f47cb59375a8c5b6788",
+   "v": 1
+  },
+  "land/plains": {
+   "bytes": 30806192,
+   "sha256": "a933b5049b035e536ee97d219f11aa0f136347b4ebebf5fbbb5b569c7c3e7202",
+   "v": 1
+  },
+  "land/plainseast": {
+   "bytes": 29339838,
+   "sha256": "1802255910b9c8af00e389ebec636fcc8cb3791c2fcae74e96452bfffe9c27bd",
+   "v": 1
+  },
+  "land/rockies": {
+   "bytes": 20357436,
+   "sha256": "9eb5f2110f3ef8e32995c40d213988d469f6e7eb1667909cbce09e449e4b45bb",
+   "v": 1
+  },
+  "land/taiga": {
+   "bytes": 23348544,
+   "sha256": "30ab184aac12f3d78830a28503439be5e732a727f6bb1b55db676e7e6d279057",
+   "v": 1
+  },
+  "land/tropic": {
+   "bytes": 10740466,
+   "sha256": "d56dcc1bf5b62470a2ec43b847bdfec352ea88f1aa2aa141f9f7129f5e69ec8b",
+   "v": 1
+  },
+  "land/tuscany": {
+   "bytes": 10848916,
+   "sha256": "3492846a059392c960e275b0942c81be2be11600aa5ce94a83cff4a0fa81e841",
+   "v": 1
+  },
+  "land/useast": {
+   "bytes": 30422116,
+   "sha256": "566bd603c531507da2a111a4caeae73569ab37fa8f2a2ddddfff6c0605b22ea5",
+   "v": 1
+  },
+  "savanna/amboseli": {
+   "bytes": 10726176,
+   "sha256": "0c2e60d044d37836ce8b37b16eecb86b1ba99c930e353d2966298bab11c38a7a",
+   "v": 1
+  }
+ },
+ "version": 1
+}
