@@ -3111,6 +3111,45 @@
     }
    ],
    "room_after": 1
+  },
+  "nyc": {
+   "rev": 1,
+   "hide": [
+    "Empire State Building",
+    "Chrysler Building",
+    "One World Trade Center",
+    "Freedom Tower",
+    "Brooklyn Bridge"
+   ],
+   "left_out": "Statue of Liberty: a figure of a person, too fine for this kind of model.",
+   "layout": [
+    {
+     "model": "nyc_empire_state",
+     "s": 0.36,
+     "wide": 1.2
+    },
+    {
+     "model": "nyc_chrysler",
+     "s": 0.43,
+     "wide": 1.2
+    },
+    {
+     "model": "nyc_brooklyn_bridge",
+     "s": 0.42,
+     "wide": 1.3
+    },
+    {
+     "model": "nyc_one_wtc",
+     "s": 0.346,
+     "wide": 1.25
+    }
+   ],
+   "room_after": 1,
+   "frame": {
+    "lat": 40.7555,
+    "lon": -73.979,
+    "W": 2400
+   }
   }
  },
  "zones": {
@@ -3549,7 +3588,11 @@
   "waw_varso": "eaea7013778455c4",
   "yrk_minster": "13b6243c5c7a3d4b",
   "yrk_clifford": "6672f3052e163aed",
-  "yrk_mickle": "830d4bf41a4dd4f4"
+  "yrk_mickle": "830d4bf41a4dd4f4",
+  "nyc_empire_state": "f742499234f6cff7",
+  "nyc_chrysler": "0695d9ead46d80b5",
+  "nyc_one_wtc": "5c719548f21f29a9",
+  "nyc_brooklyn_bridge": "0cf94cd9b1468f68"
  },
  "waiting": {
   "mosoaia-ro": {
