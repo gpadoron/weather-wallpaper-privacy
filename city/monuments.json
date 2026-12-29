@@ -3400,6 +3400,104 @@
     35.054,
     140
    ]
+  },
+  "chesapeake-us": {
+   "rev": 1,
+   "hide": [
+    "Portlock Galleries at Sono",
+    "Portlock Galleries at SoNo",
+    "Old Portlock School No. 5",
+    "Gilmerton Bridge",
+    "Henry G. Gilmerton Bridge",
+    "South Norfolk Jordan Bridge"
+   ],
+   "layout": [
+    {
+     "model": "gilmerton_bridge",
+     "s": 0.8,
+     "wide": 1.55
+    },
+    {
+     "model": "old_portlock_school",
+     "s": 2.25,
+     "wide": 1.45
+    },
+    {
+     "model": "south_norfolk_jordan_bridge",
+     "s": 0.56,
+     "wide": 1.55
+    }
+   ],
+   "room_after": 0,
+   "km": 13,
+   "not": [
+    [
+     36.875,
+     -76.265,
+     6.2
+    ],
+    [
+     36.91,
+     -76.25,
+     5.0
+    ],
+    [
+     36.835,
+     -76.345,
+     4.5
+    ],
+    [
+     36.86,
+     -76.39,
+     4.0
+    ],
+    [
+     36.8,
+     -76.1,
+     8.0
+    ],
+    [
+     36.87,
+     -76.15,
+     5.0
+    ]
+   ]
+  },
+  "channel-port-aux-basques-ca": {
+   "rev": 1,
+   "hide": [
+    "Channel Head Lighthouse",
+    "Railway Heritage Centre",
+    "Port aux Basques Railway Heritage Centre",
+    "Railway Heritage Museum"
+   ],
+   "layout": [
+    {
+     "model": "channel_head_light",
+     "s": 3.0,
+     "wide": 1.35,
+     "at": [
+      47.5668,
+      -59.1225
+     ]
+    },
+    {
+     "model": "pab_railway_centre",
+     "s": 3.7,
+     "wide": 1.35,
+     "at": [
+      47.5795,
+      -59.146
+     ]
+    }
+   ],
+   "room_after": 0,
+   "view": [
+    47.595,
+    -59.185,
+    344
+   ],
+   "green": 0.08
   }
  },
  "zones": {
@@ -3863,7 +3961,12 @@
   "im_slonim": "21049adb886bea55",
   "im_council": "c264edae0465370e",
   "im_promenade": "5d0c90548b959dda",
-  "masha_old_mosque": "b2cb516169f41313"
+  "masha_old_mosque": "b2cb516169f41313",
+  "gilmerton_bridge": "376864b7dea1b059",
+  "south_norfolk_jordan_bridge": "73706ab168be556d",
+  "old_portlock_school": "59a022376b229a21",
+  "channel_head_light": "e28c87fb178805f1",
+  "pab_railway_centre": "245628b10a3ea2df"
  },
  "waiting": {
   "mosoaia-ro": {

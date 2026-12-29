@@ -46,8 +46,8 @@ def fil(slug, kind):
 def src(meta): return hashlib.sha256(meta).hexdigest()[:16]      # names the exact files; the server computes the same
 
 
-RIVER = {"lon", "hamburg", "kiel-de", "heiligenhafen-de", "nyc", "chester-us", "bangkok", "rome", "zurich", "quebec"}       # on a (tidal) river or a lake, which the map counts as sea coast or not at all: calm water in front of the street, no sea waves (their areas take it over)
-PLANTS = {"chester-us": "round", "tokyo": "cherry", "bangkok": "palm", "rome": "upine"}       # the computers go by the latitude alone: no palms on the Delaware, and cherry trees stand in Tokyo (areas take it over)
+RIVER = {"lon", "hamburg", "kiel-de", "heiligenhafen-de", "nyc", "chester-us", "bangkok", "rome", "zurich", "quebec", "chesapeake-us"}       # on a (tidal) river or a lake, which the map counts as sea coast or not at all: calm water in front of the street, no sea waves (their areas take it over)
+PLANTS = {"chester-us": "round", "chesapeake-us": "round", "tokyo": "cherry", "bangkok": "palm", "rome": "upine"}       # the computers go by the latitude alone: no palms on the Delaware, and cherry trees stand in Tokyo (areas take it over)
 def areas(ix): return [e for l in ix.get("areas", {}).values() for e in l]
 
 
