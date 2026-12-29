@@ -3235,6 +3235,58 @@
     }
    ],
    "room_after": 1
+  },
+  "kety-pl": {
+   "rev": 1,
+   "green": 0.8,
+   "hide": [
+    "Kościół pw. Świętych Małgorzaty i Katarzyny",
+    "Kościół św. Jana Kantego w Kętach",
+    "Kościół pw. Niepokalanego Poczęcia Najświętszej Panny Marii",
+    "Klasztor Zakonu Braci Mniejszych Konwentualnych",
+    "Kościół pw. Trójcy Przenajświętszej",
+    "Kościół pw. Najświętszego Serca Pana Jezusa"
+   ],
+   "layout": [
+    {
+     "model": "kety_reformaci",
+     "s": 2.05,
+     "wide": 1.2,
+     "at": [
+      49.88597,
+      19.21576
+     ]
+    },
+    {
+     "model": "kety_parish",
+     "s": 2.1,
+     "wide": 1.2,
+     "at": [
+      49.88473,
+      19.22067
+     ]
+    },
+    {
+     "model": "kety_kantego",
+     "s": 2.3,
+     "wide": 1.25,
+     "at": [
+      49.88457,
+      19.22122
+     ]
+    }
+   ],
+   "room_after": 1,
+   "frame": {
+    "lat": 49.8868,
+    "lon": 19.2245,
+    "W": 330
+   },
+   "view": [
+    49.8975,
+    19.2215,
+    190
+   ]
   }
  },
  "zones": {
@@ -3688,7 +3740,10 @@
   "kiel_rathaus": "540323a9d46558a7",
   "kiel_opera": "338a47ea01719e59",
   "kiel_nikolai": "9484cca0372e0b7b",
-  "ham_tv": "d34d928995ba4a6b"
+  "ham_tv": "d34d928995ba4a6b",
+  "kety_parish": "6b01d792852d84b2",
+  "kety_kantego": "780af431e7ff4b4e",
+  "kety_reformaci": "9af2cb7fa21d4a91"
  },
  "waiting": {
   "mosoaia-ro": {
@@ -3708,14 +3763,6 @@
   "immanuel-ps": {
    "landmarks": [],
    "date": "2026-12-25"
-  },
-  "kety-pl": {
-   "landmarks": [
-    "Church of Saints Margaret and Catherine",
-    "Church of St. John Cantius",
-    "Franciscan church of the Holy Trinity"
-   ],
-   "date": "2026-12-29"
   }
  }
 }
