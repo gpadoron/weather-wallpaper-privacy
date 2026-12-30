@@ -3986,6 +3986,36 @@
     }
    ],
    "room_after": 0
+  },
+  "murow-pl": {
+   "rev": 1,
+   "name": "Murów",
+   "at": [
+    50.8632,
+    17.9457
+   ],
+   "km": 1.6,
+   "green": 0.7,
+   "hide": [
+    "Kościół Trójcy Świętej",
+    "Kościół pw. Trójcy Świętej",
+    "Murów",
+    "Dworzec kolejowy",
+    "Wieża ciśnień"
+   ],
+   "layout": [
+    {
+     "model": "mu_church",
+     "s": 3.3,
+     "wide": 1.35
+    },
+    {
+     "model": "mu_station",
+     "s": 3.4,
+     "wide": 1.35
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -4488,7 +4518,9 @@
   "pp_george": "4d18de6601da602c",
   "pp_egidius": "610c60a58b4e5ad3",
   "ho_design": "ba597a78ec6f98c4",
-  "ho_water": "7e30fa80cd801be5"
+  "ho_water": "7e30fa80cd801be5",
+  "mu_church": "bdb37b1d3ebecf08",
+  "mu_station": "aeb510647f587be0"
  },
  "waiting": {
   "mosoaia-ro": {
