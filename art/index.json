@@ -1,9 +1,9 @@
 {
  "packs": {
   "beach/castellammare": {
-   "bytes": 2836530,
-   "sha256": "4f98d09ce0fbb279a62d5372ea1b920089301768d3dbac24306d5e843a8634f2",
-   "v": 2
+   "bytes": 2897900,
+   "sha256": "2a9d6d1ed4cd046ee2b76b03a17c5a8c900c41b060b5009f953374ab79cc243c",
+   "v": 3
   },
   "beach/castellammare_palms": {
    "bytes": 864870,
