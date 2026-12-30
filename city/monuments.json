@@ -3808,6 +3808,98 @@
     }
    ],
    "room_after": 0
+  },
+  "columbus-us": {
+   "rev": 1,
+   "hide": [
+    "Springer Opera House",
+    "Eagle & Phenix Mills",
+    "Eagle and Phenix Mills",
+    "Eagle & Phenix Mill"
+   ],
+   "layout": [
+    {
+     "model": "co_mill",
+     "s": 2.45,
+     "wide": 1.35,
+     "at": [
+      32.466,
+      -84.9954
+     ]
+    },
+    {
+     "model": "co_springer",
+     "s": 3.4,
+     "wide": 1.35,
+     "at": [
+      32.4655,
+      -84.9913
+     ]
+    }
+   ],
+   "room_after": 0
+  },
+  "douglas-us": {
+   "rev": 1,
+   "hide": [
+    "Union Banking Company Building",
+    "The Martin Centre",
+    "Martin Centre",
+    "Martin Theater",
+    "Martin Theatre"
+   ],
+   "layout": [
+    {
+     "model": "do_martin",
+     "s": 4.4,
+     "wide": 1.4,
+     "at": [
+      31.50827,
+      -82.84998
+     ]
+    },
+    {
+     "model": "do_union",
+     "s": 4.0,
+     "wide": 1.4,
+     "at": [
+      31.50903,
+      -82.85
+     ]
+    }
+   ],
+   "room_after": 0
+  },
+  "locust-grove-us": {
+   "rev": 1,
+   "hide": [
+    "Locust Grove City Hall",
+    "City Hall",
+    "Locust Grove Institute",
+    "Train Watching Platform",
+    "Locust Grove Train Platform"
+   ],
+   "layout": [
+    {
+     "model": "lg_hall",
+     "s": 4.2,
+     "wide": 1.4,
+     "at": [
+      33.35203,
+      -84.11402
+     ]
+    },
+    {
+     "model": "lg_platform",
+     "s": 5.2,
+     "wide": 1.4,
+     "at": [
+      33.34715,
+      -84.11018
+     ]
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -4298,7 +4390,13 @@
   "br_fire": "ad0446b96ed57b68",
   "br_hall": "ca5213140e0b4246",
   "to_wayne": "a3122fa4215fbdca",
-  "to_skyway": "1b38ee7ab44c726f"
+  "to_skyway": "1b38ee7ab44c726f",
+  "co_mill": "b509c3788b4d7280",
+  "co_springer": "ca3e9d3b95e7a496",
+  "do_martin": "c4bf799aad0b802b",
+  "do_union": "79fa358f750aed71",
+  "lg_hall": "487ec637368ee22b",
+  "lg_platform": "debf92bb52ccee88"
  },
  "waiting": {
   "mosoaia-ro": {
