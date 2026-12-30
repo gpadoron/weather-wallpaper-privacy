@@ -14,7 +14,7 @@ small{color:#555}
 </head>
 <body>
 <h1>מדיניות פרטיות: Outside: Live Weather</h1>
-<small>עודכן לאחרונה: 26 בדצמבר 2026</small>
+<small>עודכן לאחרונה: 30 בדצמבר 2026</small>
 <h2>מי אנחנו</h2>
 <p>Outside: Live Weather (במכשיר: "Outside") היא אפליקציית אנדרואיד שמציגה טפט חי, ווידג'טים, תחזית ומכ"ם לפי מזג האוויר והשעה במקום שבו אתה נמצא. מפתח: דורון מורדוף, מפתח עצמאי. יצירת קשר: gpadoron@gmail.com</p>
 <h2>בקצרה</h2>
@@ -35,6 +35,7 @@ small{color:#555}
 <li>יומן דיוק מקומי של התחזית הקצרה (ראו סעיף 5.8 לגבי מונים מצטברים שנשלחים).</li>
 <li>הבחירה "איך אני משתמש ב-Outside" והעדפות התצוגה.</li>
 <li>אתרי הסקי ששמרת, התראות השלג שהגדרת והעדפות הטאב "אתרי סקי". הם עשויים להיכלל בגיבוי של אנדרואיד (סעיף 12).</li>
+<li>קבצים שירדו לתחזית המדוברת, והתחזית שכבר נאמרה בה, עם המקום מעוגל לכ-1 ק"מ.</li>
 </ul>
 <h2>3. בינה מלאכותית על המכשיר</h2>
 <ul>
@@ -47,6 +48,7 @@ small{color:#555}
 <p>כדי להביא מזג אוויר האפליקציה פונה לשירותים חיצוניים. כמו בכל בקשת אינטרנט, כתובת ה-IP של המכשיר גלויה לשרתים האלה. לא נשלח אליהם מידע אישי מעבר למה שמתואר כאן. תמונות ממצלמות ליד אתרי סקי: ראו סעיף 5.8ב.</p>
 <ul>
 <li><strong>Open-Meteo</strong> (תחזית, מודלים מרובים, אקלים והשוואה לשנים קודמות, איכות אוויר, ים וגלים, חיפוש ערים): הקואורדינטות של מיקומך או של הערים שבחרת, וטקסט החיפוש שהקלדת. משמש גם לסרטון ה-Time-lapse, לתחזית המילולית (מיקומך ועוד נקודות קבועות במדינה) ולאירועי חום וקור במקומות שבחרת.</li>
+<li><strong>תחזית מדוברת:</strong> כשאתה פותח את התחזית המדוברת, האפליקציה מורידה מפה ותחזית של האזור, ובמקומות שיש בהם הקלטות גם משפטי תחזית מוקלטים, מקבצים ציבוריים שלנו ב-GitHub. לא נשלחים שם, חשבון או מזהה, אבל כתובות הקבצים מעידות על האזור, ובהקלטות לפעמים גם על היישוב, ו-GitHub רואה את כתובת ה-IP. Open-Meteo מקבל את המקום המוצג, מעוגל לכ-1 ק"מ, יחד עם ערים קבועות באזור ולפעמים הרים סמוכים. הקול בהקלטות נוצר במחשב. כשאין הקלטה, מנוע הדיבור של הטלפון מקריא את הטקסט, שכולל את שם המקום. חלק מהקולות עושים זאת דרך האינטרנט, לפי התנאים של ספק המנוע.</li>
 <li><strong>השירות המטאורולוגי הישראלי (IMS):</strong> תחזיות ואזהרות ציבוריות, תחנות מדידה ומכ"ם משולב. תחנות ומכ"ם עוברים בדרך כלל דרך השרת שלנו (סעיף 5.6). אם הוא לא זמין, האפליקציה פונה ישירות ל-ims.gov.il ול-data.israel-meteo-service.org. לא נשלחים קואורדינטות, אבל מזהה התחנה הקרובה מעיד על האזור.</li>
 <li><strong>מכ"ם ותחזית גשם קצרה, גם ברקע:</strong> האפליקציה מורידה נתוני מכ"ם סביבך ברענון מזג האוויר ובווידג'ט המכ"ם (בערך כל 10 דקות), לא רק כשפותחים את לשונית המכ"ם:
 <ul>
@@ -59,8 +61,8 @@ small{color:#555}
 <li>ČHMÚ: בצ'כיה, תמונה של כל המדינה בלי מיקום.</li>
 </ul></li>
 <li><strong>אזהרות רשמיות:</strong> MeteoAlarm (קובץ מדינה, בלי מיקום), Bright Sky בגרמניה (כ-1 ק"מ), National Weather Service בארה"ב (קואורדינטות), Environment Canada (אזור קטן סביבך) ו-IMS בישראל.</li>
-<li><strong>מדידות בפועל:</strong> שירותים מטאורולוגיים לאומיים באירופה (בין היתר GeoSphere, MeteoSwiss, DWD/Bright Sky, IMGW, SMHI, FMI, KNMI/Buienradar, RMI, LHMT, אסטוניה, DHMZ, ARSO, ČHMÚ, IPMA, HungaroMet, איסלנד, SHMÚ, ANM, LVĢMC, MeteoHub באיטליה ו-MeteoGalicia). רובם מורידים קובץ של כל המדינה או מבקשים לפי מזהה תחנה, בלי מיקום. חלקם מקבלים קואורדינטות מעוגלות או אזור קטן סביבך. בנוסף: NWS ו-Environment Canada, ודיווחי METAR של NOAA (aviationweather.gov) בכל העולם, לפי אזור קטן סביבך או לפי אזור המפה שבו אתה צופה.</li>
-<li><strong>לוויין:</strong> EUMETSAT (עננות וברקים באירופה, אפריקה והמזרח התיכון, אזור קטן סביבך) ו-GOES דרך Environment Canada GeoMet (צפון אמריקה).</li>
+<li><strong>מדידות בפועל:</strong> שירותים מטאורולוגיים לאומיים באירופה (בין היתר GeoSphere, MeteoSwiss, DWD/Bright Sky, IMGW, SMHI, FMI, KNMI/Buienradar, RMI, LHMT, אסטוניה, DHMZ, ARSO, ČHMÚ, IPMA, HungaroMet, איסלנד, SHMÚ, ANM, LVĢMC, MeteoHub באיטליה ו-MeteoGalicia). רובם מורידים קובץ של כל המדינה או מבקשים לפי מזהה תחנה, בלי מיקום. חלקם מקבלים קואורדינטות מעוגלות או אזור קטן סביבך. בנוסף: NWS ו-Environment Canada, ודיווחי METAR של NOAA (aviationweather.gov) בכל העולם, לפי אזור קטן סביבך או לפי אזור המפה שבו אתה צופה. גם סביב הערים המועדפות שלך, כשפותחים את רשת הערים או את מסך הערים ברכב. לערים האלה נשלחת לפעמים גם בקשה לתמונת לוויין, באותו עיגול.</li>
+<li><strong>לוויין:</strong> כדי לבדוק אם השמיים מעליך באמת נקיים, האפליקציה מבקשת תמונת לוויין קטנה של האזור. עם הבקשה נשלח מיקום מעוגל לכ-1 ק"מ: ל-EUMETSAT באירופה, באפריקה, במזרח התיכון, בהודו ובמרכז אסיה, ול-NASA (שירות GIBS) באמריקה, במזרח אסיה ובאוקיאניה. לא נשלחים שם, חשבון או מזהה שלך. ל-EUMETSAT נשלחות גם בקשות לברקים (אירופה, אפריקה והמזרח התיכון), בריבוע של כ-55 ק"מ לכל כיוון שהמיקום שלך במרכזו, בלי לעגל אותו. בלשונית המכ"ם, שכבות הלוויין והברקים מתבקשות לפי אזור המפה המוצג: מ-EUMETSAT, ובצפון אמריקה תמונות GOES דרך Environment Canada GeoMet.</li>
 <li><strong>מפות בלשונית המכ"ם ובווידג'ט:</strong> OpenStreetMap, מפות IMS ומרכז המיפוי לישראל, Environment Canada ו-RainViewer. השרתים מקבלים את אזור המפה המוצג.</li>
 <li><strong>אריחי גובה (AWS Terrain Tiles, באחסון Amazon Web Services):</strong> משמשים להצללת פני השטח במפת המכ"ם וב-Android Auto להצגת הגובה במקום שבו הרכב נמצא. השירות מקבל את מספר אריח המפה של האזור המוצג (ברכב: האזור שבו הרכב נמצא, ברוחב כמה קילומטרים) ואת כתובת ה-IP של המכשיר. לא נשלחים חשבון או מזהה.</li>
 <li><strong>מטוסים על מפת המכ"ם (adsb.lol):</strong> אופציונלי, כבוי כברירת מחדל. רק כשהפעלת את השכבה ומפת המכ"ם פתוחה, האפליקציה מבקשת את המטוסים שמעל אזור המפה המוצג, בערך כל 15 עד 30 שניות וגם אחרי שהזזת את המפה. adsb.lol מקבל את מרכז האזור, מעוגל לכ-10 ק"מ, את רדיוס האזור, את שם האפליקציה וגרסתה ואת כתובת ה-IP של המכשיר. לא נשלחים המיקום של המכשיר עצמו, חשבון או מזהה, אבל אם המפה מוצגת סביבך, האזור מעיד בערך היכן אתה. לפי הודעתו, adsb.lol שומר יומנים זמניים פחות מ-30 יום. בלחיצה על מטוס נשלחות עוד שתי בקשות:
@@ -111,9 +113,9 @@ small{color:#555}
 <h3>5.5 שימוש בדיווחים של אחרים</h3>
 <p>גם אם מעולם לא דיווחת, האפליקציה פונה לשרת:</p>
 <ul>
-<li><strong>טפט:</strong> ברענון מזג האוויר (גם ברקע ובווידג'טים) האפליקציה מבקשת את הקונצנזוס של הדיווחים סביב מיקומך או סביב עיר שבחרת, מעוגל לכ-100 מ', בלי המזהה. התשובה משמשת במכשיר בלבד.</li>
+<li><strong>טפט:</strong> ברענון מזג האוויר (גם ברקע ובווידג'טים) האפליקציה מבקשת את הקונצנזוס של הדיווחים סביב מיקומך או סביב עיר שבחרת, מעוגל לכ-100 מ', בלי המזהה. היוצא מהכלל: כשהיא נבדקת יחד עם "גשם דווח לידך" (למטה). התשובה משמשת במכשיר בלבד.</li>
 <li><strong>רשימת הדיווחים במפה ובסיפורים:</strong> כשהלשונית פתוחה, האפליקציה מבקשת את רשימת הדיווחים עם המזהה האקראי ובלי מיקום. הסינון לפי מרחק נעשה במכשיר.</li>
-<li><strong>התראת "גשם דווח לידך":</strong> דלוקה כברירת מחדל, ואפשר לכבות אותה בהגדרות. עד פעם ב-3 שעות, גם ברקע, האפליקציה שולחת את מיקומך (בדיוק של כ-10 מ') ואת המזהה האקראי כדי לקבל דיווחים ברדיוס של כ-3 ק"מ. המיקום לא נשמר בשרת.</li>
+<li><strong>התראת "גשם דווח לידך":</strong> דלוקה כברירת מחדל, ואפשר לכבות אותה בהגדרות. עד פעם ב-3 שעות, גם ברקע, האפליקציה שולחת את מיקומך (בדיוק של כ-10 מ') ואת המזהה האקראי כדי לקבל דיווחים ברדיוס של כ-3 ק"מ. באותה בקשה, עם אותם מיקום ומזהה, נבדקים גם הקונצנזוס לטפט והלייקים שלך. המיקום לא נשמר בשרת.</li>
 <li><strong>לייקים לדיווחים שלך:</strong> אם דיווחת בעבר, האפליקציה בודקת מדי פעם, גם ברקע, אם קיבלת לייקים. היא שולחת את המזהה האקראי, וההתראה דלוקה כברירת מחדל.</li>
 <li><strong>אישור, לייק וסימון "לא תקין":</strong> כשאתה מאשר, מסמן "מועיל" או מסמן דיווח של מישהו אחר כלא תקין, נשלחים:
 <ul>
@@ -158,6 +160,7 @@ small{color:#555}
 <p><strong>דלוקות כברירת מחדל:</strong></p>
 <ul>
 <li>שינוי טמפרטורה.</li>
+<li>ספירה לאחור לגשם, כשגשם מתקרב (אנדרואיד 16 ומעלה).</li>
 <li>"גשם דווח לידך".</li>
 <li>לייקים לדיווחים שלך.</li>
 <li>השאלה "יורד אצלך גשם?".</li>
@@ -211,7 +214,7 @@ small{color:#555}
 <li>רטט: רטט קצר ועדין כשדיווח נשלח וכשנפתחת אזהרה, לפי הגדרת רטט המגע של המערכת.</li>
 </ul>
 <h2>12. גיבוי</h2>
-<p>אם גיבוי אוטומטי של אנדרואיד פועל, חלק מהגדרות האפליקציה (למשל ערים לווידג'טים, אתרי הסקי ששמרת והתראות השלג) עשויות להיכלל בגיבוי המוצפן בחשבון Google שלך, שאין לנו גישה אליו. ההגדרות הראשיות, מפתחות התחנה האישית, המזהה האקראי ותמונת הרקע האישית אינם נכללים בגיבוי.</p>
+<p>אם גיבוי אוטומטי של אנדרואיד פועל, מגרסה 4.5 רק אתרי הסקי ששמרת, התראות השלג והעדפות הטאב "אתרי סקי" עשויים להיכלל בגיבוי המוצפן בחשבון Google שלך, שאין לנו גישה אליו. כל השאר לא נכלל בגיבוי, גם לא הערים שלך, ההגדרות הראשיות, מפתחות התחנה האישית, המזהה האקראי ותמונת הרקע האישית.</p>
 <h2>13. ילדים</h2>
 <p>האפליקציה אינה מיועדת לילדים ואינה מבקשת מידע אישי מזהה.</p>
 <h2>14. שינויים</h2>
@@ -219,7 +222,7 @@ small{color:#555}
 
 <div class="en" lang="en" dir="ltr">
 <h1>Privacy Policy: Outside: Live Weather</h1>
-<small>Last updated: 26 December 2026</small>
+<small>Last updated: 30 December 2026</small>
 <h2>Who we are</h2>
 <p>Outside: Live Weather ("Outside" on the device) is an Android app that shows a live wallpaper, widgets, a forecast and radar based on the weather and time where you are. Developer: Doron Mordof, an independent developer. Contact: gpadoron@gmail.com</p>
 <h2>In short</h2>
@@ -240,6 +243,7 @@ small{color:#555}
 <li>A local accuracy log of the short-range rain forecast (see 5.8 for the aggregated counts that are sent).</li>
 <li>Your "How I use Outside" choice and display preferences.</li>
 <li>The ski resorts you saved, the snow alerts you set and the preferences of the Ski resorts tab. They may be included in Android's backup (section 12).</li>
+<li>Files downloaded for the spoken forecast, and the forecast it has already told, with the place rounded to about 1 km.</li>
 </ul>
 <h2>3. On-device AI</h2>
 <ul>
@@ -252,6 +256,7 @@ small{color:#555}
 <p>To fetch weather, the app sends requests to outside services. As with any internet request, your device's IP address is visible to these servers. No other personal data is sent to them beyond what is described here. For pictures from cameras near ski resorts, see section 5.8b.</p>
 <ul>
 <li><strong>Open-Meteo</strong> (forecast, multi-model and ensemble data, climate and past years, air quality, marine and waves, city search): the coordinates of your location or of the cities you chose, and the text you type in city search. Also used for the Time-lapse video, the forecast text card (your location plus fixed points in your country) and heat or cold alerts for places you chose.</li>
+<li><strong>Spoken forecast:</strong> when you open the spoken forecast, the app downloads a map and a forecast of the area and, for places that have recordings, recorded forecast sentences, from our public files on GitHub. No name, account or identifier is sent, but the addresses of the files indicate the area, and for recordings sometimes the town, and GitHub sees the IP address. Open-Meteo receives the place shown, rounded to about 1 km, together with fixed cities in the area and sometimes nearby mountains. The voice in the recordings is computer-generated. When there is no recording, the phone's text-to-speech engine reads the text, which includes the name of the place. Some voices do this over the internet, under the terms of the engine's provider.</li>
 <li><strong>Israel Meteorological Service (IMS):</strong> public forecasts and warnings, measuring stations and the composite radar. Stations and radar usually go through our server (5.6); if it is unavailable, the app contacts ims.gov.il and data.israel-meteo-service.org directly. No coordinates are sent, though the ID of the nearest station indicates the area.</li>
 <li><strong>Radar and short-range rain forecast, also in the background.</strong> The app downloads radar data around you during the weather refresh and for the radar widget (about every 10 minutes), not only when you open the Radar tab:
 <ul>
@@ -264,8 +269,8 @@ small{color:#555}
 <li>CHMI: in Czechia, a whole-country image with no location.</li>
 </ul></li>
 <li><strong>Official warnings:</strong> MeteoAlarm (a country file, no location), Bright Sky in Germany (about 1 km), the US National Weather Service (coordinates), Environment Canada (a small area around you) and IMS in Israel.</li>
-<li><strong>Measured conditions:</strong> national weather services in Europe (including GeoSphere, MeteoSwiss, DWD/Bright Sky, IMGW, SMHI, FMI, KNMI/Buienradar, RMI, LHMT, Estonia, DHMZ, ARSO, CHMI, IPMA, HungaroMet, Iceland, SHMU, ANM, LVGMC, MeteoHub in Italy and MeteoGalicia). Most of these download a whole-country file or ask by station ID, with no location; some receive rounded coordinates or a small area around you. Also the NWS, Environment Canada, and NOAA METAR reports (aviationweather.gov) worldwide, for a small area around you or for the map area you are viewing.</li>
-<li><strong>Satellite:</strong> EUMETSAT (cloud cover and lightning in Europe, Africa and the Middle East, a small area around you) and GOES via Environment Canada GeoMet (North America).</li>
+<li><strong>Measured conditions:</strong> national weather services in Europe (including GeoSphere, MeteoSwiss, DWD/Bright Sky, IMGW, SMHI, FMI, KNMI/Buienradar, RMI, LHMT, Estonia, DHMZ, ARSO, CHMI, IPMA, HungaroMet, Iceland, SHMU, ANM, LVGMC, MeteoHub in Italy and MeteoGalicia). Most of these download a whole-country file or ask by station ID, with no location; some receive rounded coordinates or a small area around you. Also the NWS, Environment Canada, and NOAA METAR reports (aviationweather.gov) worldwide, for a small area around you or for the map area you are viewing. Also around your favourite cities, when you open the city grid or the cities screen in the car. For these cities the app sometimes also requests a satellite image, with the same rounding.</li>
+<li><strong>Satellite:</strong> to check whether the sky above you is really clear, the app requests a small satellite image of the area. The request contains a location rounded to about 1 km. It goes to EUMETSAT in Europe, Africa, the Middle East, India and Central Asia, and to NASA (the GIBS service) in the Americas, East Asia and Oceania. No name, account or identifier of yours is sent. Requests for lightning also go to EUMETSAT (Europe, Africa and the Middle East), for a square reaching about 55 km in each direction with your location at its centre, not rounded. In the Radar tab, the satellite and lightning layers are requested for the map area shown: from EUMETSAT, and in North America GOES images via Environment Canada GeoMet.</li>
 <li><strong>Maps in the Radar tab and widget:</strong> OpenStreetMap, IMS and Survey of Israel maps, Environment Canada and RainViewer. These servers receive the map area shown.</li>
 <li><strong>Elevation tiles (AWS Terrain Tiles, hosted by Amazon Web Services):</strong> used for the terrain shading of the radar map and, on Android Auto, to show the elevation where the car is. The service receives the number of the map tile for the area shown (in the car: the area where the car is, a few kilometres across) and your device's IP address. No account or identifier is sent.</li>
 <li><strong>Aircraft on the radar map (adsb.lol):</strong> optional, off by default. Only when you have turned the layer on and the radar map is open, the app asks for the aircraft above the map area shown, about every 15 to 30 seconds and also after you move the map. adsb.lol receives the centre of that area, rounded to about 10 km, the radius of the area, the app name and version, and your device's IP address. The location of the device itself, an account or an identifier is not sent, but if the map is shown around you, the area indicates roughly where you are. adsb.lol states that it keeps temporary logs for less than 30 days. When you tap an aircraft, two more requests are sent:
@@ -316,9 +321,9 @@ small{color:#555}
 <h3>5.5 Using other users' reports</h3>
 <p>Even if you have never reported, the app contacts the server:</p>
 <ul>
-<li><strong>Wallpaper:</strong> during the weather refresh (also in the background and for widgets), the app asks for the consensus of reports around your location or a city you chose, rounded to about 100 m, without the identifier. The answer is used on your device only.</li>
+<li><strong>Wallpaper:</strong> during the weather refresh (also in the background and for widgets), the app asks for the consensus of reports around your location or a city you chose, rounded to about 100 m, without the identifier. The exception is when it is checked together with "Rain reported near you" (below). The answer is used on your device only.</li>
 <li><strong>Map and stories list:</strong> while the tab is open, the app asks for the list of reports, sending the random identifier and no location. Distance filtering is done on your device.</li>
-<li><strong>"Rain reported near you" notification:</strong> on by default, and you can turn it off in Settings. At most every 3 hours, also in the background, the app sends your location (accurate to about 10 m) and the random identifier to get reports within about 3 km. The location is not stored on the server.</li>
+<li><strong>"Rain reported near you" notification:</strong> on by default, and you can turn it off in Settings. At most every 3 hours, also in the background, the app sends your location (accurate to about 10 m) and the random identifier to get reports within about 3 km. The same request, with the same location and identifier, also covers the consensus for the wallpaper and your likes. The location is not stored on the server.</li>
 <li><strong>Likes on your reports:</strong> if you have reported before, the app checks from time to time, also in the background, whether you got likes. It sends the random identifier, and this notification is on by default.</li>
 <li><strong>Confirm, like and "report as wrong":</strong> when you confirm, mark as helpful or flag another user's report, the app sends:
 <ul>
@@ -363,6 +368,7 @@ A confirmation is deleted with the report. A like is kept as a hash for up to 30
 <p><strong>On by default:</strong></p>
 <ul>
 <li>Temperature change.</li>
+<li>Live rain countdown, when rain is approaching (Android 16 and later).</li>
 <li>"Rain reported near you".</li>
 <li>Likes on your reports.</li>
 <li>The "Is it raining where you are?" question.</li>
@@ -416,7 +422,7 @@ A confirmation is deleted with the report. A like is kept as a hash for up to 30
 <li>Vibration: a short, gentle vibration when a report is sent and when a warning is opened. It follows your system touch-vibration setting.</li>
 </ul>
 <h2>12. Backup</h2>
-<p>If Android's automatic backup is on, some app settings (such as widget cities, the ski resorts you saved and your snow alerts) may be included in the encrypted backup in your Google account, which we cannot access. The main settings, personal station keys, the random identifier and your personal wallpaper photo are not included.</p>
+<p>If Android's automatic backup is on, from version 4.5 only the ski resorts you saved, your snow alerts and the preferences of the Ski resorts tab may be included in the encrypted backup in your Google account, which we cannot access. Nothing else is included, and that covers your cities, the main settings, personal station keys, the random identifier and your personal wallpaper photo.</p>
 <h2>13. Children</h2>
 <p>The app is not directed to children and does not ask for identifying personal information.</p>
 <h2>14. Changes</h2>
