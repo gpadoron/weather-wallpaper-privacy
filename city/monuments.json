@@ -3498,6 +3498,101 @@
     344
    ],
    "green": 0.08
+  },
+  "castellammare-del-golfo-it": {
+   "rev": 1,
+   "hide": [
+    "Castello a Mare",
+    "Torrione Castello Arabo-Normanno",
+    "Chiesa Madre Santuario Maria SS. del Soccorso"
+   ],
+   "layout": [
+    {
+     "model": "cg_madre",
+     "s": 4.2,
+     "wide": 1.3,
+     "at": [
+      38.02894,
+      12.88225
+     ]
+    },
+    {
+     "model": "cg_castle",
+     "s": 3.5,
+     "wide": 1.3,
+     "at": [
+      38.03054,
+      12.88174
+     ]
+    }
+   ],
+   "room_after": 0,
+   "view": [
+    38.04,
+    12.885,
+    200
+   ]
+  },
+  "wasselonne-fr": {
+   "rev": 1,
+   "hide": [
+    "Église Saint-Laurent",
+    "Tour Ronde"
+   ],
+   "layout": [
+    {
+     "model": "wa_tower",
+     "s": 5.2,
+     "wide": 1.3,
+     "at": [
+      48.63814,
+      7.4459
+     ]
+    },
+    {
+     "model": "wa_laurent",
+     "s": 4.3,
+     "wide": 1.3,
+     "at": [
+      48.63685,
+      7.44713
+     ]
+    }
+   ],
+   "room_after": 0,
+   "view": [
+    48.64,
+    7.444,
+    150
+   ]
+  },
+  "agna-it": {
+   "rev": 1,
+   "hide": [
+    "Palazzo Mingoni",
+    "Chiesa di San Giovanni Battista"
+   ],
+   "layout": [
+    {
+     "model": "ag_mingoni",
+     "s": 4.5,
+     "wide": 1.3,
+     "at": [
+      45.17009,
+      11.95668
+     ]
+    },
+    {
+     "model": "ag_battista",
+     "s": 5.1,
+     "wide": 1.3,
+     "at": [
+      45.16615,
+      11.96337
+     ]
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -3966,7 +4061,13 @@
   "south_norfolk_jordan_bridge": "73706ab168be556d",
   "old_portlock_school": "59a022376b229a21",
   "channel_head_light": "e28c87fb178805f1",
-  "pab_railway_centre": "245628b10a3ea2df"
+  "pab_railway_centre": "245628b10a3ea2df",
+  "cg_madre": "49c1e115eb82ac2f",
+  "cg_castle": "9f0c638a03d9bfd8",
+  "wa_tower": "90d865ff526c8bd1",
+  "wa_laurent": "6264430eb29f4146",
+  "ag_mingoni": "fff9dc03145e139b",
+  "ag_battista": "a7a814dc9b96f09c"
  },
  "waiting": {
   "mosoaia-ro": {
