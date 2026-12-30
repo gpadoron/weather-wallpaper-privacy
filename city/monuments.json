@@ -3627,6 +3627,71 @@
     }
    ],
    "room_after": 0
+  },
+  "pimenta-bueno-br": {
+   "rev": 1,
+   "hide": [],
+   "layout": [
+    {
+     "model": "pi_bridge",
+     "s": 2.1,
+     "wide": 1.35,
+     "at": [
+      -11.6725,
+      -61.1945
+     ]
+    },
+    {
+     "model": "pi_prefeitura",
+     "s": 2.9,
+     "wide": 1.35,
+     "at": [
+      -11.6725,
+      -61.1927
+     ]
+    }
+   ],
+   "room_after": 0
+  },
+  "williamsburg-us": {
+   "rev": 1,
+   "hide": [
+    "Governor's Palace",
+    "Governor's Palace West Flanking Building",
+    "Governor's Palace East Flanking Building",
+    "Bruton Parish Church",
+    "Sir Christopher Wren Building"
+   ],
+   "layout": [
+    {
+     "model": "wb_wren",
+     "s": 2.2,
+     "wide": 1.35,
+     "at": [
+      37.27083,
+      -76.70917
+     ]
+    },
+    {
+     "model": "wb_bruton",
+     "s": 2.7,
+     "wide": 1.35,
+     "at": [
+      37.27111,
+      -76.70278
+     ]
+    },
+    {
+     "model": "wb_palace",
+     "s": 2.2,
+     "wide": 1.35,
+     "at": [
+      37.27425,
+      -76.70211
+     ]
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -4104,7 +4169,12 @@
   "ag_battista": "a7a814dc9b96f09c",
   "fo_downtown": "382a865c1a60a6e4",
   "fo_water": "43f1a197652abd57",
-  "fo_school": "49f8dcc7e6399660"
+  "fo_school": "49f8dcc7e6399660",
+  "pi_bridge": "75246d29ae9309b2",
+  "pi_prefeitura": "9f603b6d6e8a1e57",
+  "wb_wren": "5dabdfc5cc966ea2",
+  "wb_bruton": "614ff7b9c94b02c7",
+  "wb_palace": "dfc252b58c45376b"
  },
  "waiting": {
   "mosoaia-ro": {
