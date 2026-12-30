@@ -3900,6 +3900,92 @@
     }
    ],
    "room_after": 0
+  },
+  "toowoomba-au": {
+   "rev": 1,
+   "hide": [
+    "Toowoomba City Hall",
+    "City Hall",
+    "Empire Theatre",
+    "Empire Church Theatre"
+   ],
+   "layout": [
+    {
+     "model": "tw_hall",
+     "s": 3.0,
+     "wide": 1.4,
+     "at": [
+      -27.56418,
+      151.95247
+     ]
+    },
+    {
+     "model": "tw_empire",
+     "s": 5.5,
+     "wide": 1.4,
+     "at": [
+      -27.56308,
+      151.95578
+     ]
+    }
+   ],
+   "room_after": 0
+  },
+  "poprad-sk": {
+   "rev": 1,
+   "hide": [
+    "Kostol sv. Egídia",
+    "Kostol svätého Egídia",
+    "Kostol svätého Juraja",
+    "Kostol sv. Juraja",
+    "Zvonica"
+   ],
+   "layout": [
+    {
+     "model": "pp_george",
+     "s": 3.0,
+     "wide": 1.08,
+     "at": [
+      49.0656,
+      20.3149
+     ]
+    },
+    {
+     "model": "pp_egidius",
+     "s": 3.0,
+     "wide": 1.12,
+     "at": [
+      49.0549,
+      20.3014
+     ]
+    }
+   ],
+   "room_after": 1
+  },
+  "holon": {
+   "rev": 1,
+   "hide": [
+    "Design Museum Holon",
+    "מוזאון הישראלי לעיצוב חולון",
+    "מוזיאון העיצוב חולון",
+    "מוזיאון העיצוב",
+    "מדיטק חולון",
+    "מגדל המים",
+    "מגדל מים"
+   ],
+   "layout": [
+    {
+     "model": "ho_design",
+     "s": 2.7,
+     "wide": 1.4
+    },
+    {
+     "model": "ho_water",
+     "s": 6.0,
+     "wide": 1.4
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -4396,7 +4482,13 @@
   "do_martin": "c4bf799aad0b802b",
   "do_union": "79fa358f750aed71",
   "lg_hall": "487ec637368ee22b",
-  "lg_platform": "debf92bb52ccee88"
+  "lg_platform": "debf92bb52ccee88",
+  "tw_hall": "e00a6ec09ddf6b7b",
+  "tw_empire": "4352b73ab88943f0",
+  "pp_george": "4d18de6601da602c",
+  "pp_egidius": "610c60a58b4e5ad3",
+  "ho_design": "ba597a78ec6f98c4",
+  "ho_water": "7e30fa80cd801be5"
  },
  "waiting": {
   "mosoaia-ro": {

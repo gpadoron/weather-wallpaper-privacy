@@ -396,6 +396,18 @@
   "locust-grove-us": {
    "do": "done",
    "at": 1798624617
+  },
+  "holon": {
+   "do": "done",
+   "at": 1798627199
+  },
+  "toowoomba-au": {
+   "do": "done",
+   "at": 1798627199
+  },
+  "poprad-sk": {
+   "do": "done",
+   "at": 1798627199
   }
  }
 }
