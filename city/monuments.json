@@ -3692,6 +3692,63 @@
     }
    ],
    "room_after": 0
+  },
+  "albany-us": {
+   "rev": 1,
+   "hide": [
+    "Albany Municipal Auditorium",
+    "Albany Welcome Center",
+    "Bridge House"
+   ],
+   "layout": [
+    {
+     "model": "al_aud",
+     "s": 3.0,
+     "wide": 1.4,
+     "at": [
+      31.5789,
+      -84.1543
+     ]
+    },
+    {
+     "model": "al_bridge",
+     "s": 3.6,
+     "wide": 1.4,
+     "at": [
+      31.57778,
+      -84.14889
+     ]
+    }
+   ],
+   "room_after": 0
+  },
+  "gary-us": {
+   "rev": 1,
+   "hide": [
+    "Gary City Hall",
+    "Marquette Park Pavilion"
+   ],
+   "layout": [
+    {
+     "model": "ga_hall",
+     "s": 2.3,
+     "wide": 1.35,
+     "at": [
+      41.60303,
+      -87.33647
+     ]
+    },
+    {
+     "model": "ga_pavilion",
+     "s": 2.9,
+     "wide": 1.35,
+     "at": [
+      41.6166,
+      -87.2606
+     ]
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -4174,7 +4231,11 @@
   "pi_prefeitura": "9f603b6d6e8a1e57",
   "wb_wren": "5dabdfc5cc966ea2",
   "wb_bruton": "614ff7b9c94b02c7",
-  "wb_palace": "dfc252b58c45376b"
+  "wb_palace": "dfc252b58c45376b",
+  "al_aud": "401388c8dc742965",
+  "al_bridge": "4d57e40a7be45923",
+  "ga_hall": "97b28b4608b3228c",
+  "ga_pavilion": "47aede5663490814"
  },
  "waiting": {
   "mosoaia-ro": {
