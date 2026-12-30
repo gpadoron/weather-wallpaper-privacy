@@ -3749,6 +3749,65 @@
     }
    ],
    "room_after": 0
+  },
+  "brockton-us": {
+   "rev": 1,
+   "hide": [
+    "Brockton City Hall",
+    "Brockton Fire Department Station 1",
+    "Central Fire Station"
+   ],
+   "layout": [
+    {
+     "model": "br_fire",
+     "s": 2.8,
+     "wide": 1.35,
+     "at": [
+      42.085,
+      -71.02139
+     ]
+    },
+    {
+     "model": "br_hall",
+     "s": 2.5,
+     "wide": 1.35,
+     "at": [
+      42.08222,
+      -71.01861
+     ]
+    }
+   ],
+   "room_after": 0
+  },
+  "toledo-us": {
+   "rev": 1,
+   "hide": [
+    "Veterans' Glass City Skyway",
+    "Veterans Glass City Skyway",
+    "Anthony Wayne Bridge",
+    "High Level Bridge"
+   ],
+   "layout": [
+    {
+     "model": "to_wayne",
+     "s": 0.38,
+     "wide": 1.3,
+     "at": [
+      41.64106,
+      -83.53347
+     ]
+    },
+    {
+     "model": "to_skyway",
+     "s": 0.5,
+     "wide": 1.3,
+     "at": [
+      41.65972,
+      -83.51306
+     ]
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -4235,7 +4294,11 @@
   "al_aud": "401388c8dc742965",
   "al_bridge": "4d57e40a7be45923",
   "ga_hall": "97b28b4608b3228c",
-  "ga_pavilion": "47aede5663490814"
+  "ga_pavilion": "47aede5663490814",
+  "br_fire": "ad0446b96ed57b68",
+  "br_hall": "ca5213140e0b4246",
+  "to_wayne": "a3122fa4215fbdca",
+  "to_skyway": "1b38ee7ab44c726f"
  },
  "waiting": {
   "mosoaia-ro": {
