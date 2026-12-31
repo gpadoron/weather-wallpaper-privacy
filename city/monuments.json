@@ -4242,6 +4242,106 @@
     }
    ],
    "room_after": 0
+  },
+  "beilen-nl": {
+   "rev": 1,
+   "green": 0.7,
+   "hide": [
+    "Stefanuskerk",
+    "Stephanuskerk",
+    "Hervormde kerk",
+    "De Stroomboog",
+    "Stroomboog"
+   ],
+   "layout": [
+    {
+     "model": "be_stroomboog",
+     "s": 2.45,
+     "wide": 1.35
+    },
+    {
+     "model": "be_stefanus",
+     "s": 2.15,
+     "wide": 1.4,
+     "at": [
+      52.85804,
+      6.51625
+     ]
+    }
+   ],
+   "room_after": 0
+  },
+  "lee-s-summit-us": {
+   "rev": 1,
+   "green": 0.6,
+   "hide": [
+    "Lee's Summit Chamber of Commerce",
+    "Lee's Summit",
+    "Lee's Summit Amtrak Station",
+    "Missouri Pacific Depot",
+    "Longview Mansion",
+    "Longview Farm Elementary",
+    "Longview Farm Elementary School"
+   ],
+   "layout": [
+    {
+     "model": "ls_barn",
+     "s": 2.4,
+     "wide": 1.45
+    },
+    {
+     "model": "ls_depot",
+     "s": 2.35,
+     "wide": 1.45,
+     "at": [
+      38.912733,
+      -94.378083
+     ]
+    },
+    {
+     "model": "ls_mansion",
+     "s": 2.5,
+     "wide": 1.45
+    }
+   ],
+   "room_after": 0
+  },
+  "bengaluru-in": {
+   "rev": 1,
+   "hide": [
+    "Vidhana Soudha",
+    "ವಿಧಾನ ಸೌಧ",
+    "Karnataka High Court",
+    "High Court of Karnataka",
+    "Attara Kacheri",
+    "Bangalore Palace",
+    "Bengaluru Palace",
+    "Glass House",
+    "Lalbagh Glass House"
+   ],
+   "left_out": "Karnataka High Court: stands opposite Vidhana Soudha; four landmarks in one picture would make all of them smaller.",
+   "layout": [
+    {
+     "model": "bg_palace",
+     "s": 1.06,
+     "wide": 1.4
+    },
+    {
+     "model": "bg_vidhana",
+     "s": 0.82,
+     "wide": 1.3,
+     "at": [
+      12.9796,
+      77.5907
+     ]
+    },
+    {
+     "model": "bg_glass",
+     "s": 1.05,
+     "wide": 1.4
+    }
+   ],
+   "room_after": 1
   }
  },
  "zones": {
@@ -4762,7 +4862,15 @@
   "rj_trsat": "15ea6a0944d37217",
   "ng_belvedere": "82a7d47798b70f74",
   "ng_martino": "2800d9b821ccb962",
-  "ng_rizzardi": "4f7b366aeac4cadc"
+  "ng_rizzardi": "4f7b366aeac4cadc",
+  "be_stroomboog": "920ea2649352cc22",
+  "be_stefanus": "a9913b0834f0b638",
+  "ls_barn": "ac7f69b62d08efe4",
+  "ls_depot": "d46146b2d3149dbc",
+  "ls_mansion": "8a7932a5536baea1",
+  "bg_palace": "2473187ffe4afdea",
+  "bg_vidhana": "e96507ce6e60e93a",
+  "bg_glass": "05688307fd4e4f23"
  },
  "waiting": {
   "mosoaia-ro": {

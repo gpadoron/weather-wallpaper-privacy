@@ -69,7 +69,7 @@ def hill(b, want):
     return b
 
 
-NEVER = ((13.75, 100.5, 60), (-1.29, 36.82, 40), (25.76, -80.19, 60), (37.97, -122.53, 10), (-33.15, -60.51, 40))      # Bangkok, Nairobi, Miami, San Rafael, Arroyo Seco: no snow there
+NEVER = ((13.75, 100.5, 60), (-1.29, 36.82, 40), (25.76, -80.19, 60), (37.97, -122.53, 10), (-33.15, -60.51, 40), (12.97, 77.59, 60))      # Bangkok, Nairobi, Miami, San Rafael, Arroyo Seco, Bengaluru: no snow there
 
 
 def no_snow(la, lo):
