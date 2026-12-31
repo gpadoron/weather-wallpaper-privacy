@@ -4196,6 +4196,52 @@
     }
    ],
    "room_after": 0
+  },
+  "negrar-it": {
+   "rev": 1,
+   "view": [
+    45.52,
+    10.937,
+    0
+   ],
+   "green": 0.6,
+   "frame": {
+    "lat": 45.53214,
+    "lon": 10.93608,
+    "W": 330
+   },
+   "hide": [
+    "Pieve di San Martino",
+    "Chiesa di San Martino",
+    "Chiesa di San Martino Vescovo",
+    "San Martino Vescovo",
+    "Campanile di San Martino",
+    "Villa Rizzardi",
+    "Giardino di Pojega",
+    "Belvedere"
+   ],
+   "layout": [
+    {
+     "model": "ng_belvedere",
+     "s": 2.6,
+     "wide": 1.35
+    },
+    {
+     "model": "ng_martino",
+     "s": 2.75,
+     "wide": 1.2,
+     "at": [
+      45.530798,
+      10.93661
+     ]
+    },
+    {
+     "model": "ng_rizzardi",
+     "s": 1.95,
+     "wide": 1.35
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -4713,7 +4759,10 @@
   "nz_gabriel": "9fe64be0e635da6d",
   "rj_palace": "47d65ac291c27ce6",
   "rj_tower": "17e69a7e00282a5b",
-  "rj_trsat": "15ea6a0944d37217"
+  "rj_trsat": "15ea6a0944d37217",
+  "ng_belvedere": "82a7d47798b70f74",
+  "ng_martino": "2800d9b821ccb962",
+  "ng_rizzardi": "4f7b366aeac4cadc"
  },
  "waiting": {
   "mosoaia-ro": {
