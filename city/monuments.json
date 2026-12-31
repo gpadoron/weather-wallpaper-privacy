@@ -4109,6 +4109,93 @@
     }
    ],
    "room_after": 0
+  },
+  "nazareth": {
+   "rev": 1,
+   "view": [
+    32.7015,
+    35.3065,
+    285
+   ],
+   "green": 0.45,
+   "frame": {
+    "lat": 32.7,
+    "lon": 35.3005,
+    "W": 330
+   },
+   "hide": [
+    "Basilica of the Annunciation",
+    "כנסיית הבשורה",
+    "كنيسة البشارة",
+    "Basilica of Jesus the Adolescent",
+    "Salesian Church",
+    "הבזיליקה של ישו הנער",
+    "Greek Orthodox Church of the Annunciation",
+    "כנסיית גבריאל",
+    "כנסיית הבשורה היוונית-אורתודוקסית"
+   ],
+   "layout": [
+    {
+     "model": "nz_salesian",
+     "s": 1.55,
+     "wide": 1.35
+    },
+    {
+     "model": "nz_basilica",
+     "s": 1.62,
+     "wide": 1.2
+    },
+    {
+     "model": "nz_gabriel",
+     "s": 2.3,
+     "wide": 1.45
+    }
+   ],
+   "room_after": 0
+  },
+  "rijeka-hr": {
+   "rev": 1,
+   "hide": [
+    "Gradski toranj",
+    "City Tower",
+    "Trsatska gradina",
+    "Kaštel Trsat",
+    "Trsatski kaštel",
+    "Crkva svetog Jurja",
+    "Guvernerova palača",
+    "Pomorski i povijesni muzej Hrvatskog primorja",
+    "Pomorski i povijesni muzej Hrvatskog primorja Rijeka"
+   ],
+   "layout": [
+    {
+     "model": "rj_palace",
+     "s": 1.78,
+     "wide": 1.4,
+     "at": [
+      45.3303,
+      14.4423
+     ]
+    },
+    {
+     "model": "rj_tower",
+     "s": 3.6,
+     "wide": 1.2,
+     "at": [
+      45.327,
+      14.4418
+     ]
+    },
+    {
+     "model": "rj_trsat",
+     "s": 1.46,
+     "wide": 1.5,
+     "at": [
+      45.3322,
+      14.4548
+     ]
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -4620,7 +4707,13 @@
   "sg_abbey": "b040e235531f7dd7",
   "um_mosque": "817fe4a2fc51ed31",
   "um_tower": "14811402231b57f3",
-  "um_finance": "6af45ca96cdf19b4"
+  "um_finance": "6af45ca96cdf19b4",
+  "nz_salesian": "0004fbbb379b47bd",
+  "nz_basilica": "d7b0e6e8a7fd3b0a",
+  "nz_gabriel": "9fe64be0e635da6d",
+  "rj_palace": "47d65ac291c27ce6",
+  "rj_tower": "17e69a7e00282a5b",
+  "rj_trsat": "15ea6a0944d37217"
  },
  "waiting": {
   "mosoaia-ro": {
