@@ -4016,6 +4016,99 @@
     }
    ],
    "room_after": 0
+  },
+  "hadera-il": {
+   "rev": 1,
+   "hide": [
+    "גשר הנבל",
+    "בית הכנסת הגדול",
+    "תחנת הכוח אורות רבין",
+    "אורות רבין",
+    "תחנת כוח אורות רבין"
+   ],
+   "layout": [
+    {
+     "model": "ha_park",
+     "s": 1.62,
+     "wide": 1.35
+    },
+    {
+     "model": "ha_synagogue",
+     "s": 4.3,
+     "wide": 1.35
+    }
+   ],
+   "room_after": 0
+  },
+  "siegburg-de": {
+   "rev": 1,
+   "hide": [
+    "Kirchturm 1910",
+    "Abtei Michaelsberg",
+    "Abtei St. Michael",
+    "Michaelsberg",
+    "Abteikirche St. Michael",
+    "St. Servatius",
+    "Pfarrkirche St. Servatius",
+    "Katholische Pfarrkirche St. Servatius"
+   ],
+   "layout": [
+    {
+     "model": "sg_servatius",
+     "s": 2.05,
+     "wide": 1.3,
+     "at": [
+      50.79624,
+      7.2076
+     ]
+    },
+    {
+     "model": "sg_abbey",
+     "s": 1.75,
+     "wide": 1.3,
+     "at": [
+      50.79545,
+      7.21124
+     ]
+    }
+   ],
+   "room_after": 0
+  },
+  "umraniye-tr": {
+   "rev": 1,
+   "hide": [
+    "A Blok",
+    "Türkiye Cumhuriyet Merkez Bankası",
+    "TCMB Kulesi",
+    "TCMB Kule",
+    "Ziraat Bankası",
+    "Merkez Bankası Kulesi",
+    "Ziraat Kuleleri",
+    "Ziraat Kulesi 1",
+    "Ziraat Kulesi 2",
+    "Çamlıca Kulesi",
+    "Küçük Çamlıca TV Radyo Kulesi",
+    "Çamlıca Camii",
+    "Büyük Çamlıca Camii"
+   ],
+   "layout": [
+    {
+     "model": "um_mosque",
+     "s": 1.1,
+     "wide": 1.3
+    },
+    {
+     "model": "um_tower",
+     "s": 0.33,
+     "wide": 1.25
+    },
+    {
+     "model": "um_finance",
+     "s": 0.385,
+     "wide": 1.3
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -4520,7 +4613,14 @@
   "ho_design": "ba597a78ec6f98c4",
   "ho_water": "7e30fa80cd801be5",
   "mu_church": "bdb37b1d3ebecf08",
-  "mu_station": "aeb510647f587be0"
+  "mu_station": "aeb510647f587be0",
+  "ha_park": "7c20f5e68405cec2",
+  "ha_synagogue": "97f401adeaca7019",
+  "sg_servatius": "8b807915cae968e4",
+  "sg_abbey": "b040e235531f7dd7",
+  "um_mosque": "817fe4a2fc51ed31",
+  "um_tower": "14811402231b57f3",
+  "um_finance": "6af45ca96cdf19b4"
  },
  "waiting": {
   "mosoaia-ro": {
