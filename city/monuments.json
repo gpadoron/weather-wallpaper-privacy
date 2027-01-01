@@ -4342,6 +4342,41 @@
     }
    ],
    "room_after": 1
+  },
+  "seferihisar-tr": {
+   "rev": 1,
+   "green": 0.5,
+   "hide": [
+    "Ulu Camii",
+    "Ulu Cami",
+    "Seferihisar Ulu Camii",
+    "Seferihisar Ulu Cami",
+    "Sığacık Kalesi",
+    "Teos",
+    "Bouleuterion"
+   ],
+   "layout": [
+    {
+     "model": "sf_teos",
+     "s": 1.75,
+     "wide": 1.4
+    },
+    {
+     "model": "sf_ulu",
+     "s": 1.9,
+     "wide": 1.35,
+     "at": [
+      38.1964989,
+      26.8374004
+     ]
+    },
+    {
+     "model": "sf_kale",
+     "s": 1.6,
+     "wide": 1.4
+    }
+   ],
+   "room_after": 0
   }
  },
  "zones": {
@@ -4870,7 +4905,10 @@
   "ls_mansion": "8a7932a5536baea1",
   "bg_palace": "2473187ffe4afdea",
   "bg_vidhana": "e96507ce6e60e93a",
-  "bg_glass": "05688307fd4e4f23"
+  "bg_glass": "05688307fd4e4f23",
+  "sf_teos": "0cd8d62b358a1b82",
+  "sf_ulu": "7dd646aea522c32f",
+  "sf_kale": "23224120bdac68ab"
  },
  "waiting": {
   "mosoaia-ro": {
